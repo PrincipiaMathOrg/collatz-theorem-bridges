@@ -41,6 +41,8 @@ $$
 
 The denominator $D_x$ matters. With both legs rejected, $D_x\ge1-(u-e_x)/(m+2)$ by the product inequality. Keeping the exact endpoint $z+1$ avoids error accumulation. A meeting alone or a second visit carrying the same cofactor at a later exponent gives no contradiction by this argument.
 
+**A second obstruction.** The [conditioned word count](../docs/arguments/conditional-roots.md) puts an exponentially decreasing upper bound on the fraction of unit cofactors with the direct score at any one depth. It also gives an explicit family where the original unconditioned estimate would be too small. The upper bound concerns the second alternative in (1) at $u=0$ only.
+
 ## What the search found
 
 | Primary source read | Available statement | Exact mismatch |

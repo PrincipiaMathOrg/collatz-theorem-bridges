@@ -29,38 +29,38 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <label>Search the catalogue<input type="search" id="q" placeholder="Try S51, BSD, cycles or coalescence"></label>
 <label>Proof goal<select id="goal"><option value="">All goals</option><option value="Both">Full convergence</option><option value="Divergence">No divergence</option><option value="Cycles">No extra cycles</option><option value="Separate">Separate tests</option></select></label>
 <label>Mathematical area<select id="area"><option value="">All areas</option><option>Arithmetic</option><option>Automata</option><option>Boolean analysis</option><option>Dynamics</option><option>Graphs</option><option>Operators</option><option>Proof rules</option><option>Sampling</option></select></label><button id="clear" type="button">Clear filters</button></div></div>
-<main><div id="summary"><span id="count" role="status" aria-live="polite">24 of 24 entries</span><span>Ordered by research priority</span></div>
+<main><div id="summary"><span id="count" role="status" aria-live="polite">29 of 29 entries</span><span>Ordered by research priority</span></div>
 <noscript>All entries are shown. Enable JavaScript to filter them.</noscript>
 <p id="empty" hidden>No match. Try a shorter phrase or clear the filters.</p>
 <article data-goal="Both" data-area="Dynamics">
 <div class="rank">01</div>
-<div class="body"><div class="eyebrow">Dynamics <span>·</span> S07</div>
-<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/observation-times.md">A choice of two observation times</a></h2>
-<p class="author">Leen on coalescence, SummableOrbitWeights</p>
-<p>At a shared time each nonperiodic state has O(1/√log N) mass. Weighted visits and the odd fraction of a cycle permit a choice of dates.</p>
-<div class="next"><b>What would suffice</b><p>At N = 2ʲ choose two common times ≥ 5j. In almost all short blocks certify one input at either date with output 1 or (even and at most j^0.52).</p></div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S27 S07</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/one-bit.md">One late parity bit</a></h2>
+<p class="author">Leen on synchronization and first arrival, SummableOrbitWeights</p>
+<p>Averaging one late bit recovers the odd frequency of each minimum’s orbit. Two different routes to the same minimum allow thinning the scales.</p>
+<div class="next"><b>What would suffice</b><p>For arbitrarily large J, split scales 1 through J into blocks of length ≤ J^(1/3). At scale j measure the odd fraction at time 5j on 1 through 2ʲ. Bound the block minima, weighted by block lengths, by 1/2 + o(1) on average.</p></div>
 </div>
-<div class="meta"><span>Both</span><small>Bound for nonperiodic outputs</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/observation-times.md">Read argument ↗</a></div>
-</article>
-<article data-goal="Both" data-area="Graphs">
-<div class="rank">02</div>
-<div class="body"><div class="eyebrow">Graphs <span>·</span> S72 S70 S69 X13</div>
-<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/directed-separator.md">Directed separators</a></h2>
-<p class="author">P346, Leen, Ford–Fulkerson</p>
-<p>Only one direction across a movable cut needs covering, conditional on the stated distribution and merger inputs.</p>
-<div class="next"><b>What would suffice</b><p>Prove liminf j(log j)^(3/2) Kⱼ / B = 0 for the minimum physical cover of that cut after all traces have been pooled.</p></div>
-</div>
-<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/directed-separator.md">Read argument ↗</a></div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/one-bit.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Proof rules">
-<div class="rank">03</div>
-<div class="body"><div class="eyebrow">Proof rules <span>·</span> S51</div>
-<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/crossing.md">Two samples for one proof tree</a></h2>
-<p class="author">Petojević–Tamura, Leen, PowerPairedLists</p>
-<p>The two samples may be disjoint. Natural density permits independent scales. The predicate must stay fixed.</p>
-<div class="next"><b>What would suffice</b><p>At every rejected site, certify positive fraction α and negative fraction β on the permitted samples with limsup α + limsup β &gt; 1 under the natural-density input.</p></div>
+<div class="rank">02</div>
+<div class="body"><div class="eyebrow">Proof rules <span>·</span> S53 S46 S51 X03</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/one-premise.md">Replace two premises by a path</a></h2>
+<p class="author">PowerSixTriple, PowerPairedStrict, PowerPairedUnit</p>
+<p>All licensed joins simplify through w = 4m+1. On the hard Later branch a path suffices through 4m+195. At five prices the basic arrows remain valid on licensed low rows.</p>
+<div class="next"><b>What would suffice</b><p>Under the full split and no Buy, prove Bridge at Front and Flat on the low Later branch. On the remaining Later branch give a path in the simplified range and legal derivations at all higher prices.</p></div>
 </div>
-<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/crossing.md">Read argument ↗</a></div>
+<div class="meta"><span>Both</span><small>Exact local simplification</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/one-premise.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Operators">
+<div class="rank">03</div>
+<div class="body"><div class="eyebrow">Operators <span>·</span> S08</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/path-moments.md">One directed comparison by path moments</a></h2>
+<p class="author">OpenAI BSD §12.7, Christoffel functions, limited independence</p>
+<p>One squared polynomial bounds the probability that every certificate fails. Additional steering allows a changing pair from a fixed finite menu. Pure meeting paths collapse under summed budgets.</p>
+<div class="next"><b>What would suffice</b><p>For one fixed pair with distinct normalizations, use k sound attempts on octave k. Prove the displayed squared moment is O(kᵗ) for one fixed t above the Hart exponent on all late octaves.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Method transferred</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/path-moments.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Cycles" data-area="Arithmetic">
 <div class="rank">04</div>
@@ -72,8 +72,58 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 </div>
 <div class="meta"><span>Cycles</span><small>Family excluded</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/rotated-cuts.md">Read argument ↗</a></div>
 </article>
-<article data-goal="Both" data-area="Dynamics">
+<article data-goal="Both" data-area="Graphs">
 <div class="rank">05</div>
+<div class="body"><div class="eyebrow">Graphs <span>·</span> S67 X05</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/anchored-prices.md">Two first prices with common endpoints</a></h2>
+<p class="author">First connections in filtered graphs, Row314CriticalTransfer</p>
+<p>Under failure the same endpoints 1 and m can be imposed at two critical comparisons. The issuer list must also span that gap.</p>
+<div class="next"><b>What would suffice</b><p>Given every anchored pair with its strict price bounds and the issuer test, connect the ends of either critical comparison using the graph below the two cutoffs.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/anchored-prices.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Dynamics">
+<div class="rank">06</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S07</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/observation-times.md">A choice of two observation times</a></h2>
+<p class="author">Leen on coalescence, SummableOrbitWeights</p>
+<p>At a shared time each nonperiodic state has O(1/√log N) mass. Weighted visits and the odd fraction of a cycle permit a choice of dates.</p>
+<div class="next"><b>What would suffice</b><p>At N = 2ʲ choose two common times ≥ 5j. In almost all short blocks certify one input at either date with output 1 or (even and at most j^0.52).</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Bound for nonperiodic outputs</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/observation-times.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Proof rules">
+<div class="rank">07</div>
+<div class="body"><div class="eyebrow">Proof rules <span>·</span> S56 X02</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/prices.md">Compatible prices from local proof paths</a></h2>
+<p class="author">Knuth on minimum derivations, HitUniversal</p>
+<p>Different finite proofs can assign different prices to a helper. Their cheapest valid derivations combine into one schedule. Some clock sums must exceed log₆(q/2).</p>
+<div class="next"><b>What would suffice</b><p>For each q &gt; 0 not divisible by 9, build a chain of actual meetings from the left request B(q) to 1 or to B(p) with 0 &lt; p &lt; q, decreasing in the keys of that chain.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Scheduling result and lower bound</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/prices.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Graphs">
+<div class="rank">08</div>
+<div class="body"><div class="eyebrow">Graphs <span>·</span> S72 S70 S69 X13</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/directed-separator.md">Directed separators</a></h2>
+<p class="author">P346, Leen, Ford–Fulkerson</p>
+<p>Only one direction across a movable cut needs covering, conditional on the stated distribution and merger inputs.</p>
+<div class="next"><b>What would suffice</b><p>Prove liminf j(log j)^(3/2) Kⱼ / B = 0 for the minimum physical cover of that cut after all traces have been pooled.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/directed-separator.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Proof rules">
+<div class="rank">09</div>
+<div class="body"><div class="eyebrow">Proof rules <span>·</span> S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/crossing.md">Two samples for one proof tree</a></h2>
+<p class="author">Petojević–Tamura, Leen, PowerPairedLists</p>
+<p>The two samples may be disjoint. Natural density permits independent scales. The predicate must stay fixed.</p>
+<div class="next"><b>What would suffice</b><p>At every rejected site, certify positive fraction α and negative fraction β on the permitted samples with limsup α + limsup β &gt; 1 under the natural-density input.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/crossing.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Dynamics">
+<div class="rank">10</div>
 <div class="body"><div class="eyebrow">Dynamics <span>·</span> S52 S51</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/inverse.md">Inverse paths with a terminal reward</a></h2>
 <p class="author">Applegate–Lagarias, Fingal-Surma, Leen, Winkler</p>
@@ -83,7 +133,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/inverse.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Boolean analysis">
-<div class="rank">06</div>
+<div class="rank">11</div>
 <div class="body"><div class="eyebrow">Boolean analysis <span>·</span> S63 S51</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/boolean.md">Parity masks and polynomial scores</a></h2>
 <p class="author">OpenAI on threshold sensitivity, Kelman et al., Leen</p>
@@ -93,7 +143,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/boolean.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Operators">
-<div class="rank">07</div>
+<div class="rank">12</div>
 <div class="body"><div class="eyebrow">Operators <span>·</span> S63 S51</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/mixing.md">Layered common endpoints</a></h2>
 <p class="author">OpenAI BSD §12.7, Anthropic Hilbert space §5</p>
@@ -103,7 +153,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Method transferred</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/mixing.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Separate" data-area="Graphs">
-<div class="rank">08</div>
+<div class="rank">13</div>
 <div class="body"><div class="eyebrow">Graphs <span>·</span> S69 S70 S72 X12</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/terminal-sampling.md">Sampling exits and cycles separately</a></h2>
 <p class="author">Weaver, Leen, capped functional graphs</p>
@@ -113,7 +163,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Separate</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/terminal-sampling.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Sampling">
-<div class="rank">09</div>
+<div class="rank">14</div>
 <div class="body"><div class="eyebrow">Sampling <span>·</span> S24 S63 S51</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/discrepancy.md">Adaptive coverage of short blocks</a></h2>
 <p class="author">Uniform synchronization and residue discrepancy</p>
@@ -123,7 +173,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/discrepancy.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Dynamics">
-<div class="rank">10</div>
+<div class="rank">15</div>
 <div class="body"><div class="eyebrow">Dynamics <span>·</span> S08</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/adjacent-survivors.md">Tail after the first parity bits</a></h2>
 <p class="author">Petojević–Tamura and Leen, AdjacentSqrtSaving</p>
@@ -133,7 +183,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Sharp obstruction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/adjacent-survivors.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Dynamics">
-<div class="rank">11</div>
+<div class="rank">16</div>
 <div class="body"><div class="eyebrow">Dynamics <span>·</span> S05</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/first-arrival-density.md">One first-arrival suffix</a></h2>
 <p class="author">TwoBranchLeastFailure, ProgressionDensity, Leen</p>
@@ -143,7 +193,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/first-arrival-density.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Proof rules">
-<div class="rank">12</div>
+<div class="rank">17</div>
 <div class="body"><div class="eyebrow">Proof rules <span>·</span> S54 X04 S08</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paired-clock.md">Compress the first successful arm</a></h2>
 <p class="author">PowerPairedClock, rStation 345, Hart</p>
@@ -153,7 +203,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paired-clock.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Separate" data-area="Dynamics">
-<div class="rank">13</div>
+<div class="rank">18</div>
 <div class="body"><div class="eyebrow">Dynamics <span>·</span> S65</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paradox.md">Odd counts on dyadic rays</a></h2>
 <p class="author">Rozier–Terracol and Weaver</p>
@@ -163,7 +213,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Separate</span><small>Frequency identity</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paradox.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Operators">
-<div class="rank">14</div>
+<div class="rank">19</div>
 <div class="body"><div class="eyebrow">Operators <span>·</span> S26</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/flow.md">A vanishing flow deficit</a></h2>
 <p class="author">Assani, Ebbighausen, Hande, Ford–Fulkerson</p>
@@ -173,17 +223,17 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/flow.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Automata">
-<div class="rank">15</div>
+<div class="rank">20</div>
 <div class="body"><div class="eyebrow">Automata <span>·</span> S08</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/columns.md">Compress the ordered digit columns</a></h2>
 <p class="author">Leen inverse speed and Hart affine criterion</p>
-<p>In base two, a counterexample requires width growing at least as fast as 3^(θk) for every θ&lt;0.56124, subject to the stated inverse path law.</p>
+<p>The exponential growth rate of the normalized forms on every progression is determined by one inverse dictionary supremum. It gives a lower bound for the width of accurate predictors under failure.</p>
 <div class="next"><b>What would suffice</b><p>For one accurate predictor give fewer chains than distinct normalized columns at a fixed depth. Errors must satisfy the orientation bound.</p></div>
 </div>
 <div class="meta"><span>Both</span><small>Complexity bound</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/columns.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Automata">
-<div class="rank">16</div>
+<div class="rank">21</div>
 <div class="body"><div class="eyebrow">Automata <span>·</span> S63</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/automatic.md">Fixed-state prediction in any base</a></h2>
 <p class="author">Kolpakov, Konieczny, Wren, finite Markov chains</p>
@@ -193,7 +243,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/automatic.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Sampling">
-<div class="rank">17</div>
+<div class="rank">22</div>
 <div class="body"><div class="eyebrow">Sampling <span>·</span> S63 S51</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/fourier.md">Sparse cosets and Fourier cancellation</a></h2>
 <p class="author">Sanders, Carenini, Petojević–Tamura</p>
@@ -203,7 +253,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/fourier.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Divergence" data-area="Dynamics">
-<div class="rank">18</div>
+<div class="rank">23</div>
 <div class="body"><div class="eyebrow">Dynamics <span>·</span> S26</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/return-occupation.md">Visit counts on escaping paths</a></h2>
 <p class="author">Kac-type counting and PairedDistortion</p>
@@ -213,7 +263,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Divergence</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/return-occupation.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Graphs">
-<div class="rank">19</div>
+<div class="rank">24</div>
 <div class="body"><div class="eyebrow">Graphs <span>·</span> S69 S70 S72 X12</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/pooled-collisions.md">Incidences in a pooled graph</a></h2>
 <p class="author">Point–line incidence mixing</p>
@@ -223,7 +273,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Alternative criterion</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/pooled-collisions.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Cycles" data-area="Arithmetic">
-<div class="rank">20</div>
+<div class="rank">25</div>
 <div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/fixed-r-proof.md">Fixed numbers of valleys</a></h2>
 <p class="author">Levin–Wang on gcd estimates, Mali’s question</p>
@@ -233,7 +283,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Cycles</span><small>Obstruction and partial exclusion</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/fixed-r-proof.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Cycles" data-area="Arithmetic">
-<div class="rank">21</div>
+<div class="rank">26</div>
 <div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/moving-blocks.md">Moving polynomial gcd</a></h2>
 <p class="author">Grieve–Wang</p>
@@ -243,7 +293,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Cycles</span><small>Partial exclusion</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/moving-blocks.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Cycles" data-area="Arithmetic">
-<div class="rank">22</div>
+<div class="rank">27</div>
 <div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/higher-abc.md">Higher abc at growing arity</a></h2>
 <p class="author">OpenAI higher abc and effective Vojta</p>
@@ -253,7 +303,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Cycles</span><small>Missing uniform estimate</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/higher-abc.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Sampling">
-<div class="rank">23</div>
+<div class="rank">28</div>
 <div class="body"><div class="eyebrow">Sampling <span>·</span> S63</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/short-interval-mixing.md">A multiplicative predictor</a></h2>
 <p class="author">Matomäki–Radziwiłł and Leen</p>
@@ -263,7 +313,7 @@ article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;bor
 <div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/short-interval-mixing.md">Read argument ↗</a></div>
 </article>
 <article data-goal="Both" data-area="Arithmetic">
-<div class="rank">24</div>
+<div class="rank">29</div>
 <div class="body"><div class="eyebrow">Arithmetic <span>·</span> S14</div>
 <h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/prime-square.md">Local recurrences on prime squares</a></h2>
 <p class="author">OpenAI BSD and the Jacobi projection</p>

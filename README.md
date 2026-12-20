@@ -2,41 +2,44 @@
 
 **[Ranked catalogue](catalog.md)** · [Exact Lean goals](docs/targets.md) · [All 72 targets and 16 combinations](data/atlas.tsv) · [Literature search](docs/search.md) · [Update format](docs/reporting.md)
 
-This is a collection of **24 research leads** for the two open steps in Principia's Collatz project. Each entry identifies a theorem or a proof technique, what it actually gives, and the extra statement that would suffice. **No source we checked proves either open step in full.** The proposed extensions are paper arguments for review. We have not formalized them in Lean or run the challenge comparator.
+**Both open steps remain open.** This catalogue ranks **29 leads** for proving that every orbit is bounded and that every periodic orbit is trivial. Each entry gives a source, the exact proof obligation it could address, how far the available theorem goes, and a sufficient strengthening. The new implications are paper arguments for review. We have not formalized them in Lean or run the challenge comparator.
 
-The 19 December 2026 proof audit supplied the targets. The [crosswalk](data/atlas.tsv) identifies which ones we treated, including alternative routes to the same goal. The priorities here are a new judgment about what to try next. They favor general principles that change a missing estimate, carry through to a specific conclusion, and can be tested against a concrete obstruction.
+We used the 19 December 2026 proof audit. The [index of all 88 audit items](data/atlas.tsv) connects 19 targets and seven combinations to entries here, including all eight highest-ranked targets. Some entries address part of a target or give another route to its conclusion. The priorities below reflect our judgment about the next useful tests. They favor general principles, a precise link to one of the two goals, and a way to expose a wrong inference.
 
-## The first estimate to try
+## First estimate to try
 
-Use the shortcut map $T(n)=n/2$ on even inputs and $T(n)=(3n+1)/2$ on odd inputs. Keep iterating through $1,2$.
-
-For arbitrarily large $j$, divide $1,\ldots,2^j$ into consecutive blocks of $\lfloor j^{1/3}\rfloor$ inputs. Pick **two shared times** $a_j,b_j\ge 5j$. Prove that all but a vanishing fraction of full blocks have **one** member $n$ and **one** time $t\in\{a_j,b_j\}$ such that
+Use the continuing shortcut map $T(n)=n/2$ on even inputs and $T(n)=(3n+1)/2$ on odd inputs. At scale $j$, start each positive integer through $2^j$ and inspect **one bit after exactly $5j$ steps**. Count the fraction of odd outputs, including the starts already going around $1,2$.
 
 $$
- T^t n=1 \quad\text{or}\quad
- \bigl(T^t n\text{ is even and }T^t n\le j^{13/25}\bigr).
+ B_j=2^{-j}\#\{1\le n\le 2^j:T^{5j}n\text{ is odd}\}.
 $$
 
-**Why this would suffice.** Nearby starts usually merge before either date. A finite bound on weighted visits makes it rare to observe a low nonperiodic point at a shared date. A hypothetical extra cycle attracts a positive fraction of starts, yet fewer than half its phases are even. Taken together these facts would exclude both an unbounded orbit and a nontrivial cycle. Allowing all low outputs, with no parity restriction, would suffice for boundedness alone.
+It would suffice to prove the following **upper bound**. For arbitrarily large $J$, partition $1,\ldots,J$ into consecutive blocks $I$ of length $\lfloor J^{1/3}\rfloor$ with a possibly shorter last block. Show
 
-The [two-date argument](docs/arguments/observation-times.md) proves this implication and allows a changing sample and a distribution of dates. The [one-date proof](docs/arguments/one-per-block.md) explains the block size. A [summability test across scales](docs/arguments/long-window.md#a-summability-criterion-that-allows-sparse-good-scales) allows any date in a longer window with an extra first-arrival law. **The open estimate is how many blocks have such a witness.** A theorem putting the minimum of almost every trajectory below the cutoff at some unrestricted time leaves that estimate open.
+$$
+ \frac1J\sum_I |I|\min_{j\in I}B_j\le\frac12+o(1).
+$$
+
+**Why this would work.** The trivial cycle is odd half the time. On an orbit avoiding 1 the long-run lower frequency of odd inputs is strictly higher. [Averaging late observations](cards/one-bit.md) transfers that bias to the unweighted average of the $B_j$ using Leen’s synchronization and clock laws. Taking the minimum within each block could hide the bias. The [growing-block argument](docs/arguments/changing-blocks.md) uses two sets of starts that hit the same minimum along different paths to rule out the limiting profile that would hide it. The argument leads to full density in the basin of 1, which [suffices for every start](docs/targets.md#reusable-formal-points-of-entry).
+
+The missing step is the upper bound itself. Exactly half the outputs are odd after $j-1$ steps. Extending that calculation to $5j$ by treating the extra bits as fresh random digits would assume the missing cancellation. A [more flexible version](docs/arguments/choose-date.md) allows a changing residue class and a nearby date **shared by that sample**.
 
 ## Six starting points
 
-| Priority | General idea | What changes and what is left |
+| Priority | General principle | What remains |
 |---|---|---|
-| 01 | [Sampling an orbit at chosen times](docs/arguments/observation-times.md) | The same test can address both steps. Prove the block estimate above or its weighted version. |
-| 02 | [Directed separators](cards/directed-separator.md) | After pooling all traces, choose a cut and pay for one direction across it. Prove the required upper bound on the smallest cover of actual landing sites, with the stated distribution and merger inputs. |
-| 03 | [Sampling one invariant proof tree](cards/crossing.md) | Two samples can be disjoint. With the natural-density input they can even use different scales. Prove lower bounds for opposite labels whose sum exceeds one, using the same rejected site. |
-| 04 | [Rational fixed points of word segments](docs/arguments/rotated-cuts.md) | A denominator inequality [excludes an infinite family](docs/arguments/near-unit.md) near the critical multiplier. Even [one well-placed segment](docs/arguments/one-piece.md) can suffice, giving a [count at each relevant length and weight](docs/arguments/free-remainders.md). Extend the inequality or cover the remaining primitive words to exclude every extra cycle. |
-| 05 | [Inverse paths with a terminal reward](cards/inverse.md) | A fixed-depth construction fails on arbitrarily large roots. Find a meeting that improves the actual cofactor or its tie breaker for every least failure. |
-| 06 | [Polynomial thresholds and arbitrary parity masks](cards/boolean.md) | The sampling argument tolerates unstructured parity masks. Exhibit a positive-mass selector with vanishing relative failure, or prove the finite noise estimate. |
+| 01 | [One late parity bit](cards/one-bit.md) | Bound the weighted average of block minima above by $1/2+o(1)$. No cutoff on the output size is needed. |
+| 02 | [Replacing two-premise rules by paths](cards/one-premise.md) | Every licensed join becomes one arrow at $w\le4m+1$. On the hard Later branch [a path suffices through $4m+195$](docs/arguments/path-edges.md). Find the paths and discharge the higher prices and other branches. |
+| 03 | [Indirect comparisons and moments](cards/path-moments.md) | Prove a moment bound on the count of certified implications. With [additional steering](docs/arguments/adaptive-pairs.md), the pair can change with the scale within a fixed finite menu. |
+| 04 | [Rational fixed points at rotated cuts](docs/arguments/rotated-cuts.md) | A denominator inequality [excludes an infinite family](docs/arguments/near-unit.md). Even [one well-placed segment](docs/arguments/one-piece.md) can suffice. Cover the remaining primitive words to exclude every extra cycle. |
+| 05 | [Two first prices with common endpoints](cards/anchored-prices.md) | Use the forced path through requests issued by the same minimum to replace one critical comparison strictly below its cutoff. |
+| 06 | [Choosing two observation times](docs/arguments/observation-times.md) | In almost all short blocks of inputs, find a start with output 1 or a sufficiently small even value at one of two shared dates. |
 
-[All 24 entries](catalog.md) also include separate tests for boundedness and cycles, signed comparisons, gcd estimates with moving coefficients, and recurrence obstructions. To search by mathematical area, audit code or goal, download [atlas.html](atlas.html) and open it locally. Its filters work offline. Argument links open GitHub.
+[All 29 entries](catalog.md) include separate tests for the two open steps, a [common price schedule](cards/prices.md), [one-sided separators](cards/directed-separator.md), [conditioned inverse counts](docs/arguments/conditional-roots.md) and [the growth rate of normalized columns](docs/arguments/column-growth.md). To filter by mathematical area, audit ID or goal, download [atlas.html](atlas.html) and open it locally. Its filters work offline. Argument links open GitHub.
 
 ## What transferred from recent work
 
-* [OpenAI's BSD rank manuscript, §12.7](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L55016-L55065) compares relative data through a third index. [Anthropic's Hilbert-space construction](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Minimal/Tower.lean#L374-L399) controls errors on orthogonal blocks. The [combined argument](cards/mixing.md) gives a test for missing common endpoints. On $M$ representatives with a fraction $\theta$ of the final layer tested, $o(\theta M)$ missing pair certificates suffice. Proving that count is open.
+* [OpenAI's BSD rank manuscript, §12.7](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L55016-L55065) compares relative data through a third index. [Anthropic's Hilbert-space construction](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Minimal/Tower.lean#L374-L399) controls errors on orthogonal blocks. The [directed version](cards/path-moments.md) turns the absence of certified paths into a single moment estimate. [Ordinary meetings alone](docs/arguments/path-moments.md#when-an-indirect-path-collapses) collapse to a direct meeting with the summed clock budget. The [combined argument](cards/mixing.md) gives a test for missing common endpoints. On $M$ representatives with a fraction $\theta$ of the final layer tested, $o(\theta M)$ missing pair certificates suffice. Proving that count is open.
 * [OpenAI's higher abc result](docs/arguments/higher-abc.md) leaves an exceptional set. The entire candidate family can lie in one allowed exceptional polynomial. The entry gives the exact uniform inequality needed at increasing arity.
 * The [source notes](docs/sources/bsd-digital.md) distinguish theorems in the papers, declarations in the Lean files and new deductions here. The [failed prime-square fit](cards/prime-square.md) illustrates why a direct appeal to elliptic curves fails.
 

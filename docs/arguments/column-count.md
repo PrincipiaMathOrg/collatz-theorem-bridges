@@ -1,6 +1,6 @@
 # Counting normalized forms by inverse paths
 
-[The missing width estimate](../../cards/columns.md) · [Exact small examples](../../checks/sampling.py)
+[The missing width estimate](../../cards/columns.md) · [Exact small examples](../../checks/sampling.py) · [Exponential growth rate](column-growth.md) · [Path and moment test](path-moments.md)
 
 **Paper deduction.** The inverse tree of typical 3-adic units controls the size of a family of affine forms on **every** fixed positive progression. The change of quantifiers works because the conclusion counts columns. It never requires a particular integer to be typical. This is different from the [inverse search at one prescribed root](../../cards/inverse.md).
 

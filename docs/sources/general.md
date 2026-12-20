@@ -1,6 +1,6 @@
 # Source checks for the general principles
 
-[Search process](../search.md) · [27 full PDF hashes](../../evidence/general-sources.tsv) · [43 additional source records](../../evidence/bsd-digital-sources.csv) · [Collatz declarations](../../evidence/lean.tsv)
+[Search process](../search.md) · [32 full PDF hashes](../../evidence/general-sources.tsv) · [44 additional source records](../../evidence/bsd-digital-sources.csv) · [Collatz declarations](../../evidence/lean.tsv)
 
 Each entry below identifies a point where a hypothesis, error term or quantifier changed the proposed extension. The hash records identify downloaded files. For the Fingal-Surma supplement, hash the named PDF **inside** the release archive. The [separate lab record](bsd-digital.md) includes source-level checks of recent OpenAI and Anthropic work. These records are a reproducibility aid. A file hash says nothing about correctness.
 

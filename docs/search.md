@@ -13,7 +13,7 @@
 
 We used [Mali's Principia coordinator](https://github.com/makmanalp/principia-coordinator/tree/593f6ce3a8a0e7f885b966e74941a507a2455cff687494cd8b3d89c701ed7049) and its [19 December public release](https://github.com/makmanalp/principia-coordinator/releases/tag/index-2026-12-19). The manifest reports 127,395 records built at 18:50:02 UTC. The downloaded `unified_public.jsonl.gz` matched SHA-256 `cd739f854f492be522fc640d088c4da1fa27cf9fe50a5d75aad45acbc3c87544`.
 
-The [query log](../evidence/mali-queries.tsv) contains 303 distinct searches, including 14 `prior` calls. There were 84 empty results. It records the query, mode, requested number of hits, expansion flag, shown hits and up to five returned identifiers. Parse the TSV as quoted fields. A hit is a lead. An empty result is about this query and index only. The log omits retrieved document text and local session metadata.
+The [query log](../evidence/mali-queries.tsv) contains 543 distinct searches, including 21 `prior` calls. There were 215 empty results. It records the query, mode, requested number of hits, expansion flag, shown hits and up to five returned identifiers. Parse the TSV as quoted fields. A hit is a lead. An empty result is about this query and index only. The log omits retrieved document text and local session metadata.
 
 For a fresh copy on a Unix-like system with Git, Python and GitHub CLI, follow the upstream installation notes. Use the dated archive explicitly so that a later release does not change the corpus.
 
@@ -36,6 +36,10 @@ On Windows our one-time import used the native exclusive file lock for the build
 
 | Search lead | First result | What we used after checking |
 |---|---|---|
+| `"average" "odd" "late" Collatz` and `"Leen" "histogram"` | L217 and the oscillating first-arrival law | The [one-bit criterion](../cards/one-bit.md) uses a joint clock law with smoothing. The local histogram cannot be replaced by a bare Gaussian. |
+| `"PowerPairedUnit"` | The Front and Later split | [Single-arrow replacement](arguments/unary-extension.md) handles a range of the authorized joins. The path is still missing. |
+| `"Hart" "orientation"` | P-D04 | OpenAI’s indirect comparisons suggested the [path moment estimate](arguments/path-moments.md). The moment references came from a separate search. Pure meetings obey a triangle inequality. |
+| `"PairedOrbitCover"` and `"Knuth" "shortest"` | A price audit and an empty result respectively | The [minimum derivation argument](arguments/minimum-prices.md) came from following the scheduling problem into the external literature. It reconciles prices on paths of actual meetings. |
 | `"automatic" predictor` | D46 and the earlier one-base criterion | [Relative selector counts](../cards/automatic.md) need only adjacent merger and macroscopic interval control. [Inverse speed](arguments/column-count.md) also yields a larger lower bound on the number of digit columns. |
 | `"stopping times" "Applegate" source:corpus` | The $14/29$ certificate | Later inverse potentials, the speed ceiling, and [a fixed-depth obstruction](arguments/inverse-barrier.md) show exactly why an endpoint correction matters. |
 | `"non-singular" Assani` | Power boundedness | The averaged [finite-time law](arguments/endpoint-law.md) gives occupation control without constructing an invariant probability. The [signed-flow test](arguments/flow.md) compares aggregate error to boundary size. |

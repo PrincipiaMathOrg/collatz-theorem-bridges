@@ -1,6 +1,6 @@
 # Sources for the digital tests and common endpoint criteria
 
-Read alongside [binary influence and parity](../arguments/walsh.md), [thresholds and independent noise](../arguments/noise.md), [physical endpoint mixing](../arguments/mixing.md), and [a local recurrence test](../../cards/prime-square.md). The linked arguments are paper deductions. We inspected the passages and declarations below without rebuilding the upstream developments, verifying their entire dependency graphs or running a new Lean comparator. The [source manifest](../../evidence/bsd-digital-sources.csv) gives 43 public retrieval URLs, sizes and SHA-256 digests of the inspected files. GitHub paths use commit pins. Hosted Principia files may change.
+Read alongside [binary influence and parity](../arguments/walsh.md), [thresholds and independent noise](../arguments/noise.md), [physical endpoint mixing](../arguments/mixing.md), [directed path moments](../arguments/path-moments.md), and [a local recurrence test](../../cards/prime-square.md). The linked arguments are paper deductions. We inspected the passages and declarations below without rebuilding the upstream developments, verifying their entire dependency graphs or running a new Lean comparator. The [source manifest](../../evidence/bsd-digital-sources.csv) gives 44 public retrieval URLs, sizes and SHA-256 digests of the inspected files. GitHub paths use commit pins. Hosted Principia files may change.
 
 ## Mali search trail
 

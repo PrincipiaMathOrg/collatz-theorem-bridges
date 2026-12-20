@@ -42,3 +42,4 @@ Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FR
 Principia attachment,https://principia-math.com/api/ws/files/1a6c07cf1eaf5839b91d4a3dc7219b6a,232860,d6c3539e3f4a6eac4747803e0a0ea8dd1a271869463c591660e627cb9fbf5aca
 Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FLedger%2FEvenTriplingReduction.lean&raw=1,64607,002d0e566001b4861699b52dd5e690f8f11398450841423a28eb2b3b15706dc3
 Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FProgressionDensity.lean&raw=1,28179,3eb066ec91044f459a4c618f77e066cff842b177197e5367278a327245f3f660
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/BSD/C10/Match/Concentration.lean,4745,51388b773929a705b1b4dad8a530a7b49bc5a92e6a802f02ee04ca0fa087cbc9

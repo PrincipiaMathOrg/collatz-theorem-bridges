@@ -42,6 +42,41 @@ analytic	lit local	terminal exit no divergent orbit component	8	0	8	notes:n-7f56
 analytic	lit local	title:Brownian kind:work	8	1	4	oam:preprints/Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026 | oam:preprints/Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026 | corpus:W7221196302 | corpus:W7221088804
 analytic	lit local	title:coalescence kind:work	8	1	8	ccc:Wu1995 | corpus:W4321105488 | corpus:W3026748156 | ccc:Novgorodtsev2026b | corpus:W7237211427
 analytic	lit local	title:renewal kind:work	8	1	7	oam:preprints/Renewal-and-changes-of-law-for-critical-honeycomb-walks-September-26-2026 | corpus:W7240946930 | corpus:W7152050489 | corpus:W7153769917 | corpus:W7160070326
+column counts	lit local	"""Fekete"" ""growth rate"""	8	0	0	""
+column counts	lit local	"""Fekete"" ""inverse"" Collatz"	8	0	0	""
+column counts	lit local	"""Hausdorff dimension"" ""Syracuse"""	8	0	3	notes:n-80477cea9b | corpus:W7252923421 | corpus:W7135217789
+column counts	lit local	"""Leen"" ""Theta"" ""path"""	8	0	0	""
+column counts	lit local	"""binary"" ""intercept"" ""Collatz"""	8	0	3	notes:n-c1d0427ff3 | atlas:P-W01 | corpus:W7140033594
+column counts	lit local	"""column"" ""width"" ""predictor"""	8	0	0	""
+column counts	lit local	"""entropy"" ""3-adic"" ""Leen"""	8	0	2	corpus:W7221118183 | corpus:W7234901014
+column counts	lit local	"""intercept"" ""parity word"" ""Hart"""	8	0	0	""
+column counts	lit local	"""inverse trees"" ""branching"""	8	0	8	atlas:P-I02 | corpus:W7167547077 | corpus:W7165769372 | corpus:W7247693063 | corpus:W7170159996
+column counts	lit local	"""multiplicity"" ""inverse words"""	8	0	0	""
+column counts	lit local	"""normalized forms"" ""Hart"""	8	0	0	""
+column counts	lit local	"""residue"" ""ones ratio"" Leen"	8	0	0	""
+column counts	lit local	"""shift"" ""affine"" ""parity words"""	8	0	5	work:lit-moonshot4.md | work:lit-rag-2.md | work:goober22-mining.md | work:lit-rag-3.md | work:past-the-walls.md
+column counts	lit local	"""submultiplicative"" ""column"" ""Collatz"""	8	0	0	""
+column counts	lit local	"""supermultiplicative"" ""Collatz"""	8	0	0	""
+column counts	prior	The maximal number of different endpoint classes of a fixed-weight binary shortcut word is supermultiplicative in its length.	8	0	6	W2506960244 | W7218474318 | oam:preprints/An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026 | ccc:Manoharan2026-12-15 | W4403224448
+conditioned endpoints	lit local	"""3-adic"" ""concentration"" Collatz"	8	0	1	corpus:W7240946930
+conditioned endpoints	lit local	"""Extremal stopping-time coefficients"""	8	0	2	corpus:W7221356756 | corpus:doi:10.5281/zenodo.25106985
+conditioned endpoints	lit local	"""Fingal"" ""potential"""	8	0	1	corpus:W7244890714
+conditioned endpoints	lit local	"""Syracuse"" ""collision probability"""	8	0	1	corpus:W7252923421
+conditioned endpoints	lit local	"""Tao"" ""3-adic"" distribution"	8	0	8	notes:n-7b44cbf1ac | corpus:doi:10.5281/zenodo.25018129 | corpus:W7225102968 | corpus:W7221118183 | corpus:W7249939878
+conditioned endpoints	lit local	"""Tao"" ""Syrac"" ""Fourier"""	8	0	0	""
+conditioned endpoints	lit local	"""Tao"" ""equidistribution"" ""Collatz"""	8	0	2	corpus:doi:10.5281/zenodo.19683191 | corpus:W7168164656
+conditioned endpoints	lit local	"""anchor"" ""S52"" inverse"	8	0	0	""
+conditioned endpoints	lit local	"""backward"" ""weight"" ""endpoint"""	8	0	2	work:lit-scout-web.md | work:goober22-mining.md
+conditioned endpoints	lit local	"""conditional"" ""inverse"" ""endpoint"" Collatz"	8	0	6	atlas:H28 | corpus:doi:10.5281/zenodo.25342743 | corpus:W7172423576 | corpus:W7172409189 | work:lit-scout-web.md
+conditioned endpoints	lit local	"""geometric waiting"" ""inverse"""	8	0	0	""
+conditioned endpoints	lit local	"""geometric"" ""odd gaps"" Syracuse"	8	0	0	""
+conditioned endpoints	lit local	"""inverse"" ""ternary"" ""residue"""	8	0	8	atlas:P-I02 | corpus:doi:10.5281/zenodo.22716219 | notes:n-410b37973e | atlas:P-Y01 | corpus:W7213591413
+conditioned endpoints	lit local	"""parity"" ""concentration"" ""3-adic"""	8	0	0	""
+conditioned endpoints	lit local	"""terminal reward"" ""roots"""	8	0	0	""
+conditioned endpoints	lit local	"""terminal"" ""reward"" ""cofactor"""	8	0	0	""
+conditioned endpoints	lit local	"""uniform"" ""inverse"" ""affine"" Collatz"	8	0	3	corpus:W7152050489 | corpus:W7213348953 | work:lit-moonshot4.md
+conditioned endpoints	lit local	"""valuation"" ""parity words"""	8	0	5	notes:n-29e0466b6f | corpus:W7224036348 | corpus:W7223895472 | corpus:W7237340817 | work:lit-scout-zenodo.md
+conditioned endpoints	prior	A uniform inverse parity tree meets a prescribed terminal congruence at a smaller stripped cofactor under x=3^h Z-1.	8	0	6	ccc:Inclan2026b | sc:chen-parity-free-exact-one-marker | oam:preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026 | W7248551285 | sc:chen-prescribed-parity-exact-one-marker
 cycle words	lit local	Levin gcd	8	0	8	notes:n-692d5f8518 | fc:FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean:eswarathasan_levine_harmonic_conjecture | fc:FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean:eswarathasan_levine_harmonic_primes_infinite | fc:FormalConjectures/Wikipedia/PollocksConjecture.lean:pollock_tetrahedral.salzer_levine | fc:FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean:eswarathasan_levine_three_elements_subset
 cycle words	lit local	S-unit	8	0	8	notes:n-129f36a020 | notes:n-893cff2ca8 | notes:n-1c0b57e2f6 | notes:n-f9e528e909 | notes:n-aefeb12430
 cycle words	lit local	source:aac EffectiveSubspace	5	0	1	aac:statement:EffectiveSubspace
@@ -239,6 +274,35 @@ lab and digital	lit local	polynomial threshold source:oam	6	1	6	oam:preprints/Av
 lab and digital	lit local	prime power recurrence	6	1	6	notes:n-800c8ed0f7 | notes:n-a331d27a40 | notes:n-1c34298b70 | notes:n-64dbfa59a7 | fc:FormalConjectures/Paper/CasasAlvero.lean:casas_alvero.prime_power
 lab and digital	lit local	rational generating series recurrence	6	1	6	notes:n-126c47eb8b | atlas:fam:A07 | ccc:Venturini1992 | notes:n-da7589e101 | fc:FormalConjectures/OEIS/396843.lean:series
 lab and digital	lit local	sensitivity	6	1	6	fc:FormalConjectures/Paper/StrongSensitivityConjecture.lean:sensitivity | notes:n-63cf25dd55 | notes:n-3ce7a4401b | notes:n-7fa581193a | notes:n-5d07cc06dc
+late parity	lit local	"""Collatz"" ""odd"" ""occupation"""	8	0	8	notes:n-cc3058b82d | corpus:W7163825495 | notes:n-68b1389e58 | corpus:W7202158461 | corpus:W7221097981
+late parity	lit local	"""Leen"" ""histogram"""	8	0	5	notes:n-e1b72ef90f | corpus:W7221142096 | corpus:W7221097981 | corpus:W7221196302 | work:synthesis-evening.md
+late parity	lit local	"""S27"" ""frequencies"""	8	0	1	atlas:S27
+late parity	lit local	"""annealed"" Collatz"	8	0	8	notes:n-a855c87182 | notes:n-30398d0836 | notes:n-ecbcf62fb2 | notes:n-40dea71ca3 | corpus:W7202254261
+late parity	lit local	"""average"" ""odd"" ""late"" Collatz"	8	0	2	atlas:L217 | atlas:L053
+late parity	lit local	"""averaged"" ""stopping"" ""ratio"""	8	0	1	corpus:W7207519145
+late parity	lit local	"""clock"" ""5j"" ""odd"""	8	0	2	atlas:P-F02 | atlas:P-A12
+late parity	lit local	"""convergence"" ""half"" ""parity"""	8	0	4	work:past-the-walls.md | work:lit-deep-read.md | work:lit-frontier.md | work:lit/litnote.md
+late parity	lit local	"""fixed-time"" ""odd"" Collatz"	8	0	2	corpus:oa:W7252523795 | corpus:W7152050489
+late parity	lit local	"""invariant"" ""escape"" ""parity"""	8	0	0	""
+late parity	lit local	"""local"" ""arrival"" ""histogram"""	8	0	0	""
+late parity	lit local	"""odd density"" source:corpus"	8	0	1	corpus:W7203479989
+late parity	lit local	"""odd"" ""balanced"" ""mean"""	8	0	4	atlas:L-e87cf3456e1 | atlas:L-880215d4f73 | corpus:W7172305059 | corpus:W7239387484
+late parity	lit local	"""one date"" ""cycle"""	8	0	0	""
+late parity	lit local	"""ones-ratio"" ""average"" convergence"	8	0	0	""
+late parity	lit local	"""parity bias"" ""Collatz"""	8	0	0	""
+late parity	lit local	"""parity"" ""Collatz"" source:oam"	8	0	0	""
+late parity	lit local	"""parity"" ""after"" ""minimum"" Leen"	8	0	6	atlas:P-Z21 | atlas:L083 | atlas:H114 | work:lit-frontier.md | work:lit-moonshot4.md
+late parity	lit local	"""parity"" ""drift"" ""time average"""	8	0	0	""
+late parity	lit local	"""parity"" ""frequency"" ""conjecture"""	8	0	3	atlas:D40 | corpus:W7136210306 | corpus:W7204961025
+late parity	lit local	"""parity"" ""post-minimum"""	8	0	0	""
+late parity	lit local	"""parity"" ""window"" ""density"""	8	0	4	corpus:W7214676410 | corpus:W7214028015 | work:lit/litnote.md | work:lit-scout-web.md
+late parity	lit local	"""phase"" ""date"" ""The integer"""	8	0	0	""
+late parity	lit local	"""renewal"" ""parity"""	8	0	2	atlas:L087 | corpus:W7240106570
+late parity	lit local	"""stopping time"" ""local limit"" Leen"	8	0	0	""
+late parity	lit local	"""valuation"" ""odd"" ""orbit"""	8	0	8	atlas:S27 | atlas:H54 | atlas:H55 | corpus:W7163647494 | atlas:H35
+late parity	prior	A late time average at most half of odd shortcut inputs implies convergence of every Collatz orbit.	8	0	6	W2563812577 | W4410036968 | W2089218984 | W3038600788 | W2972077893
+late parity	prior	An escaping orbit supplies positive average excess over one half of the observed odd inputs at a fixed late date.	8	0	6	W2563812577 | W283643702 | ccc:Cadogan1991 | W2151214850 | sc:moore-fixed-radius
+late parity	prior	If typical trajectories have nearly balanced parity after their global minima, all trajectories converge to the trivial cycle.	8	0	6	oam:preprints/Nearly-minimal-maxima-and-positive-minima-of-Littlewood-polynomials-October-5-2026 | W2738730401 | oam:preprints/Regular-trajectories-pruning-and-quantum-parity-September-24-2026 | ccc:Timjicht2021 | md:even-interior-causal-intervals-bd-action-minima
 least time	lit local	"""Ahead"" ""paired"" clock"	10	0	0	""
 least time	lit local	"""Collatz"" ""clock"" ""quantile"""	10	0	0	""
 least time	lit local	"""Collatz"" ""ray"" ""9t+2"""	10	0	0	""
@@ -272,6 +336,182 @@ least time	lit local	"""stopping"" ""Collatz"" ""every"" source:corpus"	10	0	10	
 least time	lit local	"""stopping"" ""times"" ""total"" ""inverse"""	10	0	6	corpus:W2052907969 | corpus:W7250740904 | corpus:W7155540300 | corpus:W7213591413 | corpus:W7240100751
 least time	lit local	"""time"" Cheeger hitting ""ergodic"""	10	0	10	corpus:W7204881535 | corpus:doi:10.5281/zenodo.18879361 | corpus:W7164675096 | corpus:W4405301150 | corpus:W7201974405
 least time	lit local	"""weighted"" ""sparsifier"""	10	0	0	""
+paired prices	lit local	"""18808"" ""issuer"""	10	0	0	""
+paired prices	lit local	"""18808"" ""siblings"""	10	0	1	notes:n-7f0d54fc74
+paired prices	lit local	"""Collatz"" ""Pareto"" ""price"""	10	0	0	""
+paired prices	lit local	"""Collatz"" ""Poincaré"""	10	0	10	corpus:W7134921931 | corpus:W7134200316 | corpus:W7134201317 | corpus:doi:10.5281/zenodo.15164501 | corpus:W7212036088
+paired prices	lit local	"""Collatz"" ""confluence"""	10	0	10	corpus:W7240256373 | notes:n-e414528f79 | corpus:W7225296305 | corpus:W7160926744 | work:lit-scout-web.md
+paired prices	lit local	"""Collatz"" ""connectivity"" ""invariant"""	10	0	10	corpus:W2009168589 | corpus:W3080858956 | corpus:W7225109511 | corpus:W7212872126 | corpus:W7171632174
+paired prices	lit local	"""Collatz"" ""isoperimetric"""	10	0	0	""
+paired prices	lit local	"""Collatz"" ""resistance"""	10	0	10	corpus:W7165120256 | corpus:doi:10.5281/zenodo.15484231 | corpus:W3184006082 | corpus:W3145915201 | corpus:doi:10.5281/zenodo.19208950
+paired prices	lit local	"""OneFamilySparse"" ""marked"""	10	0	0	""
+paired prices	lit local	"""Pareto"" ""Sparse"""	10	0	0	""
+paired prices	lit local	"""Pareto"" ""first failure"""	10	0	0	""
+paired prices	lit local	"""Row314CoupledMinima"""	10	0	4	atlas:L-9003cf9e083 | atlas:L-4b7f18a0800 | atlas:L-576c34e853f | atlas:L-603203385cc
+paired prices	lit local	"""Row314CriticalTransfer"""	10	0	10	notes:n-9301c548fa | notes:n-909e31453b | notes:n-554edb1224 | notes:n-fb7f5be83f | notes:n-548a6e7365
+paired prices	lit local	"""Row314InvariantMinimaClient"""	10	0	0	""
+paired prices	lit local	"""Sparse"" ""V price"""	10	0	0	""
+paired prices	lit local	"""Sparse"" ""aligned"""	10	0	6	notes:n-25db97332d | notes:n-4e5bae796d | atlas:fam:VCHL20 | atlas:CH-L20 | atlas:CH-L21
+paired prices	lit local	"""Sparse"" ""joint"" ""Below"""	10	0	7	atlas:L-34f5c5c3293 | atlas:L-576c34e853f | atlas:L177 | atlas:D76 | atlas:L-d7d9ee0be97
+paired prices	lit local	"""Sparse"" ""two minima"""	10	0	0	""
+paired prices	lit local	"""aligned"" ""first"" ""Sparse"" ""buyer"""	10	0	0	""
+paired prices	lit local	"""aligned"" ""issuers"""	10	0	0	""
+paired prices	lit local	"""aligned"" ""live"" ""sparse"""	10	0	0	""
+paired prices	lit local	"""anchored"" ""Sparse"" ""W"""	10	0	1	work:goober22-mining.md
+paired prices	lit local	"""binary labels"" ""spectral"""	10	0	0	""
+paired prices	lit local	"""biobjective"" ""epsilon"" source:corpus"	10	0	0	""
+paired prices	lit local	"""bottleneck"" ""rank"" ""minimum"""	10	0	0	""
+paired prices	lit local	"""coherent"" ""failure"" ""cuts"""	10	0	0	""
+paired prices	lit local	"""common"" ""incoming"" ""lifts"""	10	0	0	""
+paired prices	lit local	"""contraction principle"" ""cut"""	10	0	0	""
+paired prices	lit local	"""critical"" ""active"" ""rank"" ""Row314"""	10	0	0	""
+paired prices	lit local	"""critical"" ""joint"" ""minima"""	10	0	0	""
+paired prices	lit local	"""critical"" ""same"" ""prices"" ""label"""	10	0	0	""
+paired prices	lit local	"""delay"" ""25"" ""donor"""	10	0	0	""
+paired prices	lit local	"""efficient"" ""unsupported"" ""Chebyshev"" source:corpus"	10	0	0	""
+paired prices	lit local	"""first prices"" ""Sparse"""	10	0	0	""
+paired prices	lit local	"""first"" ""cut"" ""Jacobi"""	10	0	1	atlas:P-Y26
+paired prices	lit local	"""first"" ""failed"" ""price"" ""sparse"""	10	0	4	atlas:L178 | atlas:S44 | atlas:P-Y26 | work:goober22-mining.md
+paired prices	lit local	"""lexicographic"" ""criterion"" ""Collatz"""	10	0	0	""
+paired prices	lit local	"""matroid"" ""cocircuit"" ""graph"""	10	0	0	""
+paired prices	lit local	"""maximal vectors"" ""two"""	10	0	0	""
+paired prices	lit local	"""maximal"" ""failure"" ""network"" source:corpus"	10	0	0	""
+paired prices	lit local	"""minimal"" ""W"" ""price"""	10	0	2	atlas:L335 | work:lit-deep-read.md
+paired prices	lit local	"""mixed"" ""W"" ""V"" ""rank"""	10	0	4	work:germ-price-table.md | work:lit-deep-read.md | work:consolidation-314-line.md | work:lit-frontier.md
+paired prices	lit local	"""multiparameter persistence"" ""rank"" source:corpus"	10	0	0	""
+paired prices	lit local	"""multistate"" ""minimal cut"" source:corpus"	10	0	0	""
+paired prices	lit local	"""non-dominated"" ""weighted sum"" source:corpus"	10	0	0	""
+paired prices	lit local	"""parallel"" ""edge"" ""graph"" source:corpus"	10	0	1	corpus:W3013440668
+paired prices	lit local	"""price"" ""staircase"" ""Sparse"""	10	0	0	""
+paired prices	lit local	"""rank"" ""continuous"" ""buyers"""	10	0	0	""
+paired prices	lit local	"""sibling"" ""Sparse"" ""buyer"""	10	0	3	notes:n-e79bf3adf8 | notes:n-766bfc0a8e | atlas:S04
+paired prices	lit local	"""sparse"" ""separating"" ""W"""	10	0	3	notes:n-e5731b34d5 | atlas:P-Y12 | atlas:D100
+paired prices	lit local	"""strict"" ""invoice"" ""invariant"""	10	0	0	""
+paired prices	lit local	"""trit"" ""aligned"""	10	0	2	notes:n-2ef7887b94 | atlas:fam:N02
+paired prices	lit local	"""two prices"" ""issuer"""	10	0	0	""
+paired prices	lit local	"""two prices"" ""joint"""	10	0	1	atlas:L335
+paired prices	lit local	"""virtual rank"" ""Collatz"""	10	0	0	""
+paired prices	lit local	"""weighted sum"" ""Pareto"" source:corpus"	10	0	0	""
+path moments	lit local	"""BSD"" ""cocycle"""	8	0	0	""
+path moments	lit local	"""Christoffel"" ""function"" probability"	8	0	2	corpus:W7171670380 | corpus:doi:10.5281/zenodo.24113412
+path moments	lit local	"""Cocycle"" ""Gram"" source:oam"	8	0	0	""
+path moments	lit local	"""Gram"" ""Hart"""	8	0	0	""
+path moments	lit local	"""Gram"" ""operator"" ""coverage"""	8	0	0	""
+path moments	lit local	"""Hart"" ""Krawtchouk"""	8	0	0	""
+path moments	lit local	"""Hart"" ""orientation"""	8	0	3	atlas:L203 | atlas:P-D04 | atlas:L199
+path moments	lit local	"""Krawtchouk"" ""Christoffel"""	8	0	0	""
+path moments	lit local	"""Krawtchouk"" ""binary"""	8	0	0	""
+path moments	lit local	"""Krawtchouk"" ""moment"""	8	0	0	""
+path moments	lit local	"""anti-concentration"" ""Boolean"" source:oam"	8	0	0	""
+path moments	lit local	"""common"" ""path"" collisions Collatz"	8	0	8	notes:n-c04788bf84 | notes:n-015437e633 | notes:n-ff5aed853c | notes:n-c7b3abf84e | notes:n-235cfa8c6e
+path moments	lit local	"""indirect"" ""paths"" ""Collatz"""	8	0	1	corpus:W4413942162
+path moments	lit local	"""k-wise independent"""	8	0	0	""
+path moments	lit local	"""limited independence"" ""moments"""	8	0	0	""
+path moments	lit local	"""maximum probability"" ""k-wise"""	8	0	0	""
+path moments	lit local	"""positive"" ""atom"" ""limited independence"""	8	0	0	""
+path moments	lit local	"""second moment"" ""contact"""	8	0	0	""
+path moments	lit local	"""spectral concentration"" source:oam"	8	0	0	""
+path moments	lit local	"""synchronization"" ""spectral"" ""Collatz"""	8	0	3	corpus:W7164560451 | corpus:W7169716100 | corpus:doi:10.5281/zenodo.20771677
+path moments	lit local	"""truncated moment problem"""	8	0	0	""
+path moments	lit local	"""two-sided"" ""survivors"" ""Hart"""	8	0	0	""
+path moments	prior	A low-degree moment bound for certified affine comparison paths controls the probability that every directed path fails simultaneously.	8	0	6	sc:path-pairable-degree | oam:preprints/Midpoint-convexity-from-bounded-tree-potentials-and-path-costs-September-27-2026 | sc:berge-strong-directed-cographs | md:sendov-critical-gap | oam:preprints/Bounded-degree-coboundary-expanders-in-every-dimension-September-24-2026
+path moments	prior	Orthogonal projection onto a Gram space yields an upper bound on the all-zero atom of a family of Boolean indicators.	8	0	6	ccc:Rozier2022 | ccc:Belaga2003 | oam:preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026 | ccc:Inclan2026 | pa:collaboration/sensitivity-versus-degree-boolean-polynomials
+proof rules	lit local	"""Fourier"" ""invariant"""	8	0	2	notes:n-a0994cf289 | corpus:W7204824573
+proof rules	lit local	"""Fourier"" ""pseudorandom"" ""invariant"""	8	0	0	""
+proof rules	lit local	"""Friedman"" ""expander"""	8	0	0	""
+proof rules	lit local	"""Gabber"" ""Galil"""	8	0	0	""
+proof rules	lit local	"""Green"" ""removal"" ""groups"""	8	0	0	""
+proof rules	lit local	"""Hoory"" ""expander"""	8	0	0	""
+proof rules	lit local	"""Horn"" ""derivation"""	8	0	0	""
+proof rules	lit local	"""Horn"" ""satisfiability"""	8	0	1	fc:FormalConjectures/Wikipedia/BatemanHornConjecture.lean:bateman_horn_conjecture
+proof rules	lit local	"""Horn"" ""strongly connected"""	8	0	0	""
+proof rules	lit local	"""Inselmann"" ""power"" ""descent"""	8	0	0	""
+proof rules	lit local	"""PowerInterior"" ""nested"""	8	0	0	""
+proof rules	lit local	"""PowerPairedSplit"""	8	0	0	""
+proof rules	lit local	"""PowerPairedStrict"" fork"	8	0	8	notes:n-d4d6eabf62 | notes:n-00b242cc68 | notes:n-a2a1af2f28 | notes:n-428884455b | notes:n-2fd6cde767
+proof rules	lit local	"""PowerPairedUnit"""	8	0	8	notes:n-08871a406e | notes:n-4a0b83bc1d | notes:n-0c9eb2249d | notes:n-ce100c64fc | notes:n-cd078f1403
+proof rules	lit local	"""PowerPairedUnit"" ""one_mod"""	8	0	2	notes:n-6dc2866827 | notes:n-cd078f1403
+proof rules	lit local	"""PowerSixTriple"" ""hit"""	8	0	3	notes:n-62b9d036da | notes:n-815f7c8e6a | notes:n-c450b99a16
+proof rules	lit local	"""PowerTriplingBand"" ""seven"""	8	0	0	""
+proof rules	lit local	"""S46"" ""count"""	8	0	5	notes:n-26949c1b6a | notes:n-9533bc6f61 | notes:n-999a0a02eb | notes:n-aa1ae5045f | notes:n-4a0b83bc1d
+proof rules	lit local	"""S46"" ""height"""	8	0	8	notes:n-13f3eddebc | notes:n-766c6f45cd | notes:n-f40f8fbdec | notes:n-2ae0a099e2 | notes:n-4a0b83bc1d
+proof rules	lit local	"""S46"" transport"	8	0	8	notes:n-bf6a45b4ec | notes:n-c3a31eb570 | notes:n-ff5f679134 | notes:n-428884455b | notes:n-1f8bd6533b
+proof rules	lit local	"""Schur triples"""	8	0	2	fc:FormalConjectures/ErdosProblems/483.lean:not_forces_one_one | fc:FormalConjectures/ErdosProblems/483.lean:Forces
+proof rules	lit local	"""Schur"" ""invariant"""	8	0	0	""
+proof rules	lit local	"""Tanner"" ""stopping"""	8	0	0	""
+proof rules	lit local	"""Terras"" ""density"" ""uniform"""	8	0	6	erd:library/number_theory/terras_1976_stopping_time_problem | work:lit-scout-web.md | work:lit-scout-zenodo.md | work:lit/litnote.md | work:lit-moonshot4.md
+proof rules	lit local	"""Terras"" ""exceptional"""	8	0	4	corpus:W7225125057 | corpus:W4226519389 | work:lit-scout-web.md | work:outside-critique-assessment.md
+proof rules	lit local	"""additive"" ""coalescence"""	8	0	1	atlas:L299
+proof rules	lit local	"""additive"" ""density"" ""invariant"""	8	0	2	corpus:doi:10.5281/zenodo.21975713 | corpus:doi:10.5281/zenodo.19010280
+proof rules	lit local	"""affine"" ""three"" ""density"""	8	0	8	corpus:W7214630175 | work:lit-frontier.md | work:lit-rag-3.md | corpus:W7207793240 | corpus:hal:hal-05748420
+proof rules	lit local	"""alternating"" ""reachability"""	8	0	3	notes:n-92622e3bb8 | atlas:P-L13 | atlas:LX-d123054965e
+proof rules	lit local	"""arithmetic progressions"" ""Collatz"" ""invariant"""	8	0	3	corpus:W4414682842 | corpus:W7155569687 | corpus:W7221196302
+proof rules	lit local	"""bootstrap percolation"" ""graph"""	8	0	0	""
+proof rules	lit local	"""bootstrap"" ""sets"" source:oam"	8	0	0	""
+proof rules	lit local	"""column"" ""one-price"""	8	0	0	""
+proof rules	lit local	"""degree"" ""small"" ""graph"""	8	0	0	""
+proof rules	lit local	"""expander graph"" decoding"	8	0	1	fc:FormalConjectures/ErdosProblems/1182.lean:erdos_1182.variants.brandt
+proof rules	lit local	"""expander"""	8	0	8	notes:n-bc79f3293f | notes:n-19e62303ea | notes:n-f9717d9cf1 | notes:n-8338bbf28c | notes:n-8f3ed90be9
+proof rules	lit local	"""expansion"" ""stopping set"""	8	0	0	""
+proof rules	lit local	"""fort"" ""bootstrap"""	8	0	0	""
+proof rules	lit local	"""graph"" ""expansion"" source:oam"	8	0	0	""
+proof rules	lit local	"""hypergraph"" ""flow"""	8	0	0	""
+proof rules	lit local	"""hypergraph"" ""reachability"""	8	0	0	""
+proof rules	lit local	"""hypergraph"" source:oam"	8	0	1	oam:preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026
+proof rules	lit local	"""linear forms"" ""uniformity"""	8	0	6	aac:structure:ArithmeticProofFramework.ZerosVariant.ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel | atlas:L312 | corpus:W7134162841 | corpus:W7143345836 | corpus:W7221346247
+proof rules	lit local	"""one-price"" ""two-premise"""	8	0	0	""
+proof rules	lit local	"""one-price"" ""unary"""	8	0	0	""
+proof rules	lit local	"""parity"" ""square-root"" ""descent"""	8	0	5	atlas:L259 | atlas:L260 | work:lit-frontier.md | work:goober22-mining.md | work:lit-scout-zenodo.md
+proof rules	lit local	"""peeling"" ""graph"""	8	0	0	""
+proof rules	lit local	"""progressions"" ""mixing"" ""independence"""	8	0	3	atlas:L201 | atlas:L026 | work:lit-frontier.md
+proof rules	lit local	"""signed"" ""derivation"" ""join"""	8	0	0	""
+proof rules	lit local	"""small bias"" ""expander"""	8	0	0	""
+proof rules	lit local	"""small set"" ""expansion"""	8	0	1	corpus:W4394972084
+proof rules	lit local	"""sparse"" ""constraint"" source:oam"	8	0	0	""
+proof rules	lit local	"""stopping sets"" sparse"	8	0	4	notes:n-deaa2e04b4 | work:vj-vs-terras/README.md | notes:n-5cb23ea59a | work:lit-cantor/MEMO.md
+proof rules	lit local	"""stopping"" ""expander"""	8	0	3	corpus:W7164827078 | corpus:oa:W7252523795 | work:strategist-goober17.md
+proof rules	lit local	"""ternary"" ""mixing"" ""invariant"""	8	0	2	corpus:doi:10.5281/zenodo.19010280 | work:lit-deep-read.md
+proof rules	lit local	"""two-premise"" ""cut"" ""sparse"""	8	0	0	""
+proof rules	lit local	"""two-premise"" ""graph"""	8	0	0	""
+proof rules	lit local	"""two-premise"" ""power"""	8	0	0	""
+rank design	lit local	"""Bellman"" ""Ford"""	8	0	1	corpus:doi:10.5281/zenodo.17244623
+rank design	lit local	"""Collatz"" ""backward"" ""odd steps"""	8	0	2	work:lit-rag-2.md | work:lit-deep-read.md
+rank design	lit local	"""Dijkstra"""	8	0	1	notes:n-10eb8383a4
+rank design	lit local	"""Foster"" ""Lyapunov"""	8	0	3	notes:n-ca1aade13a | corpus:W7103993625 | corpus:W7202251244
+rank design	lit local	"""Hall"" ""matching"" ""Collatz"""	8	0	0	""
+rank design	lit local	"""Hit"" ""bounded clocks"" ""Collatz"""	8	0	2	work:lit-rag-2.md | work:lit-deep-read.md
+rank design	lit local	"""Knuth"" ""shortest"""	8	0	0	""
+rank design	lit local	"""PairedGapTransfer"""	8	0	0	""
+rank design	lit local	"""PairedOrbitCover"""	8	0	3	notes:n-9822eaccd2 | notes:n-5dfa6a1215 | notes:n-fb357d45fe
+rank design	lit local	"""PairedOrbitTurns"""	8	0	0	""
+rank design	lit local	"""Zorn"" ""Collatz"""	8	0	0	""
+rank design	lit local	"""bounded clocks"" ""earlier"""	8	0	1	work:lit/litnote.md
+rank design	lit local	"""clock"" ""power"" ""transfer"""	8	0	8	atlas:fam:N06 | atlas:D69 | atlas:L318 | atlas:P-H11 | atlas:L320
+rank design	lit local	"""clock"" ""signed"" ""ancestor"""	8	0	1	work:lit-rag-2.md
+rank design	lit local	"""component"" ""anchor"" ""right"""	8	0	0	""
+rank design	lit local	"""directed"" ""rank"" ""well-founded"""	8	0	3	atlas:L240 | work:goober22-mining.md | corpus:W7166878917
+rank design	lit local	"""distance"" ""hypergraph"""	8	0	0	""
+rank design	lit local	"""dynamic programming"" ""paths"""	8	0	1	corpus:W7150215854
+rank design	lit local	"""earlier source"" ""Collatz"""	8	0	0	""
+rank design	lit local	"""earliest arrival"""	8	0	0	""
+rank design	lit local	"""earliest"" ""schedule"""	8	0	0	""
+rank design	lit local	"""first"" ""ordinary"" ""class"" ""HitUniversal"""	8	0	0	""
+rank design	lit local	"""generalization"" ""Dijkstra"" ""algorithm"""	8	0	0	""
+rank design	lit local	"""inverse"" ""clock"" ""bounded"""	8	0	8	notes:n-57881955f5 | notes:n-8b03d5e9b7 | notes:n-2fb415cb88 | notes:n-03c0408b52 | atlas:L130
+rank design	lit local	"""inverse"" ""generating"" ""Collatz"""	8	0	8	corpus:W2052907969 | corpus:W7167092118 | corpus:doi:10.5281/zenodo.22902859 | corpus:W4407074629 | corpus:W7128179882
+rank design	lit local	"""long chains"" ""referrals"""	8	0	0	""
+rank design	lit local	"""mass transport"" ""orbit"""	8	0	0	""
+rank design	lit local	"""min-plus"""	8	0	2	notes:n-3566ff3814 | notes:n-7c92637d57
+rank design	lit local	"""negative cycle"" ""inverse tree"""	8	0	1	corpus:doi:10.5281/zenodo.22718738
+rank design	lit local	"""negative"" ""fixed point"" ""right"""	8	0	1	work:past-the-walls.md
+rank design	lit local	"""price"" ""common order"""	8	0	0	""
+rank design	lit local	"""price"" ""lower"" ""right"" ""left"""	8	0	3	atlas:S32 | work:goober22-mining.md | work:lit-deep-read.md
+rank design	lit local	"""price"" ""right"" ""left"" ""power"""	8	0	2	atlas:LF-d8c8e22b734 | work:lit-deep-read.md
+rank design	lit local	"""reversible"" ""conductance"" ""flow"""	8	0	0	""
+rank design	lit local	"""shortest path"" ""min"""	8	0	1	notes:n-0305429dbf
+rank design	lit local	"""three requests"" ""left"""	8	0	0	""
+rank design	lit local	"""threshold"" ""257"" ""4608"""	8	0	0	""
+rank design	lit local	"""two-cover"" ""schedule"""	8	0	0	""
 terminal graphs	lit local	"""Brownian"" ""Leen"" minimum source:corpus"	10	0	4	corpus:W7221196302 | corpus:W7221088804 | corpus:W7221079292 | corpus:W7221159728
 terminal graphs	lit local	"""Ford"" ""Fulkerson"""	10	0	0	""
 terminal graphs	lit local	"""Inselmann"" ""maximum"" ""orbit"""	10	0	0	""
