@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Collatz theorem bridges · Principia</title>
+<style>
+:root{--ink:#172d33;--muted:#49636a;--paper:#fcfbf7;--line:#d8dfda;--green:#086655;--accent:#d9eee6}
+*{box-sizing:border-box}body{background:var(--paper);margin:0;color:var(--ink);font:16px/1.54 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main,nav,footer,.tools{max-width:1120px;padding-inline:32px;margin:auto}a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration:underline}a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #f3a752;outline-offset:2px}
+nav{display:flex;gap:24px;align-items:center;padding-block:21px;font-size:.86rem;flex-wrap:wrap}nav a{text-decoration:none}nav b{letter-spacing:.11em;margin-right:auto}
+header{padding-block:45px 37px}header .eyebrow,.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--green)}.eyebrow span{padding-inline:.24rem}h1,h2,.rank{font-family:Georgia,"Times New Roman",serif;font-weight:400}h1{font-size:clamp(38px,6vw,66px);line-height:1.1;letter-spacing:-.035em;margin:.25em 0}header p{margin:.5em 0;max-width:790px;font-size:1.11rem}header small,.meta small{color:var(--muted)}header small{display:block;margin-top:17px}
+.filters{background:#eef3ee;border-block:1px solid var(--line);position:sticky;top:0;z-index:1}.tools{display:flex;align-items:end;gap:16px;padding-block:16px}.tools label{flex:1 1 0;min-width:0;font-size:.79rem;font-weight:600}.tools label:first-child{flex:2.2}input,select,button{font:inherit;color:inherit;padding:9px 11px;border:1px solid #a4bdb4;border-radius:5px;background:white;height:42px}input,select{font-size:.93rem;width:100%;margin-top:5px;font-weight:400}button{font-size:.9rem;cursor:pointer;font-weight:600;color:var(--green)}button:hover{background:var(--accent)}
+#summary{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.86rem;padding-block:23px 17px}
+article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;border-top:1px solid var(--line);padding-block:32px}
+[hidden]{display:none!important}.rank{font-size:34px;color:#84724e;font-variant-numeric:tabular-nums;line-height:1.15}h2{font-size:1.87rem;letter-spacing:-.02em;margin:4px 0;line-height:1.2}h2 a{color:var(--ink);text-decoration:none}.body{overflow-wrap:anywhere}.body p{margin:12px 0}.body .author{font-size:.91rem;color:var(--muted);margin:7px 0 16px}.next{border-left:3px solid #88b6a4;padding:.05rem 1rem;margin-top:18px}.next b{font-size:.85rem;color:var(--green)}.next p{margin:2px 0}.meta{display:flex;align-items:flex-start;flex-direction:column;gap:12px;padding-top:4px}.meta span{background:var(--accent);color:#064f43;font-size:.84rem;font-weight:650;padding:4px 11px;border-radius:4px}.meta small{display:block;line-height:1.45}.meta a{font-size:.88rem;margin-top:6px}footer{border-top:1px solid var(--line);padding-block:35px;color:var(--muted);font-size:.9rem}
+@media(max-width:780px){header,main,nav,footer,.tools{padding-inline:20px}nav{gap:10px;padding-block:15px;font-size:.78rem}nav b{width:100%}header{padding-block:16px 20px}header p{font-size:1rem}header small{margin-top:10px}.filters{position:static}.tools{display:grid;gap:10px;grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}.tools button{grid-column:1/-1;height:38px}article{grid-template-columns:36px minmax(0,1fr);gap:12px}.rank{font-size:26px}.meta{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center}.meta a{margin-top:0}h2{font-size:1.52rem}#summary{flex-wrap:wrap}select{min-width:0}label{min-width:0}}
+@media print{nav,.filters,.meta a,footer,#summary span:last-child{display:none}article{break-inside:avoid}header{padding-block:10px}body{font-size:11pt;background:white}}
+</style>
+</head>
+<body>
+<nav aria-label="Project"><b>PRINCIPIA / COLLATZ</b><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/targets.md">Formal goals ↗</a><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/search.md">Sources ↗</a><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges">Repository ↗</a></nav>
+<header><div class="eyebrow">Research catalogue · 20 December 2026</div>
+<h1>Collatz theorem bridges</h1>
+<p>Find a theorem, the proof step it serves and the stronger statement that would suffice.</p>
+<small>Both official steps remain open. Each argument includes the hypotheses and checks.</small></header>
+<div class="filters"><div class="tools" role="search">
+<label>Search the catalogue<input type="search" id="q" placeholder="Try S51, BSD, cycles or coalescence"></label>
+<label>Proof goal<select id="goal"><option value="">All goals</option><option value="Both">Full convergence</option><option value="Divergence">No divergence</option><option value="Cycles">No extra cycles</option><option value="Separate">Separate tests</option></select></label>
+<label>Mathematical area<select id="area"><option value="">All areas</option><option>Arithmetic</option><option>Automata</option><option>Boolean analysis</option><option>Dynamics</option><option>Graphs</option><option>Operators</option><option>Proof rules</option><option>Sampling</option></select></label><button id="clear" type="button">Clear filters</button></div></div>
+<main><div id="summary"><span id="count" role="status" aria-live="polite">24 of 24 entries</span><span>Ordered by research priority</span></div>
+<noscript>All entries are shown. Enable JavaScript to filter them.</noscript>
+<p id="empty" hidden>No match. Try a shorter phrase or clear the filters.</p>
+<article data-goal="Both" data-area="Dynamics">
+<div class="rank">01</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S07</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/observation-times.md">A choice of two observation times</a></h2>
+<p class="author">Leen on coalescence, SummableOrbitWeights</p>
+<p>At a shared time each nonperiodic state has O(1/√log N) mass. Weighted visits and the odd fraction of a cycle permit a choice of dates.</p>
+<div class="next"><b>What would suffice</b><p>At N = 2ʲ choose two common times ≥ 5j. In almost all short blocks certify one input at either date with output 1 or (even and at most j^0.52).</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Bound for nonperiodic outputs</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/observation-times.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Graphs">
+<div class="rank">02</div>
+<div class="body"><div class="eyebrow">Graphs <span>·</span> S72 S70 S69 X13</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/directed-separator.md">Directed separators</a></h2>
+<p class="author">P346, Leen, Ford–Fulkerson</p>
+<p>Only one direction across a movable cut needs covering, conditional on the stated distribution and merger inputs.</p>
+<div class="next"><b>What would suffice</b><p>Prove liminf j(log j)^(3/2) Kⱼ / B = 0 for the minimum physical cover of that cut after all traces have been pooled.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/directed-separator.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Proof rules">
+<div class="rank">03</div>
+<div class="body"><div class="eyebrow">Proof rules <span>·</span> S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/crossing.md">Two samples for one proof tree</a></h2>
+<p class="author">Petojević–Tamura, Leen, PowerPairedLists</p>
+<p>The two samples may be disjoint. Natural density permits independent scales. The predicate must stay fixed.</p>
+<div class="next"><b>What would suffice</b><p>At every rejected site, certify positive fraction α and negative fraction β on the permitted samples with limsup α + limsup β &gt; 1 under the natural-density input.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/crossing.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Cycles" data-area="Arithmetic">
+<div class="rank">04</div>
+<div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/rotated-cuts.md">Rational fixed points at rotated cuts</a></h2>
+<p class="author">Affine recurrence plus divisibility</p>
+<p>For any number of pieces, q ≥ (1−Γ)2^L/(HT). One favorably placed segment can also suffice, with exponentially many choices left in the word.</p>
+<div class="next"><b>What would suffice</b><p>At every remaining primitive word, find cuts where (1−Γ)2^L &gt; HT or prove q &gt; 1 on the complement.</p></div>
+</div>
+<div class="meta"><span>Cycles</span><small>Family excluded</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/rotated-cuts.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Dynamics">
+<div class="rank">05</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S52 S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/inverse.md">Inverse paths with a terminal reward</a></h2>
+<p class="author">Applegate–Lagarias, Fingal-Surma, Leen, Winkler</p>
+<p>A fixed-depth backward improvement fails for arbitrarily large roots. Two clocks leave additional exits.</p>
+<div class="next"><b>What would suffice</b><p>At each least stripped cofactor find a same-label meeting below m, at lower cofactor, or at equal cofactor with a strictly earlier exponent.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/inverse.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Boolean analysis">
+<div class="rank">06</div>
+<div class="body"><div class="eyebrow">Boolean analysis <span>·</span> S63 S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/boolean.md">Parity masks and polynomial scores</a></h2>
+<p class="author">OpenAI on threshold sensitivity, Kelman et al., Leen</p>
+<p>A bounded number of moving bounded-degree threshold and parity tests samples an invariant at its ambient mean, by the linked paper argument.</p>
+<div class="next"><b>What would suffice</b><p>Find one positive-mass selector of that kind with o(1) relative failures on a subsequence. Alternatively prove the finite noise test.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/boolean.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Operators">
+<div class="rank">07</div>
+<div class="body"><div class="eyebrow">Operators <span>·</span> S63 S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/mixing.md">Layered common endpoints</a></h2>
+<p class="author">OpenAI BSD §12.7, Anthropic Hilbert space §5</p>
+<p>Averaging and row overlap control disagreement even when many pairs were never tested.</p>
+<div class="next"><b>What would suffice</b><p>On M block representatives certify all but o(θM) of the prescribed pairs, where θ is the tested fraction in the last layer.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Method transferred</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/mixing.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Separate" data-area="Graphs">
+<div class="rank">08</div>
+<div class="body"><div class="eyebrow">Graphs <span>·</span> S69 S70 S72 X12</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/terminal-sampling.md">Sampling exits and cycles separately</a></h2>
+<p class="author">Weaver, Leen, capped functional graphs</p>
+<p>A hypothetical failure forces a large class with one exit or one nontrivial cycle on the specified sparse samples.</p>
+<div class="next"><b>What would suffice</b><p>Bound the largest exit share by o(1) for divergence, or the largest nontrivial-cycle share by o(1) for cycles. Different scales are allowed.</p></div>
+</div>
+<div class="meta"><span>Separate</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/terminal-sampling.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Sampling">
+<div class="rank">09</div>
+<div class="body"><div class="eyebrow">Sampling <span>·</span> S24 S63 S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/discrepancy.md">Adaptive coverage of short blocks</a></h2>
+<p class="author">Uniform synchronization and residue discrepancy</p>
+<p>Class members can be sampled with arbitrary data-dependent choices under an explicit prefix discrepancy bound.</p>
+<div class="next"><b>What would suffice</b><p>Within one class modulo Q=N^o(1), certify one genuine success in almost all blocks of o(√(log N/(1+log Q))) members.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/discrepancy.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Dynamics">
+<div class="rank">10</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S08</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/adjacent-survivors.md">Tail after the first parity bits</a></h2>
+<p class="author">Petojević–Tamura and Leen, AdjacentSqrtSaving</p>
+<p>Balanced nonmergers have order 1/√k. An improvement has to use what happens to the survivors.</p>
+<div class="next"><b>What would suffice</b><p>Inside unmerged adjacent pairs in the octave, prove O(k^−δ) opposite labels for some δ&gt;0 on every late octave.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Sharp obstruction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/adjacent-survivors.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Dynamics">
+<div class="rank">11</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S05</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/first-arrival-density.md">One first-arrival suffix</a></h2>
+<p class="author">TwoBranchLeastFailure, ProgressionDensity, Leen</p>
+<p>Fixed branch densities replace moving populations. A direct predecessor proof works for any admissible fixed suffix.</p>
+<div class="next"><b>What would suffice</b><p>For each persistent m&gt;1 coprime to 6 find one first-entry path starting above m and prime to 3 with zero lower density on a fixed class.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/first-arrival-density.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Proof rules">
+<div class="rank">12</div>
+<div class="body"><div class="eyebrow">Proof rules <span>·</span> S54 X04 S08</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paired-clock.md">Compress the first successful arm</a></h2>
+<p class="author">PowerPairedClock, rStation 345, Hart</p>
+<p>Both orientations earn a seven-step allowance. Paying a second jump can lose it all. Opposite steering gives a signed comparison.</p>
+<div class="next"><b>What would suffice</b><p>For every Joint find a compressed pair whose successful clock is below h+7 and whose other arm meets the failed one. Or bound the signed product on the stated graphs.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paired-clock.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Separate" data-area="Dynamics">
+<div class="rank">13</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S65</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paradox.md">Odd counts on dyadic rays</a></h2>
+<p class="author">Rozier–Terracol and Weaver</p>
+<p>The paradoxical event for a given odd count has one canonical lift. Its frequency distinguishes an unbounded path from a periodic tail.</p>
+<div class="next"><b>What would suffice</b><p>For each odd n&gt;2 prove its frequency is strictly less than log₂(1+1/(3n)). A typical-start variant suffices for divergence, and infinitely many zeros per ray exclude cycles.</p></div>
+</div>
+<div class="meta"><span>Separate</span><small>Frequency identity</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/paradox.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Operators">
+<div class="rank">14</div>
+<div class="body"><div class="eyebrow">Operators <span>·</span> S26</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/flow.md">A vanishing flow deficit</a></h2>
+<p class="author">Assani, Ebbighausen, Hande, Ford–Fulkerson</p>
+<p>A nonreturn sample lets a finite incoming-mass inequality tolerate errors. A signed alternative uses the actual boundary.</p>
+<div class="next"><b>What would suffice</b><p>Make total positive excess plus missing unit seed mass o(N). Or send N−o(N) units to 1 with maximum artificial neighbor capacity o(√log N).</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/flow.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Automata">
+<div class="rank">15</div>
+<div class="body"><div class="eyebrow">Automata <span>·</span> S08</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/columns.md">Compress the ordered digit columns</a></h2>
+<p class="author">Leen inverse speed and Hart affine criterion</p>
+<p>In base two, a counterexample requires width growing at least as fast as 3^(θk) for every θ&lt;0.56124, subject to the stated inverse path law.</p>
+<div class="next"><b>What would suffice</b><p>For one accurate predictor give fewer chains than distinct normalized columns at a fixed depth. Errors must satisfy the orientation bound.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Complexity bound</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/columns.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Automata">
+<div class="rank">16</div>
+<div class="body"><div class="eyebrow">Automata <span>·</span> S63</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/automatic.md">Fixed-state prediction in any base</a></h2>
+<p class="author">Kolpakov, Konieczny, Wren, finite Markov chains</p>
+<p>Every fixed automatic test samples the current invariant mean up to o(1) absolute error.</p>
+<div class="next"><b>What would suffice</b><p>Match the actual basin on one fixed positive progression with o(N) errors along one subsequence, or certify near-total success in a positive-mass automatic set.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/automatic.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Sampling">
+<div class="rank">17</div>
+<div class="body"><div class="eyebrow">Sampling <span>·</span> S63 S51</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/fourier.md">Sparse cosets and Fourier cancellation</a></h2>
+<p class="author">Sanders, Carenini, Petojević–Tamura</p>
+<p>Integer-valued Fourier structure reduces changing selectors to a subpower common modulus at fixed-base scales.</p>
+<div class="next"><b>What would suffice</b><p>On N=b^j find a set of size N^(1−o(1)) with norm o((log N)^¼) and o(1) relative failures, or meet the real-weight alternative.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/fourier.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Divergence" data-area="Dynamics">
+<div class="rank">18</div>
+<div class="body"><div class="eyebrow">Dynamics <span>·</span> S26</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/return-occupation.md">Visit counts on escaping paths</a></h2>
+<p class="author">Kac-type counting and PairedDistortion</p>
+<p>An unbounded orbit cannot spend j^0.49 steps below the specified square-root-scale cutoff.</p>
+<div class="next"><b>What would suffice</b><p>Show almost all starts up to 2ʲ make at least j^0.49 low visits in 6j steps on one subsequence. A single earlier hit gives no such count.</p></div>
+</div>
+<div class="meta"><span>Divergence</span><small>Conditional reduction</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/return-occupation.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Graphs">
+<div class="rank">19</div>
+<div class="body"><div class="eyebrow">Graphs <span>·</span> S69 S70 S72 X12</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/pooled-collisions.md">Incidences in a pooled graph</a></h2>
+<p class="author">Point–line incidence mixing</p>
+<p>An explicit matrix samples p³ of p⁴ possible pairs and has second singular value at most 1/√p.</p>
+<div class="next"><b>What would suffice</b><p>Show o(p³) same-component incidences outside the marked component on the stated physical samples. This bypasses the S72 cover.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Alternative criterion</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/pooled-collisions.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Cycles" data-area="Arithmetic">
+<div class="rank">20</div>
+<div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/fixed-r-proof.md">Fixed numbers of valleys</a></h2>
+<p class="author">Levin–Wang on gcd estimates, Mali’s question</p>
+<p>Primitive three-valley words can have exponentially large gcd. For each fixed r the paper bound still saves a 1/r share in log q.</p>
+<div class="next"><b>What would suffice</b><p>Make the saving effective and uniform for growing r, controlling exceptions, or give an independent bound where it degenerates.</p></div>
+</div>
+<div class="meta"><span>Cycles</span><small>Obstruction and partial exclusion</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/fixed-r-proof.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Cycles" data-area="Arithmetic">
+<div class="rank">21</div>
+<div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/moving-blocks.md">Moving polynomial gcd</a></h2>
+<p class="author">Grieve–Wang</p>
+<p>The exponent 1/L survives with a fixed number L of long pieces of sublinear logarithmic height and short connectors.</p>
+<div class="next"><b>What would suffice</b><p>Relax the fixed-piece and height constraints, with an explicit cutoff, or control the remaining words by another inequality.</p></div>
+</div>
+<div class="meta"><span>Cycles</span><small>Partial exclusion</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/moving-blocks.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Cycles" data-area="Arithmetic">
+<div class="rank">22</div>
+<div class="body"><div class="eyebrow">Arithmetic <span>·</span> X16</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/higher-abc.md">Higher abc at growing arity</a></h2>
+<p class="author">OpenAI higher abc and effective Vojta</p>
+<p>The exceptional polynomial can contain the entire candidate family. A uniform height budget would give q&gt;√k/10 throughout the required range.</p>
+<div class="next"><b>What would suffice</b><p>Prove h ≤ (33/32)R + k log 3 − log k for the specified primitive tuples at a minimum rotation, including exceptional tuples, or the weaker bound in the proof.</p></div>
+</div>
+<div class="meta"><span>Cycles</span><small>Missing uniform estimate</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/arguments/higher-abc.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Sampling">
+<div class="rank">23</div>
+<div class="body"><div class="eyebrow">Sampling <span>·</span> S63</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/short-interval-mixing.md">A multiplicative predictor</a></h2>
+<p class="author">Matomäki–Radziwiłł and Leen</p>
+<p>A bounded multiplicative function has vanishing centered covariance with an invariant, uniformly across functions.</p>
+<div class="next"><b>What would suffice</b><p>Force prime-group absolute bias at least c times the variance minus o(1) along some sequence for the actual bit. Finitely defective labels can fail.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/short-interval-mixing.md">Read argument ↗</a></div>
+</article>
+<article data-goal="Both" data-area="Arithmetic">
+<div class="rank">24</div>
+<div class="body"><div class="eyebrow">Arithmetic <span>·</span> S14</div>
+<h2><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/prime-square.md">Local recurrences on prime squares</a></h2>
+<p class="author">OpenAI BSD and the Jacobi projection</p>
+<p>Direct elliptic-curve fits fail. A reversible recurrence without a forbidden pair of roots forces the marked prefix to vanish.</p>
+<div class="next"><b>What would suffice</b><p>Produce one recurrence of the specified type per marked index, on the stated finite prefix, or derive the original comparison independently.</p></div>
+</div>
+<div class="meta"><span>Both</span><small>Obstruction and surviving test</small><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/cards/prime-square.md">Read argument ↗</a></div>
+</article>
+</main>
+<footer>These are sufficient conditions and paper arguments for review. The numerical examples test only the stated finite ranges.</footer>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const entries = Array.from(document.querySelectorAll('article'));
+const labels = entries.map(x=>(x.textContent+' '+x.dataset.goal).toLowerCase());
+function filter(){
+ const words=get('q').value.toLowerCase().trim().split(/\s+/);
+ const goal=get('goal').value,area=get('area').value;
+ let total=0;
+ entries.forEach((row,i)=>{
+ const okGoal=!goal||goal===row.dataset.goal||(row.dataset.goal==='Separate'&&goal!=='Both');
+ const visible=okGoal&&(!area||area===row.dataset.area)&&words.every(w=>labels[i].includes(w));
+ row.hidden=!visible;
+ if(visible)total++;
+ });
+ get('count').textContent=String(total)+' of '+entries.length+' entries';
+ get('empty').hidden=total!==0;
+}
+['q','area','goal'].forEach(k=>get(k).addEventListener('input',filter));
+get('clear').addEventListener('click',()=>{['q','goal','area'].forEach(id=>get(id).value='');filter();get('q').focus()});
+filter();
+</script>
+</body>
+</html>

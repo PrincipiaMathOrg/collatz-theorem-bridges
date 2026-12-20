@@ -2,7 +2,7 @@
 
 **Question.** Can convergence on a sample picked by its digits decide convergence everywhere? The following paper argument proposes a *relative frequency* test. It uses a weak consequence of balanced coalescence. It makes no claim of priority.
 
-[Where this enters the proof](../../cards/crossing.md) · [A different test for sparse samples](cosets.md)
+[Where this enters the proof](../../cards/automatic.md) · [A different test for sparse samples](cosets.md)
 
 ## General sampling lemma
 
@@ -51,5 +51,4 @@ If there is a failure then both labels have positive lower density there by [Pro
 
 ## What a finite calculation can and cannot check
 
-The argument fixes the selector before taking limits. A different lookup automaton for each input length could encode every bit. The positive relative size assumption in the selector application is also essential to the inference from (1). For example powers of two are regular and all reach 1, but an $o(N)$ error can swallow their entire count. A finite replay of the sampling argument is pending.
-
+The argument fixes the selector before taking limits. A different lookup automaton for each input length could encode every bit. The positive relative size assumption in the selector application is also essential to the inference from (1). For example powers of two are regular and all reach 1, but an $o(N)$ error can swallow their entire count. The [finite replay](../../checks/sampling.py) tests that loss of scale and the need to retain the cyclic subclasses.

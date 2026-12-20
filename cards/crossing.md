@@ -1,6 +1,6 @@
-# 1 · Can two separate samples force a crossing?
+# Can two separate samples force a crossing?
 
-**Goal** · Both official steps, via S51, the first target in the 19 December audit.  
+**Goal** · Both official steps, via S51, the first target in the 19 December audit.<br>
 **Verdict** · The sampling implications below follow on paper from the indicated sources. The counting statement about legal proofs is open. One successful version would suffice.
 
 ## What has to close
@@ -25,6 +25,7 @@ For example $3/5$ and $1/2$ at the same arbitrarily large scales suffice. The sa
 
 | Allowed sampler | Precise restriction | Why it works |
 |---|---|---|
+| One point in each short block | Within any changing residue class modulo $Q=N^{o(1)}$, take consecutive blocks of $o(\sqrt{\log N/(1+\log Q)})$ members and weight each representative by the size of its block | [Summation by parts after the common parity prefix](../docs/arguments/discrepancy.md) |
 | Digits | A fixed automatic selector in any fixed base with fraction bounded below along the scales | [Finite chain averaging](../docs/arguments/regular-sampling.md) |
 | Changing cosets | $N=b^j$ for fixed $b$, relative size $\mu>0$, indicator a signed sum of $L$ cosets of $\mathbb Z/N$ with $\log(L/\mu)=o(\log N)$ | [Relative sampling from PT Theorem 12.40](../docs/arguments/cosets.md) |
 | Nonnegative weights | Positive mean $\mu$, cyclic Fourier norm $o(\mu(\log N)^{1/90})$ | [Uniform cancellation and Fourier inversion](../docs/arguments/dilations.md) |
@@ -50,4 +51,3 @@ Use [the actual constructors, lines 25–47](https://principia-math.com/api/coll
 * Proving absence of a derivation at a bounded search depth does not prove a negative label. Substituting a predicate from a different site invalidates the addition of the two fractions.
 
 **First test.** For a fixed tuple every earlier $r$ is below $\max(w,u,c)$. Extract a finite set of denied seeds by using earlier joins with one paid premise. Try to cover almost all of a union of classes modulo $2^{o(j)}$ at scale $2^j$ by the union of the seeds' backward closures under licensed walks. Record the exact omitted fraction. A family of size $2^{j/2}$ by itself is too small for the coset estimate above. This is a proposal for the missing count. There is no bound here that guarantees such a cover.
-

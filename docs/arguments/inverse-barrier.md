@@ -50,4 +50,3 @@ $$
 Its successor is less than $Z$ since $Z\ge3$. Thus its stripped cofactor is already smaller. If the endpoint is odd, take its initial odd run to make it even without changing the stripped cofactor. This supplies an exit for this family at a forward time independent of $D$ before that optional run, while the necessary backward depth alone tends to infinity.
 
 **What survives.** This obstruction concerns a uniform bounded-depth cofactor improvement for arbitrary roots. It leaves open a site-dependent depth, an earlier proof of $P(y)$, the exit $y<m$, or exploitation of other `U` data. For $Z=1$ a strict cofactor decrease is impossible by definition. Any universal statement must have an alternative there. Extending an inverse path theorem only by increasing the odd-step fraction would miss both issues.
-

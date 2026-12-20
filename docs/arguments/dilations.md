@@ -2,7 +2,7 @@
 
 **Paper argument for review · last checked 20 December 2026.** The arithmetic input is a published preprint estimate for adjacent coalescence. The deductions below concern *every* invariant bit, including the predicate of derivability at one failed site. They impose no natural-density assumption. The remaining estimate that would prove Collatz is at the end.
 
-[Exact proof target](dilations.md) · [Application at the five prices](../../cards/crossing.md) · [Sampling by finite automata](regular-sampling.md)
+[Exact proof target](../../cards/fourier.md) · [Application at the five prices](../../cards/crossing.md) · [Sampling by finite automata](regular-sampling.md)
 
 ## 1. Statement
 
@@ -59,7 +59,7 @@ $$
  \tag{4}
 $$
 
-All intermediate scales stay between 1 and 3. Using one very large integer multiplier in (2) would lose this control.
+The selected scales lie in $[1,3)$. The common comparison scale in a downward step can reach $2\lambda_j<6$, so take the variation bound on $[0,6]$. Using one very large integer multiplier in (2) would lose this control.
 
 ## 4. Low frequencies
 
@@ -131,7 +131,6 @@ $$
  \qquad \|g_N\|_{A_N}=o((\log N)^{1/90})
 $$
 
-along that sequence. Pair $f-p_N$ with $g_N$, bound the nonzero Fourier terms using (1), and pay the absolute error for replacing $g_N$ by $f$. The result is $p_N(1-p_N)=o(1)$. [Positive lower density of the basin and of any nonempty complement](dilations.md) rules this out under failure. This proves both official steps **conditional on the approximation**.
+along that sequence. Pair $f-p_N$ with $g_N$, bound the nonzero Fourier terms using (1), and pay the absolute error for replacing $g_N$ by $f$. The result is $p_N(1-p_N)=o(1)$. [Positive lower density of the basin and of any nonempty complement](../../cards/fourier.md) rules this out under failure. This proves both official steps **conditional on the approximation**.
 
 The same reasoning requires only $o(1)$ spectral correlation cost, for example bounded norm along the subsequence if using the qualitative version of (1). On its own (1) is compatible with positive variance carried by many small coefficients. Neither (1) nor a small number of large frequencies proves a small sum of absolute Fourier coefficients. No approximation with the required guarantees is known here.
-

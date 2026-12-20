@@ -1,6 +1,6 @@
 # Changing sparse samples from quantitative idempotent theorems
 
-**Paper deduction.** It reduces the use of sparse tests to an ordinary residue estimate, even when the description of the test changes at every scale. Its payoff is a sufficient estimate for [one failed S51 site](../../cards/crossing.md) and, separately, for [the true basin](dilations.md). No such estimate for all failures has been obtained.
+**Paper deduction.** It reduces the use of sparse tests to an ordinary residue estimate, even when the description of the test changes at every scale. Its payoff is a sufficient estimate for [one failed S51 site](../../cards/crossing.md) and, separately, for [the true basin](../../cards/fourier.md). No such estimate for all failures has been obtained.
 
 ## The two inputs
 
@@ -49,5 +49,4 @@ Let $Q$ be the least common multiple of the retained indices, with $Q=1$ for the
 
 At $N=2^j$ a single coset of index $2^{\lfloor\sqrt j\rfloor}$ can have density tending to zero and still qualifies. A singleton is also a coset of norm one. Almost every member of the singleton $\{1\}$ reaches 1 for a trivial reason. The denominator in (S) precludes using that observation to infer a global count. With unrestricted prime factors of $N$, the least common multiple step would also need a separate bound.
 
-The proposed finite replay of coset truncation is pending.
-
+The [finite replay](../../checks/sampling.py) includes signed cancellation where the truncated sum is 2. It verifies that taking the indicator restores the relative support bound.

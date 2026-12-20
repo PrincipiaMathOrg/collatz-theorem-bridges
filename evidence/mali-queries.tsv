@@ -1,0 +1,304 @@
+topic	mode	query	n	expand	shown	first_five_ids
+analytic	lit local	"""Coalescence"" ""smaller"" kind:work"	8	0	4	corpus:doi:10.5281/zenodo.25220569 | corpus:W7250220036 | corpus:W7247619955 | corpus:W7213787797
+analytic	lit local	"""Dobrushin"" ""small"" ""set"""	8	0	0	""
+analytic	lit local	"""Exact rates in Collatz synchronization"""	8	1	4	corpus:W7221131320 | corpus:W7221159728 | corpus:W7221079292 | work:lit-frontier.md
+analytic	lit local	"""Green"" ""occupation"" ""time"""	8	0	1	atlas:S26
+analytic	lit local	"""Joint"" ""Collatz"" ""post"" kind:work"	8	0	0	""
+analytic	lit local	"""Kac"" recurrence"	8	1	8	notes:n-c81d17bc12 | notes:n-38d959bae2 | fc:FormalConjectures/ErdosProblems/522.lean:roots | fc:FormalConjectures/ErdosProblems/522.lean:numRootsInUnitDisk | fc:FormalConjectures/ErdosProblems/522.lean:erdos_522.variants.yakir_solution
+analytic	lit local	"""Lau"" ""Inselmann"""	8	0	8	notes:n-7976aacd3f | notes:n-6388f08af4 | notes:n-4611b5340e | atlas:L-58c71a75a8b | notes:n-a72b6c6412
+analytic	lit local	"""Positive lower density"" kind:work"	8	1	8	pa:formalizations/positive-lower-density-collatz-predecessors | pa:sources/positive-lower-density-collatz-predecessors | oam:preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026 | corpus:W7245945387 | corpus:doi:10.5281/zenodo.23025918
+analytic	lit local	"""adjacent"" ""square root"" saving"	8	0	8	notes:n-97c83adc70 | notes:n-94f0448673 | atlas:S08 | atlas:P-D02 | atlas:L245
+analytic	lit local	"""ancestor"" ""landing"" ""height"""	8	0	0	""
+analytic	lit local	"""collatz"" ""markov"" ""drift"" kind:work"	8	0	3	corpus:W7163350939 | corpus:W7143325777 | corpus:W7128706950
+analytic	lit local	"""density"" ""two branches"""	8	0	7	notes:n-70de446dbd | notes:n-e98a7ae973 | atlas:D32 | atlas:P-A12 | notes:n-8ffcadf692
+analytic	lit local	"""first Collatz landings"""	8	1	1	notes:n-f8824df860
+analytic	lit local	"""first landing"" branch"	8	1	8	notes:n-c34dd9183e | notes:n-1e4bb118f4 | notes:n-975ba80abc | notes:n-350569eeb1 | notes:n-b7e2390a15
+analytic	lit local	"""first landing"" kind:work"	8	1	1	corpus:oa:W7252342108
+analytic	lit local	"""first passage"" ""frequent"""	8	0	0	""
+analytic	lit local	"""first passage"" fixed barrier"	8	1	8	notes:n-df1e4fe9a2 | notes:n-a64f8a42fb | notes:n-73ba6edfcb | notes:n-1df80bd125 | notes:n-b0bf18df49
+analytic	lit local	"""first"" ""barrier"" ""after"" ""passage"" kind:work"	8	0	0	""
+analytic	lit local	"""last exit"" escape"	8	1	8	notes:n-65cc7a1f22 | atlas:L111 | notes:n-4f88106731 | notes:n-57896b8053 | notes:n-4806314fa3
+analytic	lit local	"""multiply"" ""dilate"""	8	1	2	notes:n-85174a63a4 | atlas:S14
+analytic	lit local	"""occupation"" ""divergent"""	8	1	4	notes:n-618a71e230 | corpus:W7163753471 | corpus:W7204091027 | atlas:P-F02
+analytic	lit local	"""occupations"" Collatz"	8	1	8	notes:n-6145831647 | notes:n-63e13c51e3 | notes:n-ffe024c33c | notes:n-662876219b | notes:n-7713d80952
+analytic	lit local	"""positive lower density"" author:Lau"	8	1	0	""
+analytic	lit local	"""power-saving"" ""barrier"" kind:work"	8	0	1	corpus:W7214534351
+analytic	lit local	"""renewal"" ""first passage"" kind:work"	8	0	2	corpus:W7152050489 | corpus:W7240106570
+analytic	lit local	"""short intervals"""	8	1	8	notes:n-e1827ee198 | notes:n-c9c0295539 | notes:n-cc04c12989 | notes:n-addd83a299 | atlas:L281
+analytic	lit local	"""short intervals"" ""invariant"""	8	1	5	atlas:P-Z09 | atlas:L281 | corpus:W7242587144 | atlas:L349 | atlas:L360
+analytic	lit local	"""synchronization"" ""density"" kind:work"	8	0	7	corpus:W7201980378 | corpus:W7214630175 | corpus:W7221131320 | corpus:W7221079292 | corpus:W7221189363
+analytic	lit local	"""tail"" ""Leen"" ""adjacent"""	8	0	0	""
+analytic	lit local	"""unbounded orbit"" ""typical"""	8	0	0	""
+analytic	lit local	"""uniform"" ""Collatz"" ""first"" kind:work"	8	0	8	corpus:W4414253493 | corpus:oa:W7252342108 | corpus:W7240081384 | corpus:W7252697604 | corpus:W7252459996
+analytic	lit local	"""variance"" ""mixing"""	8	1	2	notes:n-788ca79832 | corpus:W7240106570
+analytic	lit local	Inselmann kind:work	8	1	5	corpus:W4391212649 | corpus:W4391421489 | corpus:W4391591507 | corpus:W7252228194 | corpus:W7250142300
+analytic	lit local	Matomäki	8	1	0	""
+analytic	lit local	Radziwiłł	8	1	1	sc:poisson-correlations-bounded-gaps
+analytic	lit local	adjacent changes square root	8	1	8	notes:n-3f6648643f | notes:n-3144e273e4 | notes:n-e18ee21454 | notes:n-97c83adc70 | notes:n-94f0448673
+analytic	lit local	author:Inselmann	8	1	0	""
+analytic	lit local	conditional occupation weak limit hitting probability	8	0	8	notes:n-a4b35709b0 | notes:n-60449078ab | notes:n-6476cd0885 | notes:n-fb83b05311 | notes:n-dd22368707
+analytic	lit local	kinetic renewal harmonic measure	8	0	8	notes:n-18774b76b0 | notes:n-a942161e81 | oam:preprints/The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026 | notes:n-321713513c | notes:n-541848270d
+analytic	lit local	terminal exit no divergent orbit component	8	0	8	notes:n-7f566fad92 | notes:n-0db023d13f | notes:n-36cf06ccd3 | notes:n-045306d0d6 | stacks:04KY
+analytic	lit local	title:Brownian kind:work	8	1	4	oam:preprints/Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026 | oam:preprints/Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026 | corpus:W7221196302 | corpus:W7221088804
+analytic	lit local	title:coalescence kind:work	8	1	8	ccc:Wu1995 | corpus:W4321105488 | corpus:W3026748156 | ccc:Novgorodtsev2026b | corpus:W7237211427
+analytic	lit local	title:renewal kind:work	8	1	7	oam:preprints/Renewal-and-changes-of-law-for-critical-honeycomb-walks-September-26-2026 | corpus:W7240946930 | corpus:W7152050489 | corpus:W7153769917 | corpus:W7160070326
+cycle words	lit local	Levin gcd	8	0	8	notes:n-692d5f8518 | fc:FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean:eswarathasan_levine_harmonic_conjecture | fc:FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean:eswarathasan_levine_harmonic_primes_infinite | fc:FormalConjectures/Wikipedia/PollocksConjecture.lean:pollock_tetrahedral.salzer_levine | fc:FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean:eswarathasan_levine_three_elements_subset
+cycle words	lit local	S-unit	8	0	8	notes:n-129f36a020 | notes:n-893cff2ca8 | notes:n-1c0b57e2f6 | notes:n-f9e528e909 | notes:n-aefeb12430
+cycle words	lit local	source:aac EffectiveSubspace	5	0	1	aac:statement:EffectiveSubspace
+cycle words	lit local	source:corpus greatest common divisor	8	0	8	corpus:W7103999517 | corpus:W4415145897 | corpus:W2739072476 | corpus:W7155052817 | corpus:W7155569687
+cycle words	lit local	source:notes cycle denominator	8	0	8	notes:n-fa347544c2 | notes:n-90b77e922f | notes:n-e259ac15aa | notes:n-cd96c904ae | notes:n-a2d369c6e1
+cycle words	lit local	source:oam Diophantine	8	0	1	oam:preprints/Single-fold-Diophantine-representations-September-24-2026
+cycle words	lit local	source:oam Vojta	8	0	1	oam:preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026
+cycle words	lit local	valleys cycle	8	0	8	notes:n-c882ecc8bb | notes:n-f49fa60de3 | notes:n-a06add4dc1 | notes:n-2dfcae0e46 | notes:n-49e618470a
+endpoint law	lit local	"""1/8"" ""collision"""	10	0	3	atlas:S07 | atlas:P-O04 | atlas:D16
+endpoint law	lit local	"""PT"" ""dilation"""	10	0	0	""
+endpoint law	lit local	"""S07"" ""collision"""	10	0	1	atlas:S07
+endpoint law	lit local	"""T^t"" ""collision"" source:notes"	10	0	0	""
+endpoint law	lit local	"""adjacent"" ""total variation"""	10	0	0	""
+endpoint law	lit local	"""asymptotic invariance"" ""Collatz"""	10	0	0	""
+endpoint law	lit local	"""atoms"" ""clock"" source:notes"	10	0	0	""
+endpoint law	lit local	"""balanced coalescence"" ""distribution"""	10	0	0	""
+endpoint law	lit local	"""clock"" ""collision"" source:corpus"	10	0	1	corpus:W7242171179
+endpoint law	lit local	"""clock"" ""equidistribution"" ""minimum"""	10	0	0	""
+endpoint law	lit local	"""clock"" ""nonperiodic"""	10	0	8	atlas:L098 | atlas:M30 | atlas:L103 | atlas:L130 | atlas:L096
+endpoint law	lit local	"""collision"" ""cycles"" ""minimum"""	10	0	2	corpus:doi:10.5281/zenodo.25318033 | corpus:W7250271986
+endpoint law	lit local	"""collision"" ""independent"" source:notes"	10	0	0	""
+endpoint law	lit local	"""collision"" ""synchronization"""	10	0	4	notes:n-4f88106731 | atlas:P-O04 | atlas:S07 | corpus:W7164827078
+endpoint law	lit local	"""endpoint"" ""concentration"" ""Collatz"""	10	0	2	notes:n-4e0e5a7041 | work:goober22-mining.md
+endpoint law	lit local	"""endpoint"" ""distribution"" ""cycles"""	10	0	2	atlas:D17 | corpus:W7140200020
+endpoint law	lit local	"""late"" ""synchronization"""	10	0	4	corpus:W7221159728 | corpus:W7221131320 | atlas:S13 | work:lit-frontier.md
+endpoint law	lit local	"""minimum"" ""Leen"" source:corpus"	10	0	4	corpus:W7221180896 | corpus:W7221196302 | corpus:W7221088804 | corpus:W7221189363
+endpoint law	lit local	"""nonperiodic"" ""atom"""	10	0	4	notes:n-e4909c5abf | notes:n-daa51db118 | atlas:L280 | corpus:W7248790261
+endpoint law	lit local	"""occupancy"" ""Collatz"""	10	0	10	notes:n-7713d80952 | notes:n-8f1fe80bf8 | notes:n-fca738547e | notes:n-cc3058b82d | notes:n-b8eda471c8
+endpoint law	lit local	"""phase"" ""period"" ""target"" ""clock"""	10	0	1	work:goober22-mining.md
+endpoint law	lit local	"""phase"" ""residue"" ""length"" ""cycle"""	10	0	3	notes:n-39b0d00267 | corpus:W7203634620 | corpus:W7202350759
+endpoint law	lit local	"""power bounded"" ""measure"""	10	0	1	corpus:W4293328539
+endpoint law	lit local	"""rotation"" ""balanced"" ""coalescence"""	10	0	1	corpus:doi:10.5281/zenodo.25220569
+endpoint law	lit local	"""same-clock"" ""collision"""	10	0	1	notes:n-0c22ed9b1e
+endpoint law	lit local	"""same-clock"" source:corpus"	10	0	0	""
+endpoint law	lit local	"""synchronization"" ""arrival"" ""target"""	10	0	1	atlas:P-A05
+general	lit local	"""Applegate"" ""Lagarias"" ""ones"" source:corpus"	10	0	9	corpus:W2087209603 | corpus:W2030184319 | corpus:doi:10.5281/zenodo.23025918 | corpus:W7250724303 | corpus:W7204663006
+general	lit local	"""Blum"" ""path"" length"	10	0	0	""
+general	lit local	"""Coleman"" ""cycles"""	10	0	0	""
+general	lit local	"""Collatz"" ""cycle"" ""valuation"""	10	0	10	notes:n-fea08f43a9 | corpus:W7165477173 | corpus:W7130604225 | corpus:doi:10.5281/zenodo.25336329 | corpus:W7225581596
+general	lit local	"""Collatz"" ""ergodic"" Radon power bounded source:corpus"	10	0	10	corpus:W7119077086 | corpus:W1533500498 | corpus:W7204081879 | corpus:W7203719804 | corpus:W7201980516
+general	lit local	"""Collatz"" ""stopping"" threshold paradoxical"	10	0	10	notes:n-8c105d92a9 | notes:n-1bd1356f35 | notes:n-c9aff1139c | ccc:Zarnowski2001 | notes:n-7f34a2e335
+general	lit local	"""Collatz"" operator invariant source:corpus"	10	0	10	corpus:W4407760828 | corpus:W7223221593 | corpus:W3134178142 | corpus:W7154833088 | corpus:W7204488102
+general	lit local	"""Collatz"" paradoxical sequences source:corpus"	10	0	10	corpus:W4407126897 | corpus:W7220474133 | corpus:W7161307682 | corpus:doi:10.5281/zenodo.18398945 | corpus:W3013234470
+general	lit local	"""Collatz"" source:oam"	10	0	0	""
+general	lit local	"""Foster"" ""Lyapunov"" chain"	10	0	3	notes:n-ca1aade13a | corpus:W7103993625 | corpus:W7202251244
+general	lit local	"""Fourier"" ""invariant"" frequency"	10	0	2	notes:n-a0994cf289 | corpus:W7204824573
+general	lit local	"""Fourier"" inverse source:oam"	10	0	9	oam:preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026 | oam:preprints/From-partial-permutation-information-to-Fourier-bounds-September-26-2026 | oam:preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026 | oam:preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026 | oam:preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026
+general	lit local	"""Fourier"" uniformity invariant dyadic"	10	0	10	notes:n-595edca786 | notes:n-1a515727a1 | notes:n-c8c6d5fa2d | notes:n-5d5ccc6542 | notes:n-3c851203a4
+general	lit local	"""Gowers"" source:oam"	10	0	0	""
+general	lit local	"""Hart"" ""pattern"""	10	0	0	""
+general	lit local	"""Hart"" affine forms orientation"	10	0	10	notes:n-838df1e130 | notes:n-c607d444ff | work:critic-hart-affine/NOTE.md | notes:n-856c14c67c | atlas:L199
+general	lit local	"""Hopf"" decomposition Collatz"	10	0	10	fc:FormalConjectures/ErdosProblems/132.lean:erdos_132.variants.hopf_pannwitz | pa:collaboration/hopf-positive-curvature-conjecture | pa:collaboration/hopf-sign-conjecture-nonpositive-curvature | fc:FormalConjectures/Arxiv/math.0301027/FiniteGenerationOfCohomology.lean:cohomology_finite_of_isCocomm | fc:FormalConjectures/Arxiv/math.0301027/FiniteGenerationOfCohomology.lean:cohomologyRing_finiteType
+general	lit local	"""Horn"""	10	0	10	ccc:DevienneLebegueRoutier1993 | pa:collaboration/bateman-horn-conjecture | stacks:lean:SSet.hasLiftingProperty_horn_ι_comp | fc:FormalConjectures/Wikipedia/BatemanHornConjecture.lean:bateman_horn_conjecture | fc:FormalConjectures/ErdosProblems/165.lean:erdos_165.variants.conjecture
+general	lit local	"""Horn"" source:notes"	10	0	1	notes:n-653c9f2ce4
+general	lit local	"""Horn"" source:oam"	10	0	0	""
+general	lit local	"""Kac"" recurrence Graph"	10	0	9	notes:n-c81d17bc12 | notes:n-38d959bae2 | fc:FormalConjectures/ErdosProblems/522.lean:roots | fc:FormalConjectures/ErdosProblems/522.lean:numRootsInUnitDisk | fc:FormalConjectures/ErdosProblems/522.lean:erdos_522.variants.yakir_solution
+general	lit local	"""Krasikov"" ""target"" lower"	10	0	2	work:lit-rag-2.md | work:lit-moonshot4.md
+general	lit local	"""Mahler"" source:oam"	10	0	2	oam:preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026 | oam:preprints/The-symmetric-Mahler-conjecture-and-its-equality-cases-September-22-2026
+general	lit local	"""Paradoxical"" ""narrow"" Collatz"	10	0	0	""
+general	lit local	"""Paradoxical"" Rozier"	10	0	10	corpus:W4407126897 | notes:n-677bc5cfb2 | notes:n-c732f02d23 | notes:n-08975a6346 | notes:n-0edd1c1cd8
+general	lit local	"""Petojević"" coalescence invariant sets"	10	0	10	notes:n-634719f03e | corpus:W7233557679 | corpus:W7237211427 | notes:n-42e63b38d1 | corpus:W7233593182
+general	lit local	"""Rozier"" ""paradoxical"" source:notes"	10	0	4	notes:n-677bc5cfb2 | notes:n-c732f02d23 | notes:n-08975a6346 | notes:n-b0bafc152a
+general	lit local	"""S46"" ""second"" propagation"	10	0	10	notes:n-92870de227 | notes:n-13f3eddebc | notes:n-23c4d34c00 | notes:n-a837e554a3 | notes:n-4f3ee6818d
+general	lit local	"""Selmer"" ""Birch"" source:oam"	10	0	2	oam:preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-3-2026 | oam:preprints/The-two-primary-Birch-Swinnerton-Dyer-formula-in-Selmer-corank-at-most-one-October-6-2026
+general	lit local	"""Walsh"" ""invariant"""	10	0	0	""
+general	lit local	"""Wiener"" Fourier norm"	10	0	10	corpus:W4410321216 | fc:FormalConjecturesForMathlib/Combinatorics/SimpleGraph/WienerIndex.lean:computable_wiener | fc:FormalConjectures/WrittenOnTheWallII/Test.lean:C6_wiener | fc:FormalConjectures/WrittenOnTheWallII/Test.lean:K4_wiener | fc:FormalConjectures/WrittenOnTheWallII/Test.lean:Star5_wiener
+general	lit local	"""affine"" ""finite state"""	10	0	4	corpus:W7155604927 | corpus:W7215069218 | corpus:W7108321369 | corpus:W7155569687
+general	lit local	"""arithmetic progressions"" source:oam"	10	0	1	oam:preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026
+general	lit local	"""arithmetic"" equidistribution source:oam"	10	0	7	oam:preprints/Arithmetic-tensor-geometry-December-11-2026 | oam:preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026 | oam:preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026 | oam:preprints/Arithmetic-Stein-degree-bounds-for-log-Calabi-Yau-pairs-September-25-2026 | oam:preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026
+general	lit local	"""asymptotically automatic"""	10	0	1	atlas:D46
+general	lit local	"""automatic set"" Collatz"	10	0	0	""
+general	lit local	"""automatic"" ""density"" ""Collatz"""	10	0	1	work:lit-moonshot4.md
+general	lit local	"""automatic"" predictor"	10	0	10	atlas:D46 | atlas:P-X12 | notes:n-4464eb1901 | stacks:0BY5 | stacks:07J6
+general	lit local	"""bounded gaps"" success"	10	0	10	atlas:fam:VM05 | atlas:P-L13 | atlas:S24 | atlas:M05 | notes:n-a847f938c1
+general	lit local	"""bounded spectral norm"""	10	0	0	""
+general	lit local	"""bounded"" inherited transfer operators"	10	0	10	notes:n-94c0bc54db | notes:n-5c0d748d8b | notes:n-db9a76b89c | notes:n-93ed19e42a | notes:n-8c8031115f
+general	lit local	"""buyer"" ""clock"" ""cofactor"""	10	0	10	atlas:L-b9e35af435f | atlas:L-6435bda6082 | atlas:L-9d9d8e667cd | atlas:L-c5de15b9516 | atlas:L-4c28590bb36
+general	lit local	"""certificate"" ""ones-ratio"" source:notes"	10	0	0	""
+general	lit local	"""contact"" ""return"""	10	0	10	notes:n-6f25f4bb74 | notes:n-7f1cffdc5a | notes:n-62d91f7b09 | notes:n-ba30003b21 | notes:n-0a1c4a4922
+general	lit local	"""contraction"" paradoxical"	10	0	10	notes:n-15d4c1918c | notes:n-1a7857fff6 | notes:n-d38bb38745 | notes:n-c64acdac18 | stacks:098H
+general	lit local	"""density"" ""Syracuse"" source:oam"	10	0	0	""
+general	lit local	"""dilation"" ""Fourier"" ""log"" source:notes"	10	0	0	""
+general	lit local	"""dilations"" Collatz Fourier"	10	0	10	stacks:0GDT | stacks:0GDU | notes:n-22c7ca66e9 | stacks:0ARA | stacks:0ARB
+general	lit local	"""equidistribution"" ""invariant sets"""	10	0	0	""
+general	lit local	"""expansion"" source:oam"	10	0	1	oam:preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026
+general	lit local	"""finite measure"" ""power bounded"""	10	0	1	corpus:W4293328539
+general	lit local	"""finite"" ""paradoxical"" Collatz"	10	0	10	atlas:H84 | corpus:W7172409189 | corpus:W7125387840 | corpus:doi:10.5281/zenodo.23102883 | corpus:W7172423576
+general	lit local	"""first contact"" source:notes"	10	0	10	notes:n-d0b5b41efd | notes:n-a3b48e36c5 | notes:n-f4ac1f6c15 | notes:n-04792d4067 | notes:n-44d0a5ebd2
+general	lit local	"""first success"" ""clock"" receiver"	10	0	0	""
+general	lit local	"""higher"" ""abc"" source:oam"	10	0	0	""
+general	lit local	"""image"" ""Walsh"" masks"	10	0	0	""
+general	lit local	"""influence"" Collatz"	10	0	10	notes:n-38c710ac8b | notes:n-53d3f66299 | oam:preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026 | sc:fei-gated-phase-extensions | corpus:W4416022755
+general	lit local	"""influence"" source:oam"	10	0	1	oam:preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026
+general	lit local	"""inverse"" ""cofactor"" ""S46"""	10	0	1	notes:n-cab02b7bb1
+general	lit local	"""inverse"" ""predecessors"" Krasikov source:corpus"	10	0	10	corpus:W7167092118 | corpus:W7250713770 | corpus:W7128179882 | corpus:W4413779548 | corpus:W7225461149
+general	lit local	"""irrational"" ""uniform"" Fourier sums"	10	0	3	corpus:W7134162841 | corpus:W7252697604 | work:lit/litnote.md
+general	lit local	"""isoperimetric"" ""noise"" source:oam"	10	0	0	""
+general	lit local	"""joint"" ""affine"" Collatz density"	10	0	10	notes:n-9447d2f649 | notes:n-c3ea27e827 | notes:n-eebe17b5c1 | notes:n-37ea917f33 | notes:n-ab453a2bd4
+general	lit local	"""junta"" boolean function"	10	0	0	""
+general	lit local	"""lagarias"" ""linear forms"" 13.3"	10	0	1	corpus:W7214523483
+general	lit local	"""least"" ""actual"" ""shorten"" source:notes"	10	0	0	""
+general	lit local	"""least"" ""cofactor"""	10	0	10	notes:n-7343e6304a | notes:n-cab02b7bb1 | notes:n-016b6d2fe1 | notes:n-2671c7ac93 | notes:n-7b4c347109
+general	lit local	"""linear forms"" exponential source:oam"	10	0	0	""
+general	lit local	"""logarithmic"" ""paradoxical sequences"" source:corpus"	10	0	0	""
+general	lit local	"""logarithmic"" ""paradoxical"""	10	0	1	corpus:W7164859508
+general	lit local	"""meeting"" ""ephemeral"" 9"	10	0	0	""
+general	lit local	"""min-cut"" buyer"	10	0	1	atlas:S36
+general	lit local	"""monotone"" source:oam"	10	0	1	oam:preprints/A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026
+general	lit local	"""multiplicative"" ""short intervals"" invariant"	10	0	1	atlas:L353
+general	lit local	"""non-singular"" Assani"	10	0	7	corpus:W4394718767 | corpus:W4293328539 | fc:FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/Tamagawa.lean:nonsingularReduction | fc:FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean:HasNondegenerateHessianAt | fc:FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean:nondegenerateEquilibria
+general	lit local	"""on average"" ""supermartingale"" technique"	10	0	0	""
+general	lit local	"""ones ratio"" Collatz inverse"	10	0	7	notes:n-cecb1bce2d | corpus:doi:10.5281/zenodo.24900566 | corpus:doi:10.5281/zenodo.25106985 | notes:n-049a870b7b | corpus:W1901474581
+general	lit local	"""ones-ratio"" inverse trees"	10	0	7	notes:n-cecb1bce2d | corpus:doi:10.5281/zenodo.24900566 | notes:n-049a870b7b | corpus:doi:10.5281/zenodo.25106985 | corpus:W1901474581
+general	lit local	"""positive density"" ""affine"""	10	0	6	atlas:P-D04 | atlas:H67 | atlas:L217 | erd:library/number_theory/lagarias_2016_erdos_klarner_3x1_problem | corpus:W7213348953
+general	lit local	"""power bounded"" Collatz"	10	0	10	notes:n-adac4f63fb | notes:n-473d618f3c | notes:n-9be7d4994a | notes:n-d846ccb8b2 | notes:n-3ba4e0ab81
+general	lit local	"""predecessor"" ""summable"" ""descent"""	10	0	3	atlas:L-15d62e2097c | atlas:L-3ce505e1560 | work:backlog-groom-2026-12-16.md
+general	lit local	"""ratio"" ""stopping time"" predecessor"	10	0	10	corpus:W2335751513 | corpus:W4311208499 | corpus:W2192156690 | corpus:W7125592547 | corpus:doi:10.5281/zenodo.25106985
+general	lit local	"""recurrence"" source:oam"	10	0	0	""
+general	lit local	"""shortcut"" bounded equivalence coboundary"	10	0	10	notes:n-1c989b4da7 | notes:n-465e3a5e0d | notes:n-30336880aa | notes:n-a093576a99 | notes:n-11cf3ecf04
+general	lit local	"""size-change"" ""termination"" kind:work"	10	0	0	""
+general	lit local	"""size-change"" termination"	10	0	2	atlas:H74 | atlas:H97
+general	lit local	"""sparse"" source:oam"	10	0	1	oam:preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026
+general	lit local	"""spectral"" idempotent Cohen"	10	0	10	notes:n-a6759a2319 | stacks:08YF | stacks:0A3C | stacks:08YG | stacks:0902
+general	lit local	"""stopping times"" ""Applegate"" source:corpus"	10	0	5	corpus:W2013372732 | corpus:W7244890714 | corpus:W7221356756 | corpus:W7250724303 | corpus:doi:10.5281/zenodo.25106985
+general	lit local	"""strictly positive"" ""summable"" ""cycles"""	10	0	2	atlas:H38 | atlas:H40
+general	lit local	"""synchronization"" ""clock"" Collatz"	10	0	10	notes:n-51caea0563 | notes:n-421b5da6fb | notes:n-d51c45662e | notes:n-de68eb025c | notes:n-e63ed8ca62
+general	lit local	"""terminal label"" ""density"" source:corpus"	10	0	0	""
+general	lit local	"""transducer"" ""affine"" kind:work"	10	0	0	""
+general	lit local	"""transfer operator"" invariant measure Collatz"	10	0	10	notes:n-4078913da8 | notes:n-ecd14f65e2 | notes:n-f6a5719a32 | corpus:W7242230329 | corpus:W7249555324
+general	lit local	"""transfer operator"" subinvariant Collatz"	10	0	10	notes:n-4078913da8 | notes:n-ecd14f65e2 | notes:n-f6a5719a32 | corpus:W7242230329 | corpus:W7161497810
+general	lit local	"""tree"" ""crossing"" earlier"	10	0	10	notes:n-6e9778d914 | notes:n-04c110d43f | notes:n-3fc4a5bd6f | atlas:H82 | corpus:W7247693063
+general	lit local	"""tropical"" ""Horn"""	10	0	0	""
+general	lit local	"""two-premise"" crossings"	10	0	10	notes:n-69ee6cd045 | notes:n-fcf38db67e | atlas:fam:A101 | atlas:S46 | atlas:D81
+general	lit local	"definite Horn clauses ""join"""	10	0	10	notes:n-59645e544b | stacks:065K | notes:n-17088d4a6c | notes:n-37953b1803 | notes:n-dc6ffab3f7
+general	prior	A Collatz invariant has an automatic predictor on an arithmetic progression with few exceptions	10	0	6	W898122667 | W1554637149 | W283643702 | pa:library-theorems/dirichlet-primes-arithmetic-progressions | pa:sources/upstream/dirichlet-primes-arithmetic-progressions
+general	prior	A fixed degree threshold classifier of a binary step-invariant sequence cannot predict actual convergence of Collatz.	10	0	6	W2506960244 | W2924454642 | ccc:BlazewitzPettorossi1983 | W4410036968 | W2089218984
+general	prior	A positive summable subinvariant measure for the Collatz transfer operator forces every positive orbit to be bounded.	10	0	6	W2972077893 | W1044799907 | W4407760828 | W7214534351 | ccc:Manoharan2026-12-14
+general	prior	An upper bound on the count of paradoxical Collatz pairs with prescribed odd counts would rule out all nontrivial cycles and divergent trajectories.	10	0	6	W2012709580 | ccc:Rozier2022 | W4407126897 | ccc:Macindoe2026 | W3112959632
+general	prior	Any positive finite measure with bounded pullbacks averaged over selected times forces boundedness of all orbits in Collatz.	10	0	6	W2563812577 | W2972077893 | ccc:Hamaji2026 | W2151214850 | W4401218674
+general	prior	Balanced coalescence on adjacent orbits forces the normalized Fourier coefficients of any Collatz invariant to vanish uniformly except at the zero frequency.	10	0	6	W4321105488 | ccc:Wu1995 | W2972077893 | oam:preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026 | W7237211427
+general	prior	Collatz: a positive measure of successful inputs in every short block follows from almost balanced coalescence on residue classes.	10	0	6	W2972077893 | W1044799907 | ccc:Wu1995 | W4321105488 | W2006623398
+general	prior	For all nontrivial cycles a primitive parity word with r valleys has denominator large from an S-unit theorem.	10	0	5	W3112959632 | W2012709580 | W2024579677 | ccc:Manoharan2026-12-15 | W2592401425
+general	prior	Fourier decay for invariant sets under dilation by multiplicatively independent integers. Automatic sequences and arithmetic progressions.	10	0	10	W1554637149 | W2096356593 | pa:library-theorems/dirichlet-primes-arithmetic-progressions | pa:sources/upstream/dirichlet-primes-arithmetic-progressions | oam:preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026
+general	prior	Least closure under an earlier two-premise rule forces a crossing at one of the five chosen gaps.	10	0	6	W7154968722 | sc:erdos-nathanson-simultaneous-orders | md:readability-fixed-k-bipartite-reduction | sc:conway-99-crossings | md:exact-prefix-code-proportion-for-large-alphabets
+general	prior	One inverse path above every target in the Collatz tree has an asymptotic ones ratio near log(2)/log(3).	10	0	10	W7213894926 | oam:preprints/Path-selection-and-an-elliptic-inequality-on-degenerating-Ricci-flat-trees-September-24-2026 | ccc:Inclan2026b | W2506960244 | W2075095499
+lab and digital	lit local	"""On the Birch and Swinnerton"" source:oam"	6	1	0	""
+lab and digital	lit local	"""S-unit"" equation"	6	1	6	corpus:W7170829964 | notes:n-129f36a020 | notes:n-893cff2ca8 | notes:n-1c0b57e2f6 | notes:n-f9e528e909
+lab and digital	lit local	"""approximate transport"""	6	1	0	""
+lab and digital	lit local	"""chi squared"" Collatz"	6	1	6	notes:n-c112b84eb7 | notes:n-7dcfed4f78 | notes:n-3e7f55bdca | notes:n-9a38f05fc1 | notes:n-7d4c575ff8
+lab and digital	lit local	"""common information"""	6	1	0	""
+lab and digital	lit local	"""common quotient"""	6	1	0	""
+lab and digital	lit local	"""expander"" Collatz"	6	1	6	notes:n-bd2eb57be0 | corpus:W4410061432 | ccc:Nashida2026d | notes:n-bc79f3293f | notes:n-19e62303ea
+lab and digital	lit local	"""first passage"" Collatz"	6	1	6	notes:n-a64f8a42fb | notes:n-73ba6edfcb | notes:n-1df80bd125 | notes:n-b0bf18df49 | notes:n-02fe792e0c
+lab and digital	lit local	"""invariant subspace"""	6	1	6	fc:FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean:Invariant_subspace_problem_l1 | fc:FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean:Invariant_subspace_problem_normal_operator | fc:FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean:Invariant_subspace_problem | fc:FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean:Invariant_subspace_problem_non_separable | pa:collaboration/invariant-subspace-problem-complex-hilbert-space
+lab and digital	lit local	"""invariant subspace"" source:oam"	6	1	0	""
+lab and digital	lit local	"""joint law"" Collatz"	6	1	6	notes:n-94f0448673 | notes:n-addd83a299 | notes:n-37ea917f33 | notes:n-8a5a19a5d9 | corpus:W7221180896
+lab and digital	lit local	"""mass_of_witness"""	6	1	0	""
+lab and digital	lit local	"""maximal correlation"""	6	1	0	""
+lab and digital	lit local	"""noise sensitivity"""	6	1	0	""
+lab and digital	lit local	"""rank one"" Collatz"	6	1	6	notes:n-cf63887387 | stacks:0HAG | notes:n-8cdaeeb436 | notes:n-50077c0580 | fc:FormalConjectures/Wikipedia/RotaBasisConjecture.lean:rota_basis_conjecture_rank_one
+lab and digital	lit local	"""second largest"" component"	6	1	4	fc:FormalConjectures/ErdosProblems/745.lean:secondLargestComponentOrder | sc:pantone-bona-second-largest-terminal | fc:FormalConjectures/ErdosProblems/959.lean:multiplicityGap | fc:FormalConjectures/WrittenOnTheWallII/GraphConjecture193.lean:conjecture193
+lab and digital	lit local	Birch Swinnerton source:oam	6	1	2	oam:preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-3-2026 | oam:preprints/The-two-primary-Birch-Swinnerton-Dyer-formula-in-Selmer-corank-at-most-one-October-6-2026
+lab and digital	lit local	Coalescence Tamura	6	1	6	notes:n-634719f03e | corpus:W7237211427 | notes:n-108bc52233 | notes:n-42e63b38d1 | corpus:W7233593182
+lab and digital	lit local	Dobrushin	6	1	6	notes:n-816d2daadb | notes:n-51914efa3d | notes:n-10f4d30cd9 | notes:n-f43db7e7f5 | notes:n-570497984e
+lab and digital	lit local	Evertse Schlickewei Schmidt	6	1	6	notes:n-c81b4ac8c9 | notes:n-7db0bb091c | notes:n-34ead98984 | notes:n-470343dcf5 | notes:n-3675160f8e
+lab and digital	lit local	Fourier entropy	6	1	6	sc:fei-gated-phase-extensions | notes:n-15dad0b3f8 | notes:n-563aa7aa0e | notes:n-3c851203a4 | notes:n-b377f64878
+lab and digital	lit local	Fourier entropy Kelman	6	1	6	sc:fei-gated-phase-extensions | notes:n-15dad0b3f8 | fc:FormalConjectures/Paper/CourtadeKumar.lean:entropy | notes:n-3c851203a4 | notes:n-b377f64878
+lab and digital	lit local	Fourier uniformity	6	1	6	notes:n-595edca786 | notes:n-1a515727a1 | notes:n-c8c6d5fa2d | fc:FormalConjectures/GreensOpenProblems/13.lean:isFourierUniform_univ | notes:n-3c851203a4
+lab and digital	lit local	Friedgut junta	6	1	2	sc:afkk-random-induced-subgraphs | sc:fei-gated-phase-extensions
+lab and digital	lit local	Gram cocycle	6	1	6	stacks:026D | stacks:08WX | stacks:0AU6 | stacks:0A2I | stacks:044T
+lab and digital	lit local	Hecke buyer modularity	6	1	6	notes:n-8d38d895d4 | notes:n-5915c59dc3 | notes:n-990712a599 | oam:preprints/Frobenius-Structures-on-Tame-Hecke-Eigensheaves-October-5-2026 | oam:preprints/Constructible-tame-Hecke-eigensheaves-in-positive-characteristic-October-5-2026
+lab and digital	lit local	Hellinger distance	6	1	6	notes:n-fb4ff73585 | notes:n-d6f84299e1 | notes:n-e020a92ba9 | notes:n-10a60fa9a8 | notes:n-99c4de90c0
+lab and digital	lit local	Hellinger source:oam	6	1	1	oam:preprints/Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026
+lab and digital	lit local	Jacobi charge	6	1	6	notes:n-8d38d895d4 | notes:n-7f7fe5bce3 | notes:n-4758798278 | notes:n-28c0e1e26d | notes:n-fe1f2b2261
+lab and digital	lit local	Junta	6	1	0	""
+lab and digital	lit local	Kane Gotsman Linial	6	1	1	sc:linial-path-partition-join-closure
+lab and digital	lit local	Selmer source:oam	6	1	3	oam:preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-3-2026 | oam:preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026 | oam:preprints/The-two-primary-Birch-Swinnerton-Dyer-formula-in-Selmer-corank-at-most-one-October-6-2026
+lab and digital	lit local	Subspace theorem linear equation	6	1	6	notes:n-9d676aeac3 | notes:n-06aa1bef87 | notes:n-e39441a9fd | notes:n-bec6765cbf | aac:statement:EffectiveSubspace
+lab and digital	lit local	Walsh	6	1	6	notes:n-54d8635d79 | pa:collaboration/erdos-mollin-walsh-conjecture | oam:preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026 | md:erdos-mollin-walsh-powerful-triples | sc:vishnyakova-root-radius
+lab and digital	lit local	Walsh multiplication	6	1	6	notes:n-54d8635d79 | pa:collaboration/erdos-mollin-walsh-conjecture | oam:preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026 | md:erdos-mollin-walsh-powerful-triples | notes:n-4f3b469eec
+lab and digital	lit local	adjacent label changes	6	1	6	notes:n-70983a970a | notes:n-3f6648643f | notes:n-3144e273e4 | notes:n-e18ee21454 | notes:n-a0b9b3098f
+lab and digital	lit local	affine subspace Walsh	6	1	6	stacks:0GXX | notes:n-54d8635d79 | pa:collaboration/erdos-mollin-walsh-conjecture | oam:preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026 | stacks:01HG
+lab and digital	lit local	average sensitivity source:oam	6	1	6	oam:preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026 | oam:preprints/A-superquadratic-separation-between-sensitivity-and-block-sensitivity-September-25-2026 | oam:preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026 | oam:preprints/Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026 | oam:preprints/Triple-ergodic-averages-with-distinct-integer-slopes-October-4-2026
+lab and digital	lit local	coefficient of ergodicity	6	1	6	notes:n-d70deae3ad | notes:n-edd633686d | notes:n-cc2866c039 | corpus:W124026353 | notes:n-7a7fdb83a2
+lab and digital	lit local	common information	6	1	6	notes:n-1f8016899d | notes:n-fdcbcf6843 | notes:n-28ae8fa927 | notes:n-b50ef23002 | corpus:W2941525803
+lab and digital	lit local	dyadic Haar Fourier Walsh	6	1	6	notes:n-54d8635d79 | notes:n-5d5ccc6542 | pa:collaboration/erdos-mollin-walsh-conjecture | oam:preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026 | notes:n-577f2b220a
+lab and digital	lit local	elliptic translation	6	1	6	notes:n-73ba6edfcb | notes:n-6ad81e4867 | atlas:P-M06 | notes:n-aefeb12430 | notes:n-c4a5286781
+lab and digital	lit local	hypergraph influence source:oam	6	1	1	oam:preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026
+lab and digital	lit local	linear recurrence finite alphabet	6	1	6	notes:n-40a18929ac | notes:n-330c6cfd82 | notes:n-c6834c5630 | notes:n-dc37950fc1 | notes:n-c2f3b515b9
+lab and digital	lit local	low influence Boolean	6	1	6	notes:n-38c710ac8b | notes:n-53d3f66299 | oam:preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026 | notes:n-33b922daf0 | notes:n-eb842ff6ef
+lab and digital	lit local	martingale difference Fourier	6	1	6	notes:n-b0090e3b51 | notes:n-93cefe9a88 | notes:n-97767855e0 | notes:n-76c0f0ec5c | notes:n-864bc88f1f
+lab and digital	lit local	oscillation contraction	6	1	6	notes:n-430ca4f972 | notes:n-4bbbab7e42 | notes:n-5da15e44bc | notes:n-9922206796 | notes:n-dabc99ed99
+lab and digital	lit local	polynomial threshold noise sensitivity	6	1	6	oam:preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026 | pa:collaboration/sensitivity-versus-degree-boolean-polynomials | notes:n-3c723535a4 | notes:n-c1e1d69dfa | notes:n-ae77edf8e5
+lab and digital	lit local	polynomial threshold source:oam	6	1	6	oam:preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026 | oam:preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026 | oam:preprints/Strongly-polynomial-linear-programming-November-24-2026 | oam:preprints/Ultraflat-real-Littlewood-polynomials-October-5-2026 | oam:preprints/Combinatorial-Invariance-of-Kazhdan-Lusztig-Polynomials-September-24-2026
+lab and digital	lit local	prime power recurrence	6	1	6	notes:n-800c8ed0f7 | notes:n-a331d27a40 | notes:n-1c34298b70 | notes:n-64dbfa59a7 | fc:FormalConjectures/Paper/CasasAlvero.lean:casas_alvero.prime_power
+lab and digital	lit local	rational generating series recurrence	6	1	6	notes:n-126c47eb8b | atlas:fam:A07 | ccc:Venturini1992 | notes:n-da7589e101 | fc:FormalConjectures/OEIS/396843.lean:series
+lab and digital	lit local	sensitivity	6	1	6	fc:FormalConjectures/Paper/StrongSensitivityConjecture.lean:sensitivity | notes:n-63cf25dd55 | notes:n-3ce7a4401b | notes:n-7fa581193a | notes:n-5d07cc06dc
+least time	lit local	"""Ahead"" ""paired"" clock"	10	0	0	""
+least time	lit local	"""Collatz"" ""clock"" ""quantile"""	10	0	0	""
+least time	lit local	"""Collatz"" ""ray"" ""9t+2"""	10	0	0	""
+least time	lit local	"""Collatz"" ""same time"" source:corpus"	10	0	3	corpus:W2112053931 | corpus:doi:10.5281/zenodo.17220058 | corpus:W7208794487
+least time	lit local	"""Hart"" ""bidirectionality"""	10	0	3	notes:n-c607d444ff | notes:n-2d3899ce0a | atlas:P-D04
+least time	lit local	"""K=16"" ""7405"""	10	0	0	""
+least time	lit local	"""PowerPairedClock"""	10	0	10	notes:n-ab3a2f9b3c | notes:n-72837df7b3 | notes:n-bc90024ddd | notes:n-6828077c63 | notes:n-6c7ab072e0
+least time	lit local	"""Sparsification"""	10	0	2	notes:n-5303ac50fc | corpus:doi:10.5281/zenodo.22173704
+least time	lit local	"""Twice-Ramanujan"""	10	0	0	""
+least time	lit local	"""balanced"" ""Ternary"" ""coalescence"""	10	0	0	""
+least time	lit local	"""bidirectional"" ""affine"" Hart"	10	0	0	""
+least time	lit local	"""charge"" ""Inselmann"""	10	0	0	""
+least time	lit local	"""clock"" ""9t"""	10	0	4	notes:n-a93944340b | atlas:L192 | atlas:L191 | corpus:W7250201212
+least time	lit local	"""cluster"" ""Collatz"" source:corpus"	10	0	10	corpus:W3128429815 | corpus:W7169539730 | corpus:W7134887227 | corpus:doi:10.5281/zenodo.14696865 | corpus:W2091596338
+least time	lit local	"""coalescence"" ""odd"" ""pair"" source:corpus"	10	0	5	corpus:W7224923476 | corpus:W7214676410 | corpus:W7224769540 | corpus:W7201980378 | corpus:hal:hal-05897188
+least time	lit local	"""confluence"" ""Collatz"""	10	0	10	corpus:W7240256373 | notes:n-e414528f79 | corpus:W7225296305 | corpus:W7160926744 | work:lit-scout-web.md
+least time	lit local	"""controlled"" ""reachability"" ""dynamical"""	10	0	1	corpus:doi:10.5281/zenodo.18137179
+least time	lit local	"""directed"" ""branch"" ""separation"""	10	0	7	corpus:W7151982259 | atlas:LX-afae6101807 | corpus:W7201964063 | atlas:LX-be2c4bb8620 | corpus:doi:10.5281/zenodo.18137179
+least time	lit local	"""first arrival"" ""finite"" ""hit"""	10	0	1	atlas:P-A16
+least time	lit local	"""first success"" ""signed"""	10	0	0	""
+least time	lit local	"""inverse"" ""Collatz"" ""trees"" ""path"" source:corpus"	10	0	9	corpus:doi:10.5281/zenodo.22902859 | corpus:W7160113389 | corpus:W7247693063 | corpus:W7170159996 | corpus:W7248790261
+least time	lit local	"""inverse"" ""difference"" Krasikov source:corpus"	10	0	10	corpus:W7224870004 | corpus:W7165769372 | corpus:W7249458795 | corpus:doi:10.5281/zenodo.24483867 | corpus:W7225040991
+least time	lit local	"""orbit"" ""disjoint"" ""communication"""	10	0	0	""
+least time	lit local	"""paired"" ""receiver"" ""clock"""	10	0	6	notes:n-1486c6635d | notes:n-457b1ca7be | notes:n-c2089dfaa4 | notes:n-db7fffeda8 | notes:n-c4fb719501
+least time	lit local	"""power-smaller"""	10	0	1	notes:n-99673c457d
+least time	lit local	"""replacement"" ""charge"""	10	0	7	notes:n-a02949f31b | atlas:P-Z16 | notes:n-bac9e4381f | notes:n-db8c54532c | notes:n-2e37e1dd55
+least time	lit local	"""shortcut"" ""Kolmogorov"""	10	0	0	""
+least time	lit local	"""simultaneous"" ""affine"" ""tree"" source:corpus"	10	0	0	""
+least time	lit local	"""stopping time"" ""Collatz"" ""local"" source:corpus"	10	0	10	corpus:W7164855642 | corpus:W7249728146 | corpus:W7221142096 | corpus:doi:10.5281/zenodo.19922039 | corpus:W7221097981
+least time	lit local	"""stopping"" ""Collatz"" ""every"" source:corpus"	10	0	10	corpus:doi:10.5281/zenodo.21311603 | corpus:W7223549494 | corpus:W7225340484 | corpus:W2052907969 | corpus:W4411386951
+least time	lit local	"""stopping"" ""times"" ""total"" ""inverse"""	10	0	6	corpus:W2052907969 | corpus:W7250740904 | corpus:W7155540300 | corpus:W7213591413 | corpus:W7240100751
+least time	lit local	"""time"" Cheeger hitting ""ergodic"""	10	0	10	corpus:W7204881535 | corpus:doi:10.5281/zenodo.18879361 | corpus:W7164675096 | corpus:W4405301150 | corpus:W7201974405
+least time	lit local	"""weighted"" ""sparsifier"""	10	0	0	""
+terminal graphs	lit local	"""Brownian"" ""Leen"" minimum source:corpus"	10	0	4	corpus:W7221196302 | corpus:W7221088804 | corpus:W7221079292 | corpus:W7221159728
+terminal graphs	lit local	"""Ford"" ""Fulkerson"""	10	0	0	""
+terminal graphs	lit local	"""Inselmann"" ""maximum"" ""orbit"""	10	0	0	""
+terminal graphs	lit local	"""Menger"" ""graph"" source:corpus"	10	0	0	""
+terminal graphs	lit local	"""Petojevic"" ""Tamura"" coalescence"	10	0	10	notes:n-634719f03e | notes:n-42e63b38d1 | notes:n-108bc52233 | corpus:W7233593182 | corpus:W7233557679
+terminal graphs	lit local	"""arrival times"" ""positive separation"""	10	0	0	""
+terminal graphs	lit local	"""component"" ""pool"" ""size"""	10	0	0	""
+terminal graphs	lit local	"""critical"" ""square-root"" ""affine"""	10	0	6	atlas:P-D01 | atlas:L247 | work:lit-frontier.md | corpus:W7225276282 | atlas:D36
+terminal graphs	lit local	"""first exit"" ""component"" Collatz"	10	0	1	corpus:W7164162401
+terminal graphs	lit local	"""flow"" ""vertex cover"" paired"	10	0	0	""
+terminal graphs	lit local	"""graph"" ""largest component"" source:corpus"	10	0	0	""
+terminal graphs	lit local	"""maximum"" ""Kolpakov"" ""shell"""	10	0	0	""
+terminal graphs	lit local	"""maximum"" ""lag"" Leen"	10	0	0	""
+terminal graphs	lit local	"""min-cut"" ""Collatz"""	10	0	0	""
+terminal graphs	lit local	"""operator"" ""escape"" Collatz source:corpus"	10	0	7	corpus:doi:10.5281/zenodo.24944863 | corpus:W7240531204 | corpus:W7128230042 | corpus:W7154328271 | corpus:W7250398352
+terminal graphs	lit local	"""paired"" ""landing"""	10	0	10	notes:n-1e4bb118f4 | notes:n-51914efa3d | notes:n-c1d0427ff3 | notes:n-e8f359631e | notes:n-dd0677ff85
+terminal graphs	lit local	"""power"" ""level of distribution"" Collatz"	10	0	0	""
+terminal graphs	lit local	"""second largest"" ""shell"""	10	0	0	""
+terminal graphs	lit local	"""sparse"" ""odd"" ""moduli"""	10	0	0	""
+terminal graphs	lit local	"""spectral"" ""gap"" ""nontrivial"" Collatz"	10	0	4	corpus:W7133850763 | corpus:W7164560451 | corpus:W7135217789 | corpus:W7134921931
+terminal graphs	lit local	"""strict"" ""events"" ""paired"""	10	0	1	atlas:M44
+terminal graphs	lit local	"""survivors"" ""separation"" ""pair"""	10	0	1	corpus:W7240223770
+terminal graphs	lit local	"""synchronization"" ""Leen"" source:corpus"	10	0	8	corpus:W7221131320 | corpus:W7221159728 | corpus:W7221189363 | corpus:W7246965742 | corpus:W7221079292
+terminal graphs	lit local	"""trace"" ""pool"" ""meeting"""	10	0	0	""
+terminal graphs	lit local	"""unbounded"" ""sink"" graph"	10	0	2	atlas:L351 | sc:woodall-balanced-sink-interfaces
+terminal graphs	lit local	"""varying"" ""label"" coalescence"	10	0	10	notes:n-192eec26bb | notes:n-d6ee224157 | atlas:P-Y06 | notes:n-688ef5b04b | atlas:L048
+terminal graphs	lit local	"""vertex cover"" ""paired"" target"	10	0	3	notes:n-9e7234f444 | atlas:S50 | atlas:M37
+terminal graphs	prior	A Collatz orbit escaping to infinity implies the largest connected component ending at a sink in the interval graph has positive lower density.	10	0	6	pa:formalizations/positive-lower-density-collatz-predecessors | pa:sources/positive-lower-density-collatz-predecessors | pa:proofs/artifact.collatz.nonconvergence_positive_lower_density.v001.html | pa:proofs/artifact.collatz.predecessors_positive_lower_density.v001.html | ccc:UrataHamada2005
+terminal graphs	prior	A positive share of the basin of every target has maximum before first visit bounded linearly in the sampling scale.	10	0	6	ccc:Gaschutz1982 | ccc:Inclan2026 | oam:preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026 | md:square-plus-palindrome-positive-share | oam:preprints/Lipschitz-Equivalent-Separable-Banach-Spaces-Need-Not-Be-Linearly-Isomorphic-September-24-2026
+terminal graphs	prior	Does a directed min cut on the graph of paired first landings detect every failed Collatz target via an asymptotic affine-pair disagreement theorem?	10	0	6	sc:path-pairable-degree | W2341276918 | ccc:Wu1995 | ccc:WuHuang2001a | oam:preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026

@@ -1,6 +1,6 @@
-# 2 · Inverse trees with an endpoint reward
+# Inverse trees with an endpoint reward
 
-**Goal** · Both official steps through S52 and [S51](crossing.md).  
+**Goal** · Both official steps through S52 and [S51](crossing.md).<br>
 **Verdict** · The published inverse path results control the number of odd steps. We need one cheaper terminal value, on the same rejected predicate. A fixed-depth backward search for a cheaper cofactor fails on unrestricted large roots. The two-clock criterion below remains open for the actual sites.
 
 ## Start with the correct minimum
@@ -51,4 +51,3 @@ The denominator $D_x$ matters. With both legs rejected, $D_x\ge1-(u-e_x)/(m+2)$ 
 | [Winkler, Theorems 1–2 and Corollary 3, pp. 2–3, 9](https://doi.org/10.5281/zenodo.25106985) | For each fixed $C$, a joint lower bound on units in the moderate window $\lvert A-2d\rvert\le C\sqrt{d\log d}$ gives many convergent odd starts with exactly $d$ odd steps in $A$ steps at the associated scale. | The final target is 1. Moving the terminal congruence, scale and reward together to a prescribed rejected root is extra work. |
 
 The last three are recent manuscripts. We inspected the proofs and their stated inputs. We have not rerun their large certificates. [The finite-depth obstruction and a way around it](../docs/arguments/inverse-barrier.md) explain why a universal improvement of an inverse slope is a poor target. The useful question is whether the other `U` hypotheses force a choice of $u$ that releases the missing endpoint reward.
-

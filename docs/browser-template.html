@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Collatz theorem bridges · Principia</title>
+<style>
+:root{--ink:#172d33;--muted:#49636a;--paper:#fcfbf7;--line:#d8dfda;--green:#086655;--accent:#d9eee6}
+*{box-sizing:border-box}body{background:var(--paper);margin:0;color:var(--ink);font:16px/1.54 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main,nav,footer,.tools{max-width:1120px;padding-inline:32px;margin:auto}a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration:underline}a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #f3a752;outline-offset:2px}
+nav{display:flex;gap:24px;align-items:center;padding-block:21px;font-size:.86rem;flex-wrap:wrap}nav a{text-decoration:none}nav b{letter-spacing:.11em;margin-right:auto}
+header{padding-block:45px 37px}header .eyebrow,.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--green)}.eyebrow span{padding-inline:.24rem}h1,h2,.rank{font-family:Georgia,"Times New Roman",serif;font-weight:400}h1{font-size:clamp(38px,6vw,66px);line-height:1.1;letter-spacing:-.035em;margin:.25em 0}header p{margin:.5em 0;max-width:790px;font-size:1.11rem}header small,.meta small{color:var(--muted)}header small{display:block;margin-top:17px}
+.filters{background:#eef3ee;border-block:1px solid var(--line);position:sticky;top:0;z-index:1}.tools{display:flex;align-items:end;gap:16px;padding-block:16px}.tools label{flex:1 1 0;min-width:0;font-size:.79rem;font-weight:600}.tools label:first-child{flex:2.2}input,select,button{font:inherit;color:inherit;padding:9px 11px;border:1px solid #a4bdb4;border-radius:5px;background:white;height:42px}input,select{font-size:.93rem;width:100%;margin-top:5px;font-weight:400}button{font-size:.9rem;cursor:pointer;font-weight:600;color:var(--green)}button:hover{background:var(--accent)}
+#summary{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.86rem;padding-block:23px 17px}
+article{display:grid;gap:23px;grid-template-columns:54px minmax(0,1fr) 170px;border-top:1px solid var(--line);padding-block:32px}
+[hidden]{display:none!important}.rank{font-size:34px;color:#84724e;font-variant-numeric:tabular-nums;line-height:1.15}h2{font-size:1.87rem;letter-spacing:-.02em;margin:4px 0;line-height:1.2}h2 a{color:var(--ink);text-decoration:none}.body{overflow-wrap:anywhere}.body p{margin:12px 0}.body .author{font-size:.91rem;color:var(--muted);margin:7px 0 16px}.next{border-left:3px solid #88b6a4;padding:.05rem 1rem;margin-top:18px}.next b{font-size:.85rem;color:var(--green)}.next p{margin:2px 0}.meta{display:flex;align-items:flex-start;flex-direction:column;gap:12px;padding-top:4px}.meta span{background:var(--accent);color:#064f43;font-size:.84rem;font-weight:650;padding:4px 11px;border-radius:4px}.meta small{display:block;line-height:1.45}.meta a{font-size:.88rem;margin-top:6px}footer{border-top:1px solid var(--line);padding-block:35px;color:var(--muted);font-size:.9rem}
+@media(max-width:780px){header,main,nav,footer,.tools{padding-inline:20px}nav{gap:10px;padding-block:15px;font-size:.78rem}nav b{width:100%}header{padding-block:16px 20px}header p{font-size:1rem}header small{margin-top:10px}.filters{position:static}.tools{display:grid;gap:10px;grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}.tools button{grid-column:1/-1;height:38px}article{grid-template-columns:36px minmax(0,1fr);gap:12px}.rank{font-size:26px}.meta{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center}.meta a{margin-top:0}h2{font-size:1.52rem}#summary{flex-wrap:wrap}select{min-width:0}label{min-width:0}}
+@media print{nav,.filters,.meta a,footer,#summary span:last-child{display:none}article{break-inside:avoid}header{padding-block:10px}body{font-size:11pt;background:white}}
+</style>
+</head>
+<body>
+<nav aria-label="Project"><b>PRINCIPIA / COLLATZ</b><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/targets.md">Formal goals ↗</a><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges/blob/main/docs/search.md">Sources ↗</a><a href="https://github.com/PrincipiaMathOrg/collatz-theorem-bridges">Repository ↗</a></nav>
+<header><div class="eyebrow">Research catalogue · 20 December 2026</div>
+<h1>Collatz theorem bridges</h1>
+<p>Find a theorem, the proof step it serves and the stronger statement that would suffice.</p>
+<small>Both official steps remain open. Each argument includes the hypotheses and checks.</small></header>
+<div class="filters"><div class="tools" role="search">
+<label>Search the catalogue<input type="search" id="q" placeholder="Try S51, BSD, cycles or coalescence"></label>
+<label>Proof goal<select id="goal"><option value="">All goals</option><option value="Both">Full convergence</option><option value="Divergence">No divergence</option><option value="Cycles">No extra cycles</option><option value="Separate">Separate tests</option></select></label>
+<label>Mathematical area<select id="area"><option value="">All areas</option>@AREAS@</select></label><button id="clear" type="button">Clear filters</button></div></div>
+<main><div id="summary"><span id="count" role="status" aria-live="polite">@TOTAL@ of @TOTAL@ entries</span><span>Ordered by research priority</span></div>
+<noscript>All entries are shown. Enable JavaScript to filter them.</noscript>
+<p id="empty" hidden>No match. Try a shorter phrase or clear the filters.</p>
+@CARDS@
+</main>
+<footer>These are sufficient conditions and paper arguments for review. The numerical examples test only the stated finite ranges.</footer>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const entries = Array.from(document.querySelectorAll('article'));
+const labels = entries.map(x=>(x.textContent+' '+x.dataset.goal).toLowerCase());
+function filter(){
+ const words=get('q').value.toLowerCase().trim().split(/\s+/);
+ const goal=get('goal').value,area=get('area').value;
+ let total=0;
+ entries.forEach((row,i)=>{
+ const okGoal=!goal||goal===row.dataset.goal||(row.dataset.goal==='Separate'&&goal!=='Both');
+ const visible=okGoal&&(!area||area===row.dataset.area)&&words.every(w=>labels[i].includes(w));
+ row.hidden=!visible;
+ if(visible)total++;
+ });
+ get('count').textContent=String(total)+' of '+entries.length+' entries';
+ get('empty').hidden=total!==0;
+}
+['q','area','goal'].forEach(k=>get(k).addEventListener('input',filter));
+get('clear').addEventListener('click',()=>{['q','goal','area'].forEach(id=>get(id).value='');filter();get('q').focus()});
+filter();
+</script>
+</body>
+</html>

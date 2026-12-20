@@ -1,0 +1,44 @@
+source,url,bytes,sha256
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md,2172,e4fa79626df6557fa6bbc7892412e10f0156590afb75edb2804811d18d056184
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf,4767165,3f159abc3488649cae83cd96397c596d8ed66684a8a33dc85411d2880c05e465
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex,3634790,aa26ec0068ed70e5c10946955c071b14e724c1193859699f76f7aa595c60e756
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md,3415,2d6e6fe95f241c2d83931a2876414ea16c4591387ae9d7dce5d4e761b4cf97cd
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/README.md,5955,1a16b9dbc77494ffd82272ee3e8b3e42f162a0c86c074621e099fbd103b9cbbd
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.pdf,411332,57bb73fb883701080af9beae9872bea6fed070ccf6ca69501d5713c4f51e0b5f
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Statement.lean,1749,d605c443484b76988378ffee38e144337673365b63bb1a11206dc29880e6bb11
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Solution.lean,951,b8e734951c9376337f3f45f4f8915156eaaa0abd9423c7206e52a2574f367674
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/DEVIATIONS.md,11634,0f3e569a794b9c6c07934d9a58c06b04d78c3181ae728afc7fb80446bd601ac4
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/ComparatorChallenges/BSD.lean,1782,425a08acce69b71b7892d93baa139fe2692015faf332540e750c0bddeb7059fa
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Minimal/Main.lean,3916,0778f5ff33de41d7c912e32d749d4b3d3caf87695559928d0c4864d25d4e655d
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/ComparatorChallenges/BSD.json,287,33ee4265f5cc16df1f120261e716c74be20fb401dcd6b4a581efe71f9085c674
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/BSD/WeakBSD.lean,4174,5811142e01e75762654579e9268875bf8c4f06e97064222ae2f2393696d1c52b
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Minimal/Limit.lean,32995,9bd815b04d3e49fd33393657f34992c2ce0f746cc51189437646ba485ee12004
+anthropics/formal-math,https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Minimal/Tower.lean,28330,4f319a3d7d1c7b02cbd1a97f6f4205a98e07838938ea15b05be18e55defb4600
+cslib-community/cslib-frontier,https://raw.githubusercontent.com/cslib-community/cslib-frontier/34f94b986d10aa3d7fdd0a809c6c92e529d1533b/CslibFrontier/Foundations/BooleanAnalysis/FriedgutJunta.lean,31969,22d7bcf86c0d27081bafdf697de5025b22c8508a7e4998a3cfd7b7ddf6756e11
+cslib-community/cslib-frontier,https://raw.githubusercontent.com/cslib-community/cslib-frontier/34f94b986d10aa3d7fdd0a809c6c92e529d1533b/CslibFrontier/Foundations/BooleanAnalysis/LargeCoefficient.lean,7783,6b182bf00e46c6dc8bb218d6376e3b5c2c7a1761cfc77b472a10325b9325f023
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/BSD/RADCOM.lean,991,13383e390c0b3b263882a6a22c0d9e472a77eaff14cdf4dd767fd78c7fa70a56
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/127.md,888,a612cbc2218486fd07d4b118e3102776bf303a4e2f01d4e1f9817918a4a9d524
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026/main.pdf,354487,441f9f8a40930603ba88967f00514a974f13a8f8ab901f71206b2b7dc82e4884
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf,874353,64b46603e174462e5bb32d242852eb7f0afe6e519f26534e42fd3f178a16b885
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean,10152,5196cb5cbde30edd3ed0b6f1341faa27e108db2e7ad716a9cfc63e00992c4aa8
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/BSD/RADCOM/C11/Frames/Cocycle.lean,9391,ab71d34e076b792c6f0f7a6cac9cf2e929a53b55597eda9de61e4b8449525809
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026/hypergraph-influences.pdf,303065,64d690bef14f4214272df2f04ab9cf843646b472171b68fb7869d7889203cb99
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026/main.pdf,606156,cc0bdb9cca4c6ab467288c435beeab2e3ff69a851d45a125998c38f96785029b
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/ComparatorChallenges/GotsmanLinial.lean,1672,5c63b62186354758cea448deb11dfd42a0e729a2260c6ef5b7df1c0be3b5dcfc
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/ComparatorChallenges/GotsmanLinial.json,344,984badd50d1b08ce2b0133740550f4207b64bc3ebf2a4c4cf249402c70dc8b59
+openai/math,https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Combinatorics/GotsmanLinial/Main.lean,6437,5e9f32c670a76d0e271b9f1565788533da99669bf85854ef1fe35ed02b554c0b
+arXiv,https://arxiv.org/pdf/1704.00820v1,869199,5366d281efed2692c4d450c094e09769f6638c7933cf97835e7a167ea1ea6e8e
+arXiv,https://arxiv.org/pdf/1909.03562v7,1774306,62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e
+arXiv,https://arxiv.org/pdf/2611.06451v1,373600,1dc89657a0b45c741df18eed86c8e4564f9ef2fc103d581d5af9b7a021bbc178
+arXiv,https://arxiv.org/pdf/1911.10579v2,416070,55bbefdd33dd6fec9a17033e7808a71c95809b89badbcf990c1499c81d901401
+NUMDAM,https://www.numdam.org/article/CM_1988__67_2_129_0.pdf,1137936,a950cb9c24202717f5a3a0fea0e8923980df21471d42c621bbbeb22baca96952
+arXiv,https://arxiv.org/pdf/1307.4649v3,208280,da9192ef6f18da85f90707eec6640586dbc61fb8367931bfc5ff06df025f34f3
+arXiv,https://arxiv.org/pdf/0909.5011v2,411275,e2f050a3228ee811d0fe7c5c2be93acfe3cca7b333a2b94e55c8d8f82f8b820e
+arXiv,https://arxiv.org/pdf/2611.39424v1,996525,b0a9e2c1f0ce3d56aa9737232f08df89c5c5de6c641b1fcb6725f91c36ecf0aa
+Zenodo,https://zenodo.org/api/records/23269488/files/collatz-brownian-motion.pdf/content,421734,045c581e90f7efbfd6d6851b29d1340b48c60f4e152a79d70b5823699fab1990
+Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FReachesOneLowerDensity.lean&raw=1,3084,2d5bebd343ffa838b6a61893e17aa249bff2b7dfa2e25f647c9a9b00d2fb430d
+Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FLedger%2FPowerSignedBasin.lean&raw=1,2405,17249b0e24712735521e405c922362fb4098a99f2490f4d7232f01e31f365764
+Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FReduction.lean&raw=1,4733,00a2624805a8eb1bfca80f702dae37ae312e9c073d86172610f6895ac27d7de9
+Principia attachment,https://principia-math.com/api/ws/files/1a6c07cf1eaf5839b91d4a3dc7219b6a,232860,d6c3539e3f4a6eac4747803e0a0ea8dd1a271869463c591660e627cb9fbf5aca
+Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FLedger%2FEvenTriplingReduction.lean&raw=1,64607,002d0e566001b4861699b52dd5e690f8f11398450841423a28eb2b3b15706dc3
+Principia live file,https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FProgressionDensity.lean&raw=1,28179,3eb066ec91044f459a4c618f77e066cff842b177197e5367278a327245f3f660
