@@ -15,6 +15,8 @@ Partition $[1,N]$ into $M=2^q$ consecutive intervals of equal length $L=o(\sqrt{
 
 This would prove Collatz. The unresolved quantity is the number of listed pairs without a physical contact. A vanishing fraction of the roughly $qM/2$ listed pairs is too weak in general.
 
+A [directed version](directed-budget.md) only needs implications. It asks for a joint bound on the squared weights of the certified pairs, allowing missing incoming and outgoing weight at different vertices.
+
 ## Why that count matters
 
 By [adjacent coalescence](../docs/arguments/dilations.md), the chosen representatives and the entire interval have basin fractions within $o(1)$ of each other. Let $p$ be the fraction of representatives that reach 1. Average the values of each listed pair, one bit layer at a time. A chain using these averages is uniform at every layer when started uniformly. If $k$ pairs lack certificates, the probability of changing label is at most $k/M$.

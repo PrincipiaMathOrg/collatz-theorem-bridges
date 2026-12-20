@@ -13,6 +13,10 @@ Fix any [`U s`](https://principia-math.com/api/collatz/file?path=Collatz%2FLedge
 
 This formulation covers all branches of the retained failure, including the seven case. No identity $m=3a$ is assumed.
 
+## A different sufficient observation on one orbit
+
+The [two-logarithm argument](../docs/arguments/growing-window.md) proves on paper that distinct even observations of price $Z$ on this trajectory are separated by at least 301,994 steps and by **more than** $2.70\log_2(3^h Z)$ steps. The smaller universal floor comes from `DescentTwoPow33.reachesOne_le`. At floor $2^{40}$ the [fixed-floor calculation](../docs/arguments/price-window.md) gives at least 17,087,915 steps. Forcing **another** price at most $Z$ within either available window would rule out the site. The estimate supplies separation only. It leaves the existence problem open.
+
 ## Sufficient extension of an inverse path theorem
 
 For **every** failure above, choose its indicated minimum and find $u,v\ge0$ and a **positive even** $y$ with $z=T^u x=T^v y$. Put $b=v_3(y+1)$ and let $e$ count odd inputs on the $v$ steps from $y$. Prove at least one of
@@ -26,6 +30,8 @@ $$
 $$
 
 **Why it finishes.** The meeting forces the same label by [`Common.labels`, lines 79–81](https://principia-math.com/api/collatz/file?path=Collatz%2FLedger%2FPowerPairedGapSite.lean&raw=1). Thus $y$ is rejected. The first and third cases violate the minima. The second implies the third by the strict even-step factor below. In the last case $T^b(2^bZ-1)=y$ and $2^bZ-1>0$ since it maps to $y>0$. This contradicts the first column. In particular the price-one case has a route even though no smaller positive price exists.
+
+**What happens at price one.** [Mali's price-one analysis](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?channel=findings&note=n-202dc779a4#n-202dc779a4) makes this subcase exact. Since $Z$ is attained, $Z=1$ if and only if some $2^j-1$, $j\ge1$, is rejected. Indeed any such rejection forces $Z\le1$, and the first column supplies the converse. At $Z=1$ an even $y$ with the same price has the form $3^b-1$. The second and third alternatives in (1) are impossible. The task is a meeting from $3^h-1$ with a positive even $y<m$ or with $3^b-1$ for $1\le b<h$. The first such rejected exponent $h$ must be odd. For odd $a$, the two starts $2^a-1$ and $2^{a+1}-1$ reach $(3^{a+1}-1)/4$ at times $a+2$ and $a+3$, respectively. Hence an even $h$ would contradict minimality. This pairing with the *next* exponent does not supply the required earlier meeting at odd $h$.
 
 **What the odd count must pay for.** Each odd step multiplies $n+1$ by $3/2$. Each even step multiplies it by $(n+2)/(2(n+1))$. Thus with $D_y=\prod_{r\ {\rm even}}(r+1)/(r+2)$ over the $v$ inputs,
 

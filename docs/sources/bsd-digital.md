@@ -1,6 +1,8 @@
 # Sources for the digital tests and common endpoint criteria
 
-Read alongside [binary influence and parity](../arguments/walsh.md), [thresholds and independent noise](../arguments/noise.md), [physical endpoint mixing](../arguments/mixing.md), [directed path moments](../arguments/path-moments.md), and [a local recurrence test](../../cards/prime-square.md). The linked arguments are paper deductions. We inspected the passages and declarations below without rebuilding the upstream developments, verifying their entire dependency graphs or running a new Lean comparator. The [source manifest](../../evidence/bsd-digital-sources.csv) gives 44 public retrieval URLs, sizes and SHA-256 digests of the inspected files. GitHub paths use commit pins. Hosted Principia files may change.
+Read alongside [binary influence and parity](../arguments/walsh.md), [thresholds and independent noise](../arguments/noise.md), [physical endpoint mixing](../arguments/mixing.md), [directed path moments](../arguments/path-moments.md), and [a local recurrence test](../../cards/prime-square.md). The linked arguments are paper deductions. We inspected the passages and declarations below without rebuilding the upstream developments, verifying their entire dependency graphs or running a new Lean comparator. The [source manifest](../../evidence/bsd-digital-sources.csv) gives 53 public retrieval URLs, sizes and SHA-256 digests of the inspected files. GitHub paths use commit pins. Hosted Principia files may change.
+
+[The common bound in the BSD proof](bsd-budget.md) adds the two rank directions, the Gram calculation, and the packing and minimax statements from the companion paper. The two Collatz tests are [directed weights](../../cards/directed-budget.md) and [a single comparison rule for a sample](../arguments/sampled-comparisons.md).
 
 ## Mali search trail
 

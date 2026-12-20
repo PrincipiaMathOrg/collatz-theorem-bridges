@@ -1,8 +1,13 @@
 # Source checks for the general principles
 
-[Search process](../search.md) · [32 full PDF hashes](../../evidence/general-sources.tsv) · [44 additional source records](../../evidence/bsd-digital-sources.csv) · [Collatz declarations](../../evidence/lean.tsv)
+[Search process](../search.md) · [35 full PDF hashes](../../evidence/general-sources.tsv) · [53 additional source records](../../evidence/bsd-digital-sources.csv) · [Collatz declarations](../../evidence/lean.tsv)
 
-Each entry below identifies a point where a hypothesis, error term or quantifier changed the proposed extension. The hash records identify downloaded files. For the Fingal-Surma supplement, hash the named PDF **inside** the release archive. The [separate lab record](bsd-digital.md) includes source-level checks of recent OpenAI and Anthropic work. These records are a reproducibility aid. A file hash says nothing about correctness.
+Each entry below identifies a point where a hypothesis, error term or quantifier changed the proposed extension. The hash records identify downloaded files. For the Fingal-Surma supplement and Chuhadar’s paper, hash the named PDF **inside** the release archive. The [separate lab record](bsd-digital.md) includes source-level checks of recent OpenAI and Anthropic work. These records are a reproducibility aid. A file hash says nothing about correctness.
+
+## First contacts, ballot counts and return clocks
+
+* [Novgorodtsev on first contact, §§1–3](https://doi.org/10.5281/zenodo.25430695) fixes the source before contact. [Chuhadar on uniform ballot sparsity](https://doi.org/10.5281/zenodo.24915806) counts starts using the early parity bits. The [last-exit argument](../arguments/last-exit.md) uses the early count and asks for a bound on the total rise at the surviving starts. Fixing a start leaves its rise undetermined.
+* [Novgorodtsev’s earlier contact manuscript](https://doi.org/10.5281/zenodo.25342743) supplies the arithmetic for a [fixed floor](../arguments/price-window.md). Merle’s two logarithm bounds and the earliest rejected preimage give [an additional window depending on the start](../arguments/growing-window.md). Both proofs rule out short repeats. Existence of one such repeat is still missing.
 
 ## Dynamics and invariant sampling
 

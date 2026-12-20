@@ -2,6 +2,7 @@ description	url	member_if_archive	bytes	sha256
 Applegate–Lagarias on stopping time	https://arxiv.org/pdf/math/0103054		214665	ae21894767381d64405719666f4abb617ef241a731da3723a8696fe2ff8a4407
 Assani on nonsingularity	https://arxiv.org/pdf/2208.11675v3		144816	ab4f79176e31a87c7f9e4ba9123832244b0bafa2fadac08b663e16d3363faba6
 Brox on cycles with few descents	https://matwbn.icm.edu.pl/ksiazki/aa/aa92/aa9229.pdf		213119	87af604f8633382219843027dc46b70e300b5027cceab58e5515374632f5feed
+Chuhadar on uniform ballot sparsity	https://zenodo.org/api/records/24915806/files/BuraChuhadar/collatz-natural-density-v2.0.0.zip/content	BuraChuhadar-collatz-natural-density-fd0ff34/paper/main.pdf	396006	9460cf6ad3d6be1c1066c638cecdf0aebba5d445336046b96d7980570b4431aa
 Fingal-Surma on potential certificates	https://zenodo.org/api/records/24880707/files/dfings/collatz-stopping-time-v1.0.0.zip/content	dfings-collatz-stopping-time-39ba12d/paper/main.pdf	135221	fedf9e0a2c22dd7968e2eb2f9df574db1c9316f9759d0b334aac4ea9f17319d0
 First-entry series on ray 29	https://principia-math.com/api/ws/files/a09453c8f016ac1b713660edbeb65f6c		83421	44c56e714e3ec593e9b6cb37f92064aa8062b288e7d23057eac24a0d427b6fbd
 Ford–Fulkerson on maximal flow	https://cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf		435468	ad378e3c07842a685e94f4cd4c2a18ae2fabe4d39a65338afd896fb069b394a1
@@ -21,6 +22,8 @@ Leen on the first-arrival histogram	https://zenodo.org/api/records/23252397/file
 Levin–Wang on gcd	https://arxiv.org/pdf/1903.03876v1		390869	604ec0d5df64bbee3b424afb6653c57744f1d8775a5dc6a36abe6bb917747c83
 Matomäki–Radziwiłł on short intervals	https://arxiv.org/pdf/1501.04585v4		421378	ec546fdf256b3b3b26b161886c5bab5efb372978ab430c0032e55919f5329277
 Multiplicative functions in short intervals II	https://arxiv.org/pdf/2007.04290v1		842464	13a261cab744e6431baf99409985f7f188735802c6e7965e7e741bd2ff608676
+Novgorodtsev on contact prefixes and arithmetic obstructions	https://zenodo.org/api/records/25342743/files/Contact_Reduction.pdf/content		545952	4a5059f4894b2d36ecac28ca2e3620000c98f8d890dcf4f5cc4bd2f7aa7a6173
+Novgorodtsev on source rigidity and first contact	https://zenodo.org/api/records/25430695/files/Collatz_Structure.pdf/content		546760	9917e967e7c75af8d06395e4f4e6517b5e125d50a2feff270bd2f7f7bead8c71
 Peled–Yadin–Yehudayoff on k-wise independence	https://arxiv.org/pdf/0801.0059v3		288075	b7060e8a46c8c70d8a7068fb61f4ab835253ef2f88afc93d09cef9ba3ae5b7c0
 Petojević–Tamura on coalescence	https://arxiv.org/pdf/2611.39424v1		996525	b0a9e2c1f0ce3d56aa9737232f08df89c5c5de6c641b1fcb6725f91c36ecf0aa
 Rozier–Terracol on paradoxical pairs	https://arxiv.org/pdf/2502.00948v5		411893	cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883

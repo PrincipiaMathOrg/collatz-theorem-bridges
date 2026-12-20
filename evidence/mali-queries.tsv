@@ -85,6 +85,26 @@ cycle words	lit local	source:notes cycle denominator	8	0	8	notes:n-fa347544c2 | 
 cycle words	lit local	source:oam Diophantine	8	0	1	oam:preprints/Single-fold-Diophantine-representations-September-24-2026
 cycle words	lit local	source:oam Vojta	8	0	1	oam:preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026
 cycle words	lit local	valleys cycle	8	0	8	notes:n-c882ecc8bb | notes:n-f49fa60de3 | notes:n-a06add4dc1 | notes:n-2dfcae0e46 | notes:n-49e618470a
+directed covers	lit local	"""AffineBinaryColumns"""	8	0	0	""
+directed covers	lit local	"""Birkhoff"" ""doubly stochastic"""	8	0	0	""
+directed covers	lit local	"""Frobenius"" ""rank"" ""kernel"""	8	0	0	""
+directed covers	lit local	"""Gram"" ""budget"" ""Collatz"""	8	0	0	""
+directed covers	lit local	"""Hall"" ""doubly stochastic"""	8	0	0	""
+directed covers	lit local	"""OddModEquidist"""	8	0	0	""
+directed covers	lit local	"""common"" ""kernel"" ""sign"" ""rank"""	8	0	1	work:goober22-mining.md
+directed covers	lit local	"""cut"" ""reachability"" ""Collatz"""	8	0	0	""
+directed covers	lit local	"""degree"" ""fractional edge cover"""	8	0	0	""
+directed covers	lit local	"""directed"" ""implication"" ""positive density"""	8	0	0	""
+directed covers	lit local	"""direction"" ""affine"" ""Hart"""	8	0	4	atlas:L199 | atlas:L203 | atlas:P-D04 | atlas:P-Y07
+directed covers	lit local	"""equidistribution"" ""odd moduli"" Collatz"	8	0	0	""
+directed covers	lit local	"""flag"" ""packing"" ""source:oam"""	8	0	0	""
+directed covers	lit local	"""fractional matching"" ""strongly connected"""	8	0	0	""
+directed covers	lit local	"""harmonic"" ""outdegree"""	8	0	0	""
+directed covers	lit local	"""minimax"" ""weighted"" ""cover"""	8	0	0	""
+directed covers	lit local	"""one-way"" ""certified"" ""Collatz"""	8	0	7	atlas:LX-3c49f44d865 | atlas:LX-f6e8de267fc | atlas:LX-45ffd062bfb | atlas:LX-89f8c81e23c | atlas:LX-cd03f3ccb80
+directed covers	lit local	"""packing"" ""flags"" source:oam"	8	0	0	""
+directed covers	prior	A one-sided weighted directed edge cover of squared mass below two with vanishing deficits forces every implication-invariant Boolean mark to have vanishing variance.	8	0	6	oam:preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026 | oam:preprints/Mass-and-covering-exponents-for-fixed-length-honeycomb-walks-September-26-2026 | sc:dallara-dumitrescu-cube-covering | md:two-mirrors | pa:library-theorems/fermat-two-square-theorem
+directed covers	prior	On a fixed pair of affine forms it suffices to compare the Collatz outcomes in a direction that changes polylogarithmically many times per octave.	8	0	6	W7218474318 | W2052907969 | ccc:Macindoe2026 | W4401218674 | W2151214850
 endpoint law	lit local	"""1/8"" ""collision"""	10	0	3	atlas:S07 | atlas:P-O04 | atlas:D16
 endpoint law	lit local	"""PT"" ""dilation"""	10	0	0	""
 endpoint law	lit local	"""S07"" ""collision"""	10	0	1	atlas:S07
@@ -274,6 +294,32 @@ lab and digital	lit local	polynomial threshold source:oam	6	1	6	oam:preprints/Av
 lab and digital	lit local	prime power recurrence	6	1	6	notes:n-800c8ed0f7 | notes:n-a331d27a40 | notes:n-1c34298b70 | notes:n-64dbfa59a7 | fc:FormalConjectures/Paper/CasasAlvero.lean:casas_alvero.prime_power
 lab and digital	lit local	rational generating series recurrence	6	1	6	notes:n-126c47eb8b | atlas:fam:A07 | ccc:Venturini1992 | notes:n-da7589e101 | fc:FormalConjectures/OEIS/396843.lean:series
 lab and digital	lit local	sensitivity	6	1	6	fc:FormalConjectures/Paper/StrongSensitivityConjecture.lean:sensitivity | notes:n-63cf25dd55 | notes:n-3ce7a4401b | notes:n-7fa581193a | notes:n-5d07cc06dc
+last exits	lit local	"""Mersenne"" ""rejected"" toll"	8	0	0	""
+last exits	lit local	"""Novgorodtsev"" ""cofactor"""	8	0	1	corpus:doi:10.5281/zenodo.25342743
+last exits	lit local	"""alive"" ""first contact"""	8	0	0	""
+last exits	lit local	"""arbitrarily large"" ""barriers"" Collatz"	8	0	3	atlas:H108 | atlas:H119 | atlas:S44
+last exits	lit local	"""barrier"" ""unbounded"" Collatz"	8	0	8	corpus:W7202278244 | atlas:L-ac0dba19810 | work:lit-scout-web.md | corpus:W7240239373 | atlas:H125
+last exits	lit local	"""contact"" ""S66"""	8	0	0	""
+last exits	lit local	"""cross every"" ""cut"" Collatz"	8	0	0	""
+last exits	lit local	"""cut"" ""noDivergentOrbit"""	8	0	8	atlas:L-72dfe479065 | atlas:L-13d9a735c53 | atlas:L-a315978fb4d | atlas:L-76dd821aab6 | atlas:L-c0de971c59a
+last exits	lit local	"""cutset"" ""trajectory"" Collatz"	8	0	0	""
+last exits	lit local	"""descent"" ""one interval"" Collatz"	8	0	0	""
+last exits	lit local	"""first contact"" ""Novgorodtsev"""	8	0	0	""
+last exits	lit local	"""first contact"" ""total weight"" Collatz"	8	0	0	""
+last exits	lit local	"""fixed"" ""contact"" ""weight"" source:corpus"	8	0	0	""
+last exits	lit local	"""future minima"" Collatz"	8	0	1	corpus:W7242587144
+last exits	lit local	"""last exit"" ""divergence"" Collatz"	8	0	3	atlas:L113 | atlas:L128 | work:goober22-mining.md
+last exits	lit local	"""last exit"" ""escaping"" orbit"	8	0	8	notes:n-65cc7a1f22 | atlas:L111 | atlas:L113 | atlas:L112 | atlas:L133
+last exits	lit local	"""last exit"" ""sum"" threshold"	8	0	8	atlas:L111 | atlas:L113 | atlas:L121 | atlas:L150 | atlas:L099
+last exits	lit local	"""mass"" ""first contact"" ""deadline"""	8	0	0	""
+last exits	lit local	"""minimum"" ""barrier"" ""divergent"" Collatz"	8	0	0	""
+last exits	lit local	"""minimum"" ""ladder"" Collatz"	8	0	0	""
+last exits	lit local	"""occupation"" ""barrier"" Collatz"	8	0	3	atlas:H78 | corpus:W7204091027 | corpus:W7240081384
+last exits	lit local	"""source rigidity"" ""contact"""	8	0	0	""
+last exits	lit local	"""suffix minima"" Collatz"	8	0	1	atlas:H67
+last exits	lit local	"""tower"" ""price one"" cofactor"	8	0	0	""
+last exits	prior	An escaping positive Collatz orbit forces the projected intervals of live first contacts to cover all sufficiently high thresholds.	8	0	6	W4390861509 | W2972077893 | W2922466371 | W2563812577 | W1554637149
+last exits	prior	To preclude divergence it suffices to bound the aggregate widths of last-exit intervals in arbitrarily high dyadic bands.	8	0	6	W4390861509 | oam:preprints/An-L3-bound-for-the-dyadic-triangular-Hilbert-form-October-5-2026 | md:markov-unicity | md:generalized-jensen-shannon-pairwise-lower-bound | md:ouroboros-natural-density
 late parity	lit local	"""Collatz"" ""odd"" ""occupation"""	8	0	8	notes:n-cc3058b82d | corpus:W7163825495 | notes:n-68b1389e58 | corpus:W7202158461 | corpus:W7221097981
 late parity	lit local	"""Leen"" ""histogram"""	8	0	5	notes:n-e1b72ef90f | corpus:W7221142096 | corpus:W7221097981 | corpus:W7221196302 | work:synthesis-evening.md
 late parity	lit local	"""S27"" ""frequencies"""	8	0	1	atlas:S27
@@ -336,6 +382,29 @@ least time	lit local	"""stopping"" ""Collatz"" ""every"" source:corpus"	10	0	10	
 least time	lit local	"""stopping"" ""times"" ""total"" ""inverse"""	10	0	6	corpus:W2052907969 | corpus:W7250740904 | corpus:W7155540300 | corpus:W7213591413 | corpus:W7240100751
 least time	lit local	"""time"" Cheeger hitting ""ergodic"""	10	0	10	corpus:W7204881535 | corpus:doi:10.5281/zenodo.18879361 | corpus:W7164675096 | corpus:W4405301150 | corpus:W7201974405
 least time	lit local	"""weighted"" ""sparsifier"""	10	0	0	""
+near returns	lit local	"""1/20"" ""return"" ""bound"" Collatz"	8	0	1	work:lit-rag-2.md
+near returns	lit local	"""Chuhadar"" ""interval"" ""constants"""	8	0	1	corpus:W7242587144
+near returns	lit local	"""additive"" ""descent"" Collatz"	8	0	8	atlas:L-ac0dba19810 | atlas:H24 | corpus:W7107958397 | corpus:W7162772384 | corpus:W7202275115
+near returns	lit local	"""almost descent"" Collatz"	8	0	1	atlas:L-fc4afca34bd
+near returns	lit local	"""approximate descent"" Collatz"	8	0	0	""
+near returns	lit local	"""ballot"" ""IsGlobalFutureMin"""	8	0	0	""
+near returns	lit local	"""ballot"" ""strip"" ""contact"" Collatz"	8	0	0	""
+near returns	lit local	"""ballot"" ""tower"" Chuhadar"	8	0	2	corpus:W7242587144 | work:goober22-mining.md
+near returns	lit local	"""entropy"" ""overshoot"" Collatz"	8	0	3	notes:n-a6686f42d0 | notes:n-a33b2b3d3c | notes:n-203ad6cfc9
+near returns	lit local	"""future minimum"" ""ballot"" ""uniform"""	8	0	0	""
+near returns	lit local	"""global future minima"" ""gap"""	8	0	1	corpus:W7242587144
+near returns	lit local	"""height"" ""gap"" ""divergent"" Chuhadar"	8	0	3	work:backlog-groom-2026-12-16.md | work:lit-moonshot4.md | work:lit-rag-3.md
+near returns	lit local	"""increasing"" ""minima"" ""dyadic"""	8	0	0	""
+near returns	lit local	"""ladder heights"" ""Collatz"""	8	0	0	""
+near returns	lit local	"""n^(1/20)"" Collatz"	8	0	0	""
+near returns	lit local	"""near descent"" ""future"" Collatz"	8	0	0	""
+near returns	lit local	"""overshoot"" ""last exit"" Collatz"	8	0	1	notes:n-65cc7a1f22
+near returns	lit local	"""return"" ""sparse"" ""noDivergentOrbit"""	8	0	1	atlas:L-be128f75a7b
+near returns	lit local	"""uniform short-interval"" ""ballot"""	8	0	1	corpus:W7242587144
+near returns	lit local	"""weak descent"" ""ballot"""	8	0	0	""
+near returns	lit local	"""weak return"" ""descent"""	8	0	0	""
+near returns	prior	Can a divergent orbit have arbitrarily high scales at which every first contact comes within a subpower additive error of descent?	8	0	6	ccc:Manoharan2026h | ccc:Manoharan2026y | ccc:Manoharan2026-12-14 | W4390861509 | sc:eriksson-high-dimensional-rulers
+near returns	prior	It suffices for boundedness to return below the initial value plus its twentieth root on every sufficiently large odd input.	8	0	6	md:odd-length-rim-hook-game-the-grundy-value-is-lam | oam:preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026 | ccc:Marcinkowski1999 | W4307534166 | oam:preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026
 paired prices	lit local	"""18808"" ""issuer"""	10	0	0	""
 paired prices	lit local	"""18808"" ""siblings"""	10	0	1	notes:n-7f0d54fc74
 paired prices	lit local	"""Collatz"" ""Pareto"" ""price"""	10	0	0	""
@@ -416,6 +485,25 @@ path moments	lit local	"""truncated moment problem"""	8	0	0	""
 path moments	lit local	"""two-sided"" ""survivors"" ""Hart"""	8	0	0	""
 path moments	prior	A low-degree moment bound for certified affine comparison paths controls the probability that every directed path fails simultaneously.	8	0	6	sc:path-pairable-degree | oam:preprints/Midpoint-convexity-from-bounded-tree-potentials-and-path-costs-September-27-2026 | sc:berge-strong-directed-cographs | md:sendov-critical-gap | oam:preprints/Bounded-degree-coboundary-expanders-in-every-dimension-September-24-2026
 path moments	prior	Orthogonal projection onto a Gram space yields an upper bound on the all-zero atom of a family of Boolean indicators.	8	0	6	ccc:Rozier2022 | ccc:Belaga2003 | oam:preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026 | ccc:Inclan2026 | pa:collaboration/sensitivity-versus-degree-boolean-polynomials
+price separation	lit local	"""17,087,915"""	8	0	1	work:lit-rag-2.md
+price separation	lit local	"""17087915"""	8	0	0	""
+price separation	lit local	"""Farey"" ""prefix"" Novgorodtsev"	8	0	1	corpus:W7225574473
+price separation	lit local	"""Rhin"" ""cycle"" ""Collatz"""	8	0	8	notes:n-59d7726df7 | corpus:W1978149648 | corpus:W7247357927 | corpus:doi:10.5281/zenodo.25301235 | corpus:doi:10.5281/zenodo.25318033
+price separation	lit local	"""S46"" ""Farey"""	8	0	0	""
+price separation	lit local	"""S46"" ""gap B"""	8	0	8	notes:n-cb0d3c77c0 | notes:n-c5672b139c | notes:n-4f3ee6818d | notes:n-d2e9e82390 | notes:n-40d261e950
+price separation	lit local	"""S52"" ""return"" ""floor"""	8	0	0	""
+price separation	lit local	"""buyer"" ""return"" ""budget"" Collatz"	8	0	0	""
+price separation	lit local	"""cycle"" ""near return"" ""cofactor"" Collatz"	8	0	0	""
+price separation	lit local	"""generalized"" ""Farey"" ""Collatz"""	8	0	0	""
+price separation	lit local	"""period"" ""stripped"" ""Farey"" Collatz"	8	0	0	""
+price separation	lit local	"""repeated"" ""cofactor"" ""Farey"""	8	0	0	""
+price separation	lit local	"""return time"" ""height"" ""continued fraction"" Collatz"	8	0	0	""
+price separation	lit local	"""return"" ""same cofactor"" Novgorodtsev"	8	0	1	notes:n-d74d960482
+price separation	lit local	"""same price"" ""continued fractions"""	8	0	0	""
+price separation	lit local	"""stripped cofactor"" ""rejected"""	8	0	0	""
+price separation	lit local	"""threshold"" ""first omission"" ""even"" Collatz"	8	0	0	""
+price separation	prior	If every state of a Collatz trajectory is large, returning to the same stripped price forces a convergent of a continued fraction.	8	0	6	W4410036968 | W2089218984 | W3038600788 | W2056297253 | ccc:Inclan2026
+price separation	prior	Two even observations on the same orbit with equal stripped cofactor are separated by a time set by a one-sided rational approximation to log base two of three.	8	0	6	ccc:WuHao2003 | oam:preprints/Approximate-counting-of-common-bases-of-two-matroids-September-23-2026 | W328102545 | W2070664836 | W2151214850
 proof rules	lit local	"""Fourier"" ""invariant"""	8	0	2	notes:n-a0994cf289 | corpus:W7204824573
 proof rules	lit local	"""Fourier"" ""pseudorandom"" ""invariant"""	8	0	0	""
 proof rules	lit local	"""Friedman"" ""expander"""	8	0	0	""
@@ -512,6 +600,25 @@ rank design	lit local	"""shortest path"" ""min"""	8	0	1	notes:n-0305429dbf
 rank design	lit local	"""three requests"" ""left"""	8	0	0	""
 rank design	lit local	"""threshold"" ""257"" ""4608"""	8	0	0	""
 rank design	lit local	"""two-cover"" ""schedule"""	8	0	0	""
+sparse scales	lit local	"""AdjSqrtDilation"""	8	0	0	""
+sparse scales	lit local	"""adjChanges"" ""square-root"""	8	0	2	atlas:L-2277e840291 | notes:n-749afb56c1
+sparse scales	lit local	"""adjacent"" ""dilation"" Collatz"	8	0	3	atlas:P-D02 | atlas:L004 | notes:n-3350d8d5b8
+sparse scales	lit local	"""affine"" ""adjacent changes"" ""steering"""	8	0	0	""
+sparse scales	lit local	"""chaining"" ""adjacent"" ""scales"""	8	0	0	""
+sparse scales	lit local	"""coalescence"" ""lower density"" adjacent"	8	0	1	atlas:L281
+sparse scales	lit local	"""first crossing"" ""slope"" ""Inselmann"""	8	0	0	""
+sparse scales	lit local	"""first passage"" ""Collatz"" ""slope"""	8	0	2	corpus:W7225118141 | work:goober22-mining.md
+sparse scales	lit local	"""gap"" ""scale"" ""doubling"" ""Hart"""	8	0	0	""
+sparse scales	lit local	"""invariant"" ""dilation"" ""Leen"""	8	0	0	""
+sparse scales	lit local	"""lacunary"" ""Collatz"" ""adjacent"""	8	0	4	corpus:doi:10.5281/zenodo.25223887 | corpus:doi:10.5281/zenodo.25301235 | corpus:doi:10.5281/zenodo.25318033 | corpus:doi:10.5281/zenodo.25404243
+sparse scales	lit local	"""lacunary"" ""dyadic"" ""Gowers"""	8	0	0	""
+sparse scales	lit local	"""one octave"" ""rigidity"" Collatz"	8	0	0	""
+sparse scales	lit local	"""parity"" ""geometric"" ""first crossing"""	8	0	0	""
+sparse scales	lit local	"""sparse scales"" ""Collatz"""	8	0	0	""
+sparse scales	lit local	"""square-root"" ""adjacent"" ""octave"""	8	0	3	atlas:P-D02 | notes:n-749afb56c1 | atlas:P-D09
+sparse scales	lit local	"""stopped"" ""slope"" ""Collatz"""	8	0	5	corpus:W7225340484 | corpus:W7154666579 | corpus:W7225118141 | corpus:W7126080984 | work:past-the-walls.md
+sparse scales	prior	An improvement to square-root adjacent disagreement on geometrically spaced logarithmic scales forces a Collatz invariant with positive lower densities of both colors to be constant.	8	0	6	pa:formalizations/positive-lower-density-collatz-predecessors | pa:sources/positive-lower-density-collatz-predecessors | pa:proofs/artifact.collatz.nonconvergence_positive_lower_density.v001.html | pa:proofs/artifact.collatz.predecessors_positive_lower_density.v001.html | W4410036968
+sparse scales	prior	Stop a Collatz trajectory when its multiplicative part first crosses a prescribed scale to compare invariant labels across sparse scales.	8	0	6	ccc:Inclan2026 | sc:erdos-primitive-sequence | pa:collaboration/planar-self-avoiding-walk-scaling-limit | corpus:W7250992519 | oam:preprints/The-low-temperature-Sherrington-Kirkpatrick-fluctuation-scale-September-24-2026
 terminal graphs	lit local	"""Brownian"" ""Leen"" minimum source:corpus"	10	0	4	corpus:W7221196302 | corpus:W7221088804 | corpus:W7221079292 | corpus:W7221159728
 terminal graphs	lit local	"""Ford"" ""Fulkerson"""	10	0	0	""
 terminal graphs	lit local	"""Inselmann"" ""maximum"" ""orbit"""	10	0	0	""

@@ -12,6 +12,8 @@ $$
 
 Its use of positive lower densities for both colours is internal to the [formal implication, lines 31–55](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FReachesOneLowerDensity.lean&raw=1).
 
+**Fewer tests on paper.** A [first-crossing argument](../docs/arguments/sparse-scales.md) needs the same saving only at $k=2^j$ for all large $j$. This proof also gives a logarithmic version and an extension to sparse menus of directed comparisons.
+
 ## What the papers give
 
 Let $J_h(x)$ count odd inputs before step $h$. A balanced merger by $h$ means $T^h x=T^h(x+1)$ and $J_h(x)=J_h(x+1)$. Such pairs stay merged. Let $E_k$ be the remaining inputs in $I_k$.

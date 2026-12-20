@@ -5,6 +5,13 @@
 
 ## Target
 
+**New Lean result, 20 December.** The unrestricted binary case has its own formal statement. [`AffineBinaryColumns.lean`, lines 74–125](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FAffineBinaryColumns.lean&raw=1) computes the normalization of $2^k n+r$ for signed $r$. On $0\le r<2^k$ it is $(3^t,T^k r)$ with $t$ odd departures and $0\le T^k r<3^t$. [Lines 214–257](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FAffineBinaryColumns.lean&raw=1) prove both official conclusions if a fixed Boolean predictor has $O_B(Y/(\log Y)^B)$ errors on $[Y,4Y)$ for every fixed $B$ and all sufficiently large integer $Y$, together with either of the following at one depth.
+
+* For two distinct normalized forms, the first predicted column eventually implies the second.
+* The columns admit a partition into fewer classes than the number $N(k)$ of distinct normalized forms, with every pair in each class eventually comparable in one direction fixed for that pair.
+
+The [landing report](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?channel=findings&note=n-990ad45303#n-990ad45303) records standard axioms. The predictor with the required comparisons remains open. A [paper extension](../docs/arguments/runs.md) permits direction reversals and a moving interval. The version on general positive progressions below is a separate paper argument.
+
 Let $f(n)$ be the true bit for reaching 1. Fix **any** $A,D>0$ and $b\ge2$. For a binary predictor $g$ on the nonnegative integers consider its columns at one fixed digit depth $k$,
 
 $$

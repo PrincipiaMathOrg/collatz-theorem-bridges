@@ -7,6 +7,8 @@
 
 **Extension.** A [second argument](../docs/arguments/adaptive-pairs.md) allows an ordered comparison from a fixed finite menu to be chosen separately on one octave in every fixed-length block. The two slopes in each normalized pair must have the same factor coprime to 6. This covers any fixed finite list of digit-column comparisons. Its uniform exponent and extra steering inputs are specified there. The basic argument below needs just one fixed pair.
 
+**Sparse scales.** The [first-crossing argument](../docs/arguments/sparse-scales.md#5-from-a-finite-menu-to-the-adjacent-estimate) further reduces the required octaves to short runs around $k=2^j$ or $k=2^{2^j}$. The width of each run is $O(\log k)$, and the necessary moment order depends on the steering constants.
+
 ## The object to estimate
 
 Fix two positive-slope affine forms $P,Q$ with [distinct normalizations](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FAffineCriterionBase.lean&raw=1). For example take $P(n)=2n$ and $Q(n)=2n+1$, normalized to $n$ and $3n+2$. Fix the direction from $P$ to $Q$ throughout. Write $f$ for the indicator of reaching 1. At each sufficiently large $k$ take $n$ uniform on $[2^k,2^{k+1})$.

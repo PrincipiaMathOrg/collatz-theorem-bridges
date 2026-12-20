@@ -1,19 +1,19 @@
 audit_id	kind	rank_2026_12_19	title	catalogue_priorities	relation
-S51	Target	1	Five priced gaps at one site	02, 09, 10, 11, 12, 14, 22	Seek Buy or Cross at each rejected tuple. Simplify earlier licensed joins and test the actual label counts. Sampling alone leaves zero margin.
-S52	Target	2	A cheaper ancestor at the least tripling	10	A more flexible meeting with two clocks or a tie broken by an exponent can also contradict minimality. Bounded inverse depth alone fails.
-S54	Target	3	Shorten the first actual success	17	Compress the successful arm by 7 before paying for the comparison. The opposite-sign comparison reaches a separate formal exit.
+S51	Target	1	Five priced gaps at one site	02, 08, 09, 15, 16, 17, 18, 20, 28	Seek Buy or Cross at each rejected tuple. Simplify earlier licensed joins and test the actual label counts. Sampling alone leaves zero margin.
+S52	Target	2	A cheaper ancestor at the least tripling	08, 16	At the least rejected price, seek a second even observation within a window growing with the start or a meeting with an earlier exponent. Bounded inverse depth alone fails.
+S54	Target	3	Shorten the first actual success	23	Compress the successful arm by 7 before paying for the comparison. The opposite-sign comparison reaches a separate formal exit.
 S53	Target	4	Separate front and later gaps	02	Keep the formal Front and Later split. Below the threshold for the one-price rules, the remaining Win claim is equivalent to a path.
-S67	Target	5	Two first prices on one invariant	05	Pin both first prices to paths between 1 and the same least failure. Use the restrictions on requests made at that failure.
+S67	Target	5	Two first prices on one invariant	11	Pin both first prices to paths between 1 and the same least failure. Use the restrictions on requests made at that failure.
 S46	Target	6	Earlier two-premise calls at the simultaneous cut	02	Simplify licensed joins for the formal successor of the simultaneous cut. Its hypotheses and the extra Front and Flat requirements remain.
-S56	Target	7	Three requests in one order	07	Choose helper prices separately in each proof. Take the minimum over derivations to obtain a common schedule.
-S72	Target	8	Cover only strict events between large components	08, 13, 24	A directed cover after a choice of cut relaxes the strict-edge target. Other entries bypass the cover.
+S56	Target	7	Three requests in one order	13	Choose helper prices separately in each proof. Take the minimum over derivations to obtain a common schedule.
+S72	Target	8	Cover only strict events between large components	14, 19, 30	A directed cover after a choice of cut relaxes the strict-edge target. Other entries bypass the cover.
 S41	Target	9	Shorter missing middle and residual odd classes	—	No separate entry in this edition.
 S57	Target	10	Nineteen families at the original W price	—	No separate entry in this edition.
 S61	Target	10	Hard ordinary covers and one reversal	—	No separate entry in this edition.
 S30	Target	12	One crossing among the simultaneous comparisons	—	No separate entry in this edition.
 S04	Target	13	Every original Sparse residual	—	No separate entry in this edition.
 S60	Target	14	Bounded odd substitution by failure type	—	No separate entry in this edition.
-S70	Target	14	Cover only edges between large components	08, 13, 24	Use strict query events or sample terminal classes instead of covering all intercomponent edges.
+S70	Target	14	Cover only edges between large components	14, 19, 30	Use strict query events or sample terminal classes instead of covering all intercomponent edges.
 S31	Target	16	The first adjacent gap	—	No separate entry in this edition.
 S68	Target	17	Cheaper endpoints for the nineteen families	—	No separate entry in this edition.
 S40	Target	18	Zero survivors in the combined finite test	—	No separate entry in this edition.
@@ -22,7 +22,7 @@ S49	Target	20	Eight odd steps at the first successful link	—	No separate entry
 S37	Target	21	Paths with a single bounded fee ratio	—	No separate entry in this edition.
 S19	Target	22	One directed count on 27t+1 and 81t+2	—	No separate entry in this edition.
 S22	Target	23	Descent on two successful path lengths	—	No separate entry in this edition.
-S69	Target	24	No second large component in the pooled shell	08, 13, 24	Control distinct component masses using terminal sampling or incidence counts. Directed separation is an alternative.
+S69	Target	24	No second large component in the pooled shell	14, 19, 30	Control distinct component masses using terminal sampling or incidence counts. Directed separation is an alternative.
 S55	Target	25	Two opposite price inequalities at B	—	No separate entry in this edition.
 S21	Target	26	Dyadic transport with both bases	—	No separate entry in this edition.
 S50	Target	27	Power saving on a paired landing graph	—	No separate entry in this edition.
@@ -36,7 +36,7 @@ S32	Target	34	Improve one left ray below its direct price	—	No separate entry 
 S01	Target	35	Short return by 144m	—	No separate entry in this edition.
 S15	Target	36	Source-directed implication	—	No separate entry in this edition.
 S36	Target	37	A positive finite cut margin	—	No separate entry in this edition.
-S66	Target	38	A weak return and a drop by every contraction deadline	—	No separate entry in this edition.
+S66	Target	38	A weak return and a drop by every contraction deadline	07	For the boundedness objective alone, allow a positive mean overshoot on arbitrarily high groups of starts selected by first contact. This gives no strict contraction deadline and leaves cycles open.
 S03	Target	39	The original Guarded rank	—	No separate entry in this edition.
 S13	Target	40	One-sided arrival losses	—	No separate entry in this edition.
 S47	Target	40	One prescribed odd-neighbor pair	—	No separate entry in this edition.
@@ -44,17 +44,17 @@ S33	Target	42	One-sided error in a real potential	—	No separate entry in this 
 S38	Target	42	Weighted exceptions on 2828	—	No separate entry in this edition.
 S23	Target	44	Any power saving on a subsequence for E₈	—	No separate entry in this edition.
 S20	Target	45	Drop a 972k+67 start by a fixed factor	—	No separate entry in this edition.
-S05	Target	46	Two incoming branches at one minimum	16	Use first-entry paths and natural densities for fixed suffixes. The universal suffix estimate remains open.
+S05	Target	46	Two incoming branches at one minimum	22	Use first-entry paths and natural densities for fixed suffixes. The universal suffix estimate remains open.
 S35	Target	47	One repeat near powers of three	—	No separate entry in this edition.
 S39	Target	48	Sublinear full E₄ deficit	—	No separate entry in this edition.
-S08	Target	49	Polynomial saving for an affine pair	03, 15, 17, 20	Use the logarithmic obstruction for one oriented pair, the incomparable column count, or the merger argument on survivors.
-S65	Target	49	Only finitely many paradoxical pairs	18	Replace full finiteness by odd-count frequencies on individual rays. Divergence and cycles have different sufficient tests.
+S08	Target	49	Polynomial saving for an affine pair	03, 04, 06, 10, 21, 23, 26	Use direction tables, sampled comparisons or the binary width bound. A first-crossing proof permits checking adjacent disagreements on isolated scales.
+S65	Target	49	Only finitely many paradoxical pairs	24	Replace full finiteness by odd-count frequencies on individual rays. Divergence and cycles have different sufficient tests.
 S42	Target	51	One adjacent implication from the 2828 remainder	—	No separate entry in this edition.
 S18	Target	52	Nine-multiple implication	—	No separate entry in this edition.
 S25	Target	52	Bounded number of bit-length jumps	—	No separate entry in this edition.
 S06	Target	54	Late drops in Catalan energy	—	No separate entry in this edition.
-S63	Target	55	Lower density zero on one progression	11, 12, 14, 21, 22, 28	Transfer failure density to modulus one from tests with less rigid sampling. Each selector has its own hypotheses.
-S26	Target	56	Summable positive transfer majorant	19, 23	A weaker finite mass test or an orbit occupation bound can replace a global summable majorant.
+S63	Target	55	Lower density zero on one progression	09, 17, 18, 20, 27, 28, 34	Transfer failure density to modulus one from tests with less rigid sampling. Each selector has its own hypotheses.
+S26	Target	56	Summable positive transfer majorant	25, 29	A weaker finite mass test or an orbit occupation bound can replace a global summable majorant.
 S28	Target	57	One power shift	—	No separate entry in this edition.
 S34	Target	58	Upper bound for the full E₄ deficit	—	No separate entry in this edition.
 S09	Target	59	An absent pattern for distinct slopes	—	No separate entry in this edition.
@@ -63,27 +63,27 @@ S44	Target	59	No genuine Sparse failures below a growing price	—	No separate e
 S29	Target	62	One unguarded residue of request 2828	—	No separate entry in this edition.
 S27	Target	63	A mod-8 bias on every odd orbit	01	Use a late parity average over starting values instead of a valuation bias on every odd ray. The argument uses the joint law of minimum and arrival time.
 S64	Target	63	Success on a tailored odd class	—	No separate entry in this edition.
-S24	Target	65	Bounded gaps between genuine successes	14	Allow a vanishing fraction of missed blocks and a growing length in class order.
-S07	Target	66	Central collision probability	01, 06	Recover the central collision requirement under the stated input. A later parity statistic or a choice of two low observations gives an alternative.
+S24	Target	65	Bounded gaps between genuine successes	20	Allow a vanishing fraction of missed blocks and a growing length in class order.
+S07	Target	66	Central collision probability	01, 12	Recover the central collision requirement under the stated input. A later parity statistic or a choice of two low observations gives an alternative.
 S16	Target	67	A single power-height line	—	No separate entry in this edition.
 S62	Target	68	Success on a single progression	—	No separate entry in this edition.
 S10	Target	69	Root defect at the least failure	—	No separate entry in this edition.
 S12	Target	70	Tilted sum over all positive starts	—	No separate entry in this edition.
 S45	Target	71	One exact identity of the signed series	—	No separate entry in this edition.
-S14	Target	72	Modularity of a failure-marked projection	29	The recurrence gives a separate sufficient test for the same marked projection. A BSD rank result does not give modularity here.
+S14	Target	72	Modularity of a failure-marked projection	35	The recurrence gives a separate sufficient test for the same marked projection. A BSD rank result does not give modularity here.
 X03	Combination	1	Two-premise calls × the front and later split	02	Use the one-premise table inside Later. The full split still needs the Front and low Later branches.
 X01	Combination	2	Least cofactor × first omission	—	No separate entry in this edition.
 X11	Combination	3	The five forms × a restricted itinerary	—	No separate entry in this edition.
-X16	Combination	4	Cycle peak × block constraints	04, 25, 26, 27	Attack integrality of candidate words beyond the balanced cases. This treats the divisibility side of the combination.
+X16	Combination	4	Cycle peak × block constraints	05, 31, 32, 33	Attack integrality of candidate words beyond the balanced cases. This treats the divisibility side of the combination.
 X08	Combination	5	The 2828 buyer × its forced 7461 issuer	—	No separate entry in this edition.
-X04	Combination	6	First success time × signed receivers	17	Track the two clocks separately. A counterexample rules out the unrestricted lag bound. The compressed comparison remains an alternative.
+X04	Combination	6	First success time × signed receivers	23	Track the two clocks separately. A counterexample rules out the unrestricted lag bound. The compressed comparison remains an alternative.
 X14	Combination	7	Ballot survival × prediction after conditioning	—	No separate entry in this edition.
 X07	Combination	8	Guarded adjacent heads × the B14 mask	—	No separate entry in this edition.
 X09	Combination	9	Two HH companions × a moving inverse clock	—	No separate entry in this edition.
 X10	Combination	10	Finite dyadic terminal values × gap substitution	—	No separate entry in this edition.
-X13	Combination	11	Large-component pruning × strict query events	08	Pool first, then minimize a physical cover for a single orientation of a movable cut.
-X02	Combination	12	Right requests × earlier physical starts	07	Chain right-hand and physical meetings using locally chosen prices. The meeting problem remains open.
-X05	Combination	13	Aligned issuers × two first prices	05	Control the path at an aligned issuer by the gap between the two strict cutoffs. This is a necessary condition on the proposed combination.
+X13	Combination	11	Large-component pruning × strict query events	14	Pool first, then minimize a physical cover for a single orientation of a movable cut.
+X02	Combination	12	Right requests × earlier physical starts	13	Chain right-hand and physical meetings using locally chosen prices. The meeting problem remains open.
+X05	Combination	13	Aligned issuers × two first prices	11	Control the path at an aligned issuer by the gap between the two strict cutoffs. This is a necessary condition on the proposed combination.
 X15	Combination	14	High-floor distortion × asynchronous B visits	—	No separate entry in this edition.
 X06	Combination	15	A volunteer × a sibling at first opposition	—	No separate entry in this edition.
-X12	Combination	16	Pooled landings × a second large component	13, 24	Sparse representatives and incidence bounds can replace direct control of the second component.
+X12	Combination	16	Pooled landings × a second large component	19, 30	Sparse representatives and incidence bounds can replace direct control of the second component.
